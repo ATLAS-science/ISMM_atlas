@@ -1,0 +1,26 @@
+# ISMM 1998 (1st ISMM), held with OOPSLA 1998
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones} [organizer]; Richard E. Jones {Richard E. Jones Dblpjxrichardjones} [organizer]
+@session Papers | 
+A Compacting Incremental Collector and its Performance in a Production Quality Compiler | Martin Larose {Martin Larose Dblpecxjjh}; Marc Feeley {Marc Feeley Dblpfxmarcfeeley}
+Combining Card Marking with Remembered Sets: How to Save Scanning Time | Alain Azagury {Alain Azagury Dblpegxgcja}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Zvi Yehudai {Zvi Yehudai Dblpchxfahb}
+Barrier Techniques for Incremental Tracing | Pekka P. Pirinen {Pekka P. Pirinen Dblphhxfdja}
+The Memory Fragmentation Problem: Solved? | Mark S. Johnstone {Mark S. Johnstone Dblpjxmarksjohnstone}; Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}
+Using Generational Garbage Collection To Implement Cache-Conscious Data Placement | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+One-Bit Counts between Unique and Sticky | David J. Roth {David J. Roth Dblpaexdddg}; David S. Wise {David S. Wise Dblpfgxefef}
+Hierarchical Distributed Reference Counting | Luc Moreau {Luc Moreau Dblpdbxfgbj}
+Comparing Mostly-Copying and Mark-Sweep Conservative Collection | Frederick Smith {Frederick Smith Dblpedxgcgh}; J. Gregory Morrisett {J. Gregory Morrisett Dblpmxjgmorrisett}
+A Non-Fragmenting NonMmoving, Garbage Collector | Gustavo Rodriguez-Rivera {Gustavo Rodriguez-Rivera Dblpicxgjhe}; Michael Spertus {Michael Spertus Dblpgexgfje}; Charles Fiterman {Charles Fiterman Dblpifxbijd}
+Garbage Collection in Generic Libraries | Gor V. Nishanov {Gor V. Nishanov Dblpdgxeih}; Sibylle Schupp {Sibylle Schupp Dblpcgxfadi}
+Memory Management for Prolog with Tabling | Bart Demoen {Bart Demoen Dblpdxbartdemoen}; Konstantinos Sagonas {Konstantinos Sagonas Dblpsxkonstantinosfsagonas}
+The Bits Between The Lambdas: Binary Data in a Lazy Functional Language | Malcolm Wallace {Malcolm Wallace Dblpaaxehfg}; Colin Runciman {Colin Runciman Dblprxcrunciman}
+A Memory-Efficient Real-Time Non-Copying Garbage Collector | Tian F. Lim {Tian F. Lim Dblpiexdaig}; Przemyslaw Pardyak {Przemyslaw Pardyak Dblphjxfdeh}; Brian N. Bershad {Brian N. Bershad Dblpbxbnbershad}
+Guaranteeing Non-Disruptiveness and Real-Time Deadlines in an Incremental Garbage Collector | Fridtjof Siebert {Fridtjof Siebert Dblpjbxbbde}
+A Study of Large Object Spaces | Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Luke Hornof {Luke Hornof Dblpcgxfeff}; Jonathan T. Moore {Jonathan T. Moore Dblphdxcb}; Scott Nettles {Scott Nettles Dblphbxdacj}
+Portable Run-Time Type Description for Conventional Compilers | Sheetal V. Kakkad {Sheetal V. Kakkad Dblpgbxcefi}; Mark S. Johnstone {Mark S. Johnstone Dblpjxmarksjohnstone}; Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}
+Compiler Support to Customize the Mark and Sweep Algorithm | Dominique Colnet {Dominique Colnet Dblpcxdominiquecolnet}; Philippe Coucaud {Philippe Coucaud Dblpebxbdih}; Olivier Zendra {Olivier Zendra Dblpjixgjdj}
+Very Concurrent Mark-&-Sweep Garbage Collection without Fine-Grain Synchronization | Lorenz Huelsbergen {Lorenz Huelsbergen Dblpbixbjfg}; Phil Winterbottom {Phil Winterbottom Dblpcaxjfj}
+Memory Allocation for Long-Running Server Applications | Per-Åke Larson {Per-Åke Larson Dblplxpalarson}; Murali Krishnan {Murali Krishnan Dblpgfxheg}
+A Brief Introduction to Regions | Mads Tofte {Mads Tofte Dblpjbxgffc}

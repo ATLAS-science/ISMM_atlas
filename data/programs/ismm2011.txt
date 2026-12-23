@@ -1,0 +1,20 @@
+# ISMM 2011 (10th ISMM), held with PLDI 2011
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj} [organizer]; David F. Bacon {David F. Bacon Dblpbxdavidfbacon} [organizer]
+@session Papers | 
+Iterative data-parallel mark&sweep on a GPU | Ronald Veldema {Ronald Veldema Dblpcfxbfid}; Michael Philippsen {Michael Philippsen Dblpjdxbghc}
+Memory management in NUMA multicore systems: trapped between cache contention and interconnect overhead | Zoltan Majó {Zoltan Majó Dblpddgxechf}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Multicore garbage collection with local heaps | Simon Marlow {Simon Marlow Dblpfcxdhih}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+A comprehensive evaluation of object scanning techniques | Robin Garner {Robin Garner Dblpedxgjfc}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}
+On the theory and potential of LRU-MRU collaborative cache management | Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}; Chen Ding {Chen Ding Dblpidxciccyb}
+Cache index-aware memory allocation | Yehuda Afek {Yehuda Afek Dblpaxyafek}; David Dice {David Dice Dblphdxdacd}; Adam Morrison {Adam Morrison Dblpeaxjee}
+Waste not, want not: resource-based garbage collection in a shared environment | Matthew Hertz {Matthew Hertz Dblpacxgajf}; Stephen Kane {Stephen Kane Dblpgjxjgjh}; Elizabeth Keudel {Elizabeth Keudel Dblphexjgjh}; Tongxin Bai {Tongxin Bai Dblpajxegbc}; Chen Ding {Chen Ding Dblpidxciccyb}; Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}; Jonathan E. Bard {Jonathan E. Bard Dblphcxjgjh}
+Memory systems in the many-core era: challenges, opportunities, and solution directions | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+C4: the continuously concurrent compacting collector | Gil Tene {Gil Tene Dblpfixcdb}; Balaji Iyengar {Balaji Iyengar Dblphdxjgjh}; Michael Wolf {Michael Wolf Dblpgjxbabf}
+Handles revisited: optimising performance and memory costs in a real-time collector | Tomas Kalibera {Tomas Kalibera Dblpefxfffj}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}
+Short-term memory for self-collecting mutators | Martin Aigner {Martin Aigner Dblpaxmartinaigneryd}; Andreas Haas {Andreas Haas Dblpihxehe}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}; Michael Lippautz {Michael Lippautz Dblphbxjgjh}; Ana Sokolova {Ana Sokolova Dblpggxgaga}; Stephanie Stroka {Stephanie Stroka Dblpfdxhhig}; Andreas Unterweger {Andreas Unterweger Dblphfxjgjh}
+Garbage collection auto-tuning for Java mapreduce on multi-cores | Jeremy Singer {Jeremy Singer Dblpicxcbhg}; George Kovoor {George Kovoor Dblpgixjgjh}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}; Mikel Luján {Mikel Luján Dblpdcxdbac}
+Compartmental memory management in a modern web browser | Gregor Wagner {Gregor Wagner Dblpjcxfaeh}; Andreas Gal {Andreas Gal Dblpeexcbcb}; Christian Wimmer {Christian Wimmer Dblpfjxfdjf}; Brendan Eich {Brendan Eich Dblpiaxghfe}; Michael Franz {Michael Franz Dblpfxmichaelfranz}
+Integrated symbol table, engine and heap memory management in multi-engine prolog | Paul Tarau {Paul Tarau Dblptxpaultarau}

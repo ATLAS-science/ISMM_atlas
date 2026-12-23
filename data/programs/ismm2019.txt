@@ -1,0 +1,17 @@
+# ISMM 2019, held with PLDI 2019
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeremy Singer {Jeremy Singer Dblpicxcbhg} [organizer]; Harry Xu {Guoqing Harry Xu Dblpjaxihaf} [organizer]
+@session Papers | 
+Automatic GPU memory management for large neural models in TensorFlow | Tung D. Le {Tung D. Le Dblpcbhxhcec}; Haruki Imai {Haruki Imai Dblpbjaxabjc}; Yasushi Negishi {Yasushi Negishi Dblphfxbahc}; Kiyokuni Kawachiya {Kiyokuni Kawachiya Dblpedxdfej}
+Massively parallel GPU memory compaction | Matthias Springer {Matthias Springer Dblpbghxgfec}; Hidehiko Masuhara {Hidehiko Masuhara Dblpijxdaha}
+Scaling up parallel GC work-stealing in many-core environments | Michihiro Horie {Michihiro Horie Dblpagxbghi}; Kazunori Ogata {Kazunori Ogata Dblpefxcghd}; Mikio Takeuchi {Mikio Takeuchi Dblphexgjgi}; Hiroshi Horii {Hiroshi Horii Dblpaixfaai}
+Exploration of memory hybridization for RDD caching in Spark | Md. Muhib Khan {Md. Muhib Khan Dblpcdcxaahj}; Muhammad Ahad Ul Alam {Muhammad Ahad Ul Alam Dblpcecxehec}; Amit Kumar Nath {Amit Kumar Nath Dblpbiexgfff}; Weikuan Yu {Weikuan Yu Dblpfaxbifj}
+Learning when to garbage collect with random forests | Nicholas Jacek {Nicholas Jacek Dblpbddxbieg}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Timescale functions for parallel memory allocation | Pengcheng Li {Pengcheng Li Dblphgxhfjayb}; Hao Luo {Hao Luo Dblpbexdhchyh}; Chen Ding {Chen Ding Dblpidxciccyb}
+A lock-free coalescing-capable mechanism for memory management | Ricardo Leite {Ricardo Leite Dblpcdhxhcea}; Ricardo Rocha {Ricardo Rocha Dblpcaxchhdyb}
+Concurrent marking of shape-changing objects | Ulan Degenbaev {Ulan Degenbaev Dblpgdxhcge}; Michael Lippautz {Michael Lippautz Dblphbxjgjh}; Hannes Payer {Hannes Payer Dblpeexfijb}
+Design and analysis of field-logging write barriers | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Gradual write-barrier insertion into a Ruby interpreter | Koichi Sasada {Koichi Sasada Dblpdixgeca}
+snmalloc: a message passing allocator | Paul Liétar {Paul Liétar Dblpcecxeidj}; Theodore Butler {Theodore Butler Dblpcecxehba}; Sylvan Clebsch {Sylvan Clebsch Dblpbdgxajba}; Sophia Drossopoulou {Sophia Drossopoulou Dblpdxsophiadrossopoulou}; Juliana Franco {Juliana Franco Dblpbecxfhbi}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}; Alex Shamis {Alex Shamis Dblpbgixijhi}; Christoph M. Wintersteiger {Christoph M. Wintersteiger Dblpbhxdbaa}; David Chisnall {David Chisnall Dblpifxbgbi}

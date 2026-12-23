@@ -1,0 +1,22 @@
+# ISMM 2007 (6th ISMM), held with OOPSLA 2007
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Greg Morrisett {J. Gregory Morrisett Dblpmxjgmorrisett} [organizer]; Mooly Sagiv {Shmuel Sagiv Dblpsxssagiv} [organizer]
+@session Papers | 
+Separation logic and concurrent resource management | Peter W. O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}
+Safe manual memory management | David Gay {David Gay Dblpjixdjib}; Robert Ennals {Robert Ennals Dblpexrobertennals}; Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}
+Detecting and eliminating memory leaks using cyclic memory allocation | Huu Hai Nguyen {Huu Hai Nguyen Dblpfixhj}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Path: page access tracking to improve memory management | Reza Azimi {Reza Azimi Dblpgcxcgfi}; Livio Soares {Livio Soares Dblpbhixdfgc}; Michael Stumm {Michael Stumm Dblpicxfbfa}; Thomas Walsh {Thomas Walsh Dblpibxciggyc}; Angela Demke Brown {Angela Demke Brown Dblpbxangelademkebrown}
+Effective prefetch for mark-sweep garbage collection | Robin Garner {Robin Garner Dblpedxgjfc}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}
+Accordion arrays | Craig B. Zilles {Craig B. Zilles Dblpzxcraigbzilles}
+Decrypting the Java gene pool | Sebastien Marion {Sebastien Marion Dblpajxcgef}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Chris Ryder {Chris Ryder Dblpidxgjhj}
+Allocation-phase aware thread scheduling policies to improve garbage collection performance | Feng Xian {Feng Xian Dblpedxbchj}; Witawas Srisa-an {Witawas Srisa-an Dblphcxebha}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}
+Intelligent selection of application-specific garbage collectors | Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}; Ian Watson {Ian Watson Dblpcfxdefe}; John Cavazos {John Cavazos Dblphbxffdi}
+NVIDIA cuda software and gpu parallel computing architecture | David Blair Kirk {David Blair Kirk Dblpegxfcej}
+Heap space analysis for java bytecode | Elvira Albert {Elvira Albert Dblpaxelviraalbert}; Samir Genaim {Samir Genaim Dblpcexcigf}; Miguel Gómez-Zamalloa {Miguel Gómez-Zamalloa Dblpcgxggj}
+Uniqueness inference for compile-time object deallocation | Sigmund Cherem {Sigmund Cherem Dblpafxbcjc}; Radu Rugina {Radu Rugina Dblprxradurugina}
+A correct and useful incremental copying garbage collector | Martin Kero {Martin Kero Dblpidxdfei}; Johan Nordlander {Johan Nordlander Dblpdgxcaga}; Per Lindgren {Per Lindgren Dblpeexegbj}
+Overlooking roots: a framework for making nondeferred reference-counting garbage collection fast | Pramod G. Joisha {Pramod G. Joisha Dblpdhxcecg}
+Stopless: a real-time garbage collector for multiprocessors | Filip Pizlo {Filip Pizlo Dblphixgcib}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Bjarne Steensgaard {Bjarne Steensgaard Dblpsxbjarnesteensgaard}
+Mark-sweep or copying?: a "best of both worlds" algorithm and a hardware-supported real-time implementation | Sylvain Stanchina {Sylvain Stanchina Dblphexehjc}; Matthias Meyer {Matthias Meyer Dblpgixcid}

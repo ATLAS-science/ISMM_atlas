@@ -1,0 +1,18 @@
+# ISMM 2013, held with PLDI 2013
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Perry Cheng {Perry Cheng Dblphixdfd} [organizer]; Erez Petrank {Erez Petrank Dblpcjxdcih} [organizer]
+@session Papers | 
+Safety-first approach to memory consistency models | Madanlal Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}
+Towards hinted collection: annotations for decreasing garbage collector pause times | Philip Reames {Philip Reames Dblpbbfxfjda}; George C. Necula {George C. Necula Dblpnxgeorgecnecula}
+Adaptive scanning reduces sweep time for the Lisp2 mark-compact garbage collector | Kazuya Morikawa {Kazuya Morikawa Dblpihxhccj}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Hideya Iwasaki {Hideya Iwasaki Dblpfixechg}
+Control theory for principled heap sizing | David Robert White {David Robert White Dblpgcxgfj}; Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Jonathan M. Aitken {Jonathan M. Aitken Dblphixbjaf}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}
+Pacman: program-assisted cache management | Jacob Brock {Jacob Brock Dblpbdaxhiaf}; Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}; Bin Bao {Bin Bao Dblpbjxjbbh}; Chen Ding {Chen Ding Dblpidxciccyb}
+Generating sound and effective memory debuggers | Yan Wang {Yan Wang Dblpfjxccch}; Iulian Neamtiu {Iulian Neamtiu Dblpegxcigj}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Rigorous benchmarking in reasonable time | Tomas Kalibera {Tomas Kalibera Dblpefxfffj}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}
+ACDC: towards a universal mutator for benchmarking heap management systems | Martin Aigner {Martin Aigner Dblpaxmartinaigneryd}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}
+Precise and scalable context-sensitive pointer analysis via value flow graph | Lian Li {Lian Li Dblpfhxbfig}; Cristina Cifuentes {Cristina Cifuentes Dblpjexdaj}; Nathan Keynes {Nathan Keynes Dblpcjxgddf}
+Analyzing memory ownership patterns in C libraries | Tristan Ravitch {Tristan Ravitch Dblphhxhagc}; Ben Liblit {Ben Liblit Dblplxbenliblit}
+Elephant tracks: portable production of complete and precise gc traces | Nathan P. Ricci {Nathan P. Ricci Dblpdhxihdf}; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+A bloat-aware design for big data applications | Yingyi Bu {Yingyi Bu Dblpfcxbdic}; Vinayak R. Borkar {Vinayak R. Borkar Dblpedxdged}; Guoqing Xu {Guoqing Harry Xu Dblpjaxihaf}; Michael J. Carey {Michael J. Carey Dblpdbxdeff}

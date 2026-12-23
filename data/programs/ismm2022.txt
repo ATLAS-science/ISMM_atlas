@@ -1,0 +1,10 @@
+# ISMM 2022, held with PLDI 2022
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael Lippautz {Michael Lippautz Dblphbxjgjh} [organizer]; David Chisnall {David Chisnall Dblpifxbgbi} [organizer]
+@session Papers | 
+Reconsidering OS memory optimizations in the presence of disaggregated memory | Shai Bergman {Shai Bergman Dblpbiexidcd}; Priyank Faldu {Priyank Faldu Dblpcaixaddg}; Boris Grot {Boris Grot Dblphixfa}; Lluís Vilanova {Lluís Vilanova Dblpeexbhfe}; Mark Silberstein {Mark Silberstein Dblpjexcjjg}
+MemSweeper: virtualizing cluster memory management for high memory utilization and isolation | AmirHossein Seyri {AmirHossein Seyri Dblpcfdxjfaf}; Abhisek Pan {Abhisek Pan Dblpbfxfech}; Balajee Vamanan {Balajee Vamanan Dblpbixidjh}
+Concurrent and parallel garbage collection for lightweight threads on multicore processors | Katsuhiro Ueno {Katsuhiro Ueno Dblpjaxbabgh}; Atsushi Ohori {Atsushi Ohori Dblpoxatsushiohori}
+Replication-based object persistence by reachability | Kotaro Matsumoto {Kotaro Matsumoto Dblpdcxfcie}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Hideya Iwasaki {Hideya Iwasaki Dblpfixechg}

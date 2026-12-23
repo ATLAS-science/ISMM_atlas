@@ -1,0 +1,18 @@
+# ISMM 2017, held with PLDI 2017
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch} [organizer]; Ben L. Titzer {Ben L. Titzer Dblptxbentitzer} [organizer]
+@session Papers | 
+Bridging the gap between memory performance and massive parallelism: the critical role of programming systems innovations (keynote) | Xipeng Shen {Xipeng Shen Dblpdgxebhc}
+NG2C: pretenuring garbage collection with dynamic generations for HotSpot big data applications | Rodrigo Bruno {Rodrigo Bruno Dblpbgbxjaac}; Luís Picciochi Oliveira {Luís Picciochi Oliveira Dblpcabxfiab}; Paulo Ferreira {Paulo Ferreira Dblpfxpaulojpferreira}
+Type-assisted automatic garbage collection for lock-free data structures | Albert Mingkun Yang {Albert Mingkun Yang Dblpbggxaafb}; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb}
+A marshalled data format for pointers in relocatable data blocks | Nick Vrvilo {Nick Vrvilo Dblpcbxbahje}; Lechen Yu {Lechen Yu Dblpbfhxaehe}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Flexible and efficient memory object metadata | Zhengyang Liu {Zhengyang Liu Dblpjgxigbc}; John Criswell {John Criswell Dblpadxcbcc}
+Shadow state encoding for efficient monitoring of block-level properties | Kostyantyn Vorobyov {Kostyantyn Vorobyov Dblpiexbbegf}; Julien Signoles {Julien Signoles Dblpcgxdcic}; Nikolai Kosmatov {Nikolai Kosmatov Dblpjixdieh}
+Analyzing memory management methods on integrated CPU-GPU systems | Mohammad Dashti {Mohammad Dashti Dblpabxedbgyc}; Alexandra Fedorova {Alexandra Fedorova Dblphbxcfcb}
+Continuous checkpointing of HTM transactions in NVM | Ellis Giles {Ellis Giles Dblpbcjxcifa}; Kshitij A. Doshi {Kshitij A. Doshi Dblpjixdehi}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}
+RTHMS: a tool for data placement on hybrid memory system | Ivy Bo Peng {Ivy Bo Peng Dblpbgfxaaid}; Roberto Gioiosa {Roberto Gioiosa Dblpdjxccid}; Gokcen Kestor {Gokcen Kestor Dblpjbxjgjb}; Pietro Cicotti {Pietro Cicotti Dblpgjxebbb}; Erwin Laure {Erwin Laure Dblpbfxecca}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}
+What's in a name? going beyond allocation site names in heap analysis | Vini Kanvar {Vini Kanvar Dblpbedxheeg}; Uday P. Khedker {Uday P. Khedker Dblpkxudaypkhedker}
+A refinement hierarchy for free list memory allocators | Bin Fang {Bin Fang Dblpjexeaddye}; Mihaela Sighireanu {Mihaela Sighireanu Dblpchxbfdb}
+Avoiding consistency exceptions under strong memory models | Minjia Zhang {Minjia Zhang Dblpfixjadd}; Swarnendu Biswas {Swarnendu Biswas Dblpihxhgid}; Michael D. Bond {Michael D. Bond Dblpdgxcefd}

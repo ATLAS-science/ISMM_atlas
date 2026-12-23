@@ -1,0 +1,20 @@
+# ISMM 2010 (9th ISMM), held with PLDI 2010
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jan Vitek {Jan Vitek Dblpvxjanvitek} [organizer]; Doug Lea {Doug Lea Dblplxdouglea} [organizer]
+@session Papers | 
+Tracing garbage collection on highly parallel platforms | Katherine Barabash {Katherine Barabash Dblpjgxgdbe}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+Concurrent, parallel, real-time garbage-collection | Fridtjof Siebert {Fridtjof Siebert Dblpjbxbbde}
+Optimizations in a private nursery-based garbage collector | Todd A. Anderson {Todd A. Anderson Dblpjaxejbgyb}
+CETS: compiler enforced temporal safety for C | Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}; Jianzhou Zhao {Jianzhou Zhao Dblphhxbdij}; Milo M. K. Martin {Milo M. K. Martin Dblpcbxdjai}; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+PHALANX: parallel checking of expressive heap assertions | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; Eran Yahav {Eran Yahav Dblpfexfbdd}; Greta Yorsh {Greta Yorsh Dblpfaxghba}
+Memory, an elusive abstraction | Peter Sewell {Peter Sewell Dblphexbif}
+Collecting hollywood's garbage: avoiding space-leaks in composite events | Tomas Petricek {Tomas Petricek Dblpfaxibgg}; Don Syme {Don Syme Dblpccxciab}
+Speculative parallelization using state separation and multiple value prediction | Chen Tian {Chen Tian Dblpjexbcehyc}; Min Feng {Min Feng Dblpaexdhjjyb}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Improved replication-based incremental garbage collection for embedded systems | Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Hideya Iwasaki {Hideya Iwasaki Dblpfixechg}; Taiichi Yuasa {Taiichi Yuasa Dblpdaxddji}
+The locality of concurrent write barriers | Laurence Hellyer {Laurence Hellyer Dblpaexibgg}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}
+Efficient memory shadowing for 64-bit architectures | Qin Zhao {Qin Zhao Dblpcdxdegd}; Derek Bruening {Derek Bruening Dblpgjxfcfa}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+The economics of garbage collection | Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}; Mikel Luján {Mikel Luján Dblpdcxdbac}
+A graph theoretic approach to cache-conscious placement of data for direct mapped caches | Mirza Omer Beg {Mirza Omer Beg Dblpcaixahbh}; Peter van Beek {Peter van Beek Dblpbxpetervanbeek}
+Parametric inference of memory requirements for garbage collected languages | Elvira Albert {Elvira Albert Dblpaxelviraalbert}; Samir Genaim {Samir Genaim Dblpcexcigf}; Miguel Gómez-Zamalloa {Miguel Gómez-Zamalloa Dblpcgxggj}

@@ -1,0 +1,448 @@
+edition,year,kind,title,people,session,track,programme
+1,1992,session,Organizers,,,,ismm1992.txt
+1,1992,talk,Organizing committee,Yves Bekkers (organizer); Jacques Cohen (organizer),Organizers,,ismm1992.txt
+1,1992,session,Papers,,,,ismm1992.txt
+1,1992,paper,Uniprocessor Garbage Collection Techniques,Paul R. Wilson,Papers,,ismm1992.txt
+1,1992,paper,Collection Schemes for Distributed Garbage,Saleh E. Abdullahi; Eliot E. Miranda; Graem A. Ringwood,Papers,,ismm1992.txt
+1,1992,paper,Dynamic Memory Management for Sequential Logic Programming Languages,Yves Bekkers; Olivier Ridoux; Lucien Ungaro,Papers,,ismm1992.txt
+1,1992,paper,Comprehensive and Robust Garbage Collection in a Distributed System,Niels Christian Juul; Eric Jul,Papers,,ismm1992.txt
+1,1992,paper,Experience with a Fault-Tolerant Garbage Collector in a Distributed List System,David Plainfossé; Marc Shapiro,Papers,,ismm1992.txt
+1,1992,paper,Scalable Distributed Garbage Collection for Systems of Active Objects,Nalini Venkatasubramanian; Gul Agha; Carolyn L. Talcott,Papers,,ismm1992.txt
+1,1992,paper,Distributed Garbage Collection of Active Objects with No Global Synchronisation,Isabelle Puaut,Papers,,ismm1992.txt
+1,1992,paper,Memory Management for Parallel Tasks in Shared Memory,Koen Langendoen; Henk L. Muller; Willem G. Vree,Papers,,ismm1992.txt
+1,1992,paper,Incremental Multi-threaded Garbage Collection on Virtual Shared Memory Architectures,Thierry Le Sergent; Bernard Berthomieu,Papers,,ismm1992.txt
+1,1992,paper,Generational Garbage Collection for Lazy Graph Reduction,Julian Seward,Papers,,ismm1992.txt
+1,1992,paper,A Conservative Garbage Collector with Ambiguous Roots for Static Typechecking Languages,Emmanuel Chailloux,Papers,,ismm1992.txt
+1,1992,paper,An Efficient Implementation for Coroutines,Luis Mateu,Papers,,ismm1992.txt
+1,1992,paper,An Implementation of an Applicative File System,Brian C. Heck; David S. Wise,Papers,,ismm1992.txt
+1,1992,paper,A Compile-Time Memory-Reuse Scheme for Concurrent Logic Programs,S. Duvvuru; R. Sundararajan; Evan Tick; A. V. S. Sastry; L. Hansen; Xiaoxiong Zhong,Papers,,ismm1992.txt
+1,1992,paper,Finalization in the Collector Interface,Barry Hayes,Papers,,ismm1992.txt
+1,1992,paper,Precompiling C++ for Garbage Collection,Daniel R. Edelson,Papers,,ismm1992.txt
+1,1992,paper,GC-cooperative C++,A. Dain Samples,Papers,,ismm1992.txt
+1,1992,paper,Dynamic Revision of Choice Points during Garbage Collection in Prolog [II/III],Jean François Pique,Papers,,ismm1992.txt
+1,1992,paper,Ecological Memory Management in a Continuation Passing Prolog Engine,Paul Tarau,Papers,,ismm1992.txt
+1,1992,paper,Replication-Based Incremental Copying Collection,Scott Nettles; James W. O'Toole Jr.; David Pierce,Papers,,ismm1992.txt
+1,1992,paper,Atomic Garbage Collection,Elliot K. Kolodner; William E. Weihl,Papers,,ismm1992.txt
+1,1992,paper,Incremental Collection of Mature Objects,Richard L. Hudson; J. Eliot B. Moss,Papers,,ismm1992.txt
+1,1992,paper,Object Type Directed Garbage Collection To Improve Locality,Michael S. Lam; Paul R. Wilson; Thomas G. Moher,Papers,,ismm1992.txt
+1,1992,paper,Allocation Regions & Implementation Contracts,V. Delacour,Papers,,ismm1992.txt
+1,1992,paper,A Concurrent Generational Garbage Collector for a Parallel Graph Reducer,Niklas Röjemo,Papers,,ismm1992.txt
+1,1992,paper,Garbage Collection in Aurora: An Overview,Patrick Weemeeuw; Bart Demoen,Papers,,ismm1992.txt
+1,1992,paper,Collections and Garbage Collection,Simon C. Merrall; Julian A. Padget,Papers,,ismm1992.txt
+1,1992,paper,Memory Management and Garbage Collection of an Extended Common Lisp System for Massively Parallel SIMD Architecture,Taiichi Yuasa,Papers,,ismm1992.txt
+1,1992,paper,NREVERSAL of Fortune - The Thermodynamics of Garbage Collection,Henry G. Baker,Papers,,ismm1992.txt
+2,1995,session,Organizers,,,,ismm1995.txt
+2,1995,talk,Organizing committee,Henry G. Baker (organizer),Organizers,,ismm1995.txt
+2,1995,session,Papers,,,,ismm1995.txt
+2,1995,paper,Dynamic Storage Allocation: A Survey and Critical Review,Paul R. Wilson; Mark S. Johnstone; Michael Neely; David Boles,Papers,,ismm1995.txt
+2,1995,paper,Static Analysis Refuses to Stay Still: Prospects of Static Analysis for Dynamic Allocation (Abstract),Philip Wadler,Papers,,ismm1995.txt
+2,1995,paper,Compile-Time Garbage Collection for Lazy Functional Languages,Geoff W. Hamilton,Papers,,ismm1995.txt
+2,1995,paper,Generational Garbage Collection without Temporary Space Leaks for Lazy Functional Languages,Niklas Röjemo,Papers,,ismm1995.txt
+2,1995,paper,Complementary Garbage Collector,Shogo Matsui; Yoshio Tanaka; Atsushi Maeda; Masakazu Nakanishi,Papers,,ismm1995.txt
+2,1995,paper,Performance Tuning in a Customizable Collector,Giuseppe Attardi; Tito Flagella; Pietro Iglio,Papers,,ismm1995.txt
+2,1995,paper,MOA - A Fast Sliding Compaction Scheme for a Large Storage Space,Mitsugu Suzuki; Hiroshi Koide; Motoaki Terashima,Papers,,ismm1995.txt
+2,1995,paper,A Survey of Distributed Garbage Collection Techniques,David Plainfossé; Marc Shapiro,Papers,,ismm1995.txt
+2,1995,paper,Garbage Collection on an Open Network,Matthew Fuchs,Papers,,ismm1995.txt
+2,1995,paper,Indirect Mark and Sweep: A Distributed GC,José M. Piquer,Papers,,ismm1995.txt
+2,1995,paper,On-the-fly Global Garbage Collection Based on Partly Mark-Sweep,Munenori Maeda; Hiroki Konaka; Yutaka Ishikawa; Takashi Tomokiyo; Atsushi Hori; Jörg Nolte,Papers,,ismm1995.txt
+2,1995,paper,LEMMA: A Distributed Shared Memory with Global and Local Garbage Collection,David C. J. Matthews; Thierry Le Sergent,Papers,,ismm1995.txt
+2,1995,paper,One Pass Real-Time Generational Mark-Sweep Garbage Collection,Joe L. Armstrong; Robert Virding,Papers,,ismm1995.txt
+2,1995,paper,Garbage Collection for Control Systems,Boris Magnusson; Roger Henriksson,Papers,,ismm1995.txt
+2,1995,paper,A Garbage Collector for the Concurrent Real-Time Language Erlang,Robert Virding,Papers,,ismm1995.txt
+2,1995,paper,Progress in Hardware-Assisted Real-Time Garbage Collection,Kelvin D. Nilsen,Papers,,ismm1995.txt
+2,1995,paper,A Miss History-based Architecture for Cache Prefetching,Vidyadhar Phalke; B. Gopinath,Papers,,ismm1995.txt
+2,1995,paper,Memory Management in Flash-Memory Disks with Data Compression,Morten Kjelsø; Simon Jones,Papers,,ismm1995.txt
+3,1998,session,Organizers,,,,ismm1998.txt
+3,1998,talk,Organizing committee,Simon L. Peyton Jones (organizer); Richard E. Jones (organizer),Organizers,,ismm1998.txt
+3,1998,session,Papers,,,,ismm1998.txt
+3,1998,paper,A Compacting Incremental Collector and its Performance in a Production Quality Compiler,Martin Larose; Marc Feeley,Papers,,ismm1998.txt
+3,1998,paper,Combining Card Marking with Remembered Sets: How to Save Scanning Time,Alain Azagury; Elliot K. Kolodner; Erez Petrank; Zvi Yehudai,Papers,,ismm1998.txt
+3,1998,paper,Barrier Techniques for Incremental Tracing,Pekka P. Pirinen,Papers,,ismm1998.txt
+3,1998,paper,The Memory Fragmentation Problem: Solved?,Mark S. Johnstone; Paul R. Wilson,Papers,,ismm1998.txt
+3,1998,paper,Using Generational Garbage Collection To Implement Cache-Conscious Data Placement,Trishul M. Chilimbi; James R. Larus,Papers,,ismm1998.txt
+3,1998,paper,One-Bit Counts between Unique and Sticky,David J. Roth; David S. Wise,Papers,,ismm1998.txt
+3,1998,paper,Hierarchical Distributed Reference Counting,Luc Moreau,Papers,,ismm1998.txt
+3,1998,paper,Comparing Mostly-Copying and Mark-Sweep Conservative Collection,Frederick Smith; Greg Morrisett,Papers,,ismm1998.txt
+3,1998,paper,"A Non-Fragmenting NonMmoving, Garbage Collector",Gustavo Rodriguez-Rivera; Michael Spertus; Charles Fiterman,Papers,,ismm1998.txt
+3,1998,paper,Garbage Collection in Generic Libraries,Gor V. Nishanov; Sibylle Schupp,Papers,,ismm1998.txt
+3,1998,paper,Memory Management for Prolog with Tabling,Bart Demoen; Konstantinos Sagonas,Papers,,ismm1998.txt
+3,1998,paper,The Bits Between The Lambdas: Binary Data in a Lazy Functional Language,Malcolm Wallace; Colin Runciman,Papers,,ismm1998.txt
+3,1998,paper,A Memory-Efficient Real-Time Non-Copying Garbage Collector,Tian F. Lim; Przemyslaw Pardyak; Brian N. Bershad,Papers,,ismm1998.txt
+3,1998,paper,Guaranteeing Non-Disruptiveness and Real-Time Deadlines in an Incremental Garbage Collector,Fridtjof Siebert,Papers,,ismm1998.txt
+3,1998,paper,A Study of Large Object Spaces,Michael W. Hicks; Luke Hornof; Jonathan T. Moore; Scott Nettles,Papers,,ismm1998.txt
+3,1998,paper,Portable Run-Time Type Description for Conventional Compilers,Sheetal V. Kakkad; Mark S. Johnstone; Paul R. Wilson,Papers,,ismm1998.txt
+3,1998,paper,Compiler Support to Customize the Mark and Sweep Algorithm,Dominique Colnet; Philippe Coucaud; Olivier Zendra,Papers,,ismm1998.txt
+3,1998,paper,Very Concurrent Mark-&-Sweep Garbage Collection without Fine-Grain Synchronization,Lorenz Huelsbergen; Phil Winterbottom,Papers,,ismm1998.txt
+3,1998,paper,Memory Allocation for Long-Running Server Applications,Per-Åke Larson; Murali Krishnan,Papers,,ismm1998.txt
+3,1998,paper,A Brief Introduction to Regions,Mads Tofte,Papers,,ismm1998.txt
+4,2000,session,Organizers,,,,ismm2000.txt
+4,2000,talk,Organizing committee,Craig Chambers (organizer); Antony L. Hosking (organizer),Organizers,,ismm2000.txt
+4,2000,session,Papers,,,,ismm2000.txt
+4,2000,paper,On the Type Accuracy of Garbage Collection,Martin Hirzel; Amer Diwan,Papers,,ismm2000.txt
+4,2000,paper,On the Effectiveness of GC in Java,Ran Shaham; Elliot K. Kolodner; Shmuel Sagiv,Papers,,ismm2000.txt
+4,2000,paper,Thread-Specific Heaps for Multi-Threaded Programs,Bjarne Steensgaard,Papers,,ismm2000.txt
+4,2000,paper,A Region-Based Memory Manager for Prolog,Henning Makholm,Papers,,ismm2000.txt
+4,2000,paper,Designing a Trace Format for Heap Allocation Events,Trishul M. Chilimbi; Richard E. Jones; Benjamin G. Zorn,Papers,,ismm2000.txt
+4,2000,paper,Compact Garbage Collection Tables,David Tarditi,Papers,,ismm2000.txt
+4,2000,paper,Reducing Garbage Collector Cache Misses,Hans-Juergen Boehm,Papers,,ismm2000.txt
+4,2000,paper,Memory Allocation with Lazy Fits,Yoo C. Chung; Soo-Mook Moon,Papers,,ismm2000.txt
+4,2000,paper,Conservative Garbage Collection for General Memory Allocators,Gustavo Rodriguez-Rivera; Michael Spertus; Charles Fiterman,Papers,,ismm2000.txt
+4,2000,paper,Concurrent Garbage Collection UsingHardware-Assisted Profiling,Timothy H. Heil; James E. Smith,Papers,,ismm2000.txt
+4,2000,paper,Concurrent Garbage Collection Using Program Slices on Multithreaded Processors,Manoj Plakal; Charles N. Fischer,Papers,,ismm2000.txt
+4,2000,paper,Cycles to Recycle: Garbage Collection on the IA-64,Richard L. Hudson; J. Eliot B. Moss; Sreenivas Subramoney; Weldon Washburn,Papers,,ismm2000.txt
+4,2000,paper,The Case for Profile-Directed Selection of Garbage Collectors,Robert P. Fitzgerald; David Tarditi,Papers,,ismm2000.txt
+4,2000,paper,Efficient Object Sampling via Weak References,Ole Agesen; Alex Garthwaite,Papers,,ismm2000.txt
+4,2000,paper,Dynamic Adaptive Pre-Tenuring,Tim Harris,Papers,,ismm2000.txt
+4,2000,paper,On Models for Object Lifetimes,Darko Stefanovic; Kathryn S. McKinley; J. Eliot B. Moss,Papers,,ismm2000.txt
+4,2000,paper,A Generational Mostly-Concurrent Garbage Collector,Tony Printezis; David Detlefs,Papers,,ismm2000.txt
+4,2000,paper,Implementing an On-the-Fly Garbage Collector for Java,Tamar Domani; Elliot K. Kolodner; Ethan Lewis; Eliot E. Salant; Katherine Barabash; Itai Lahan; Yossi Levanoni; Erez Petrank; Igor Yanover,Papers,,ismm2000.txt
+4,2000,paper,Diffusion Tree Restructuring for Indirect Reference Counting,Peter Dickman,Papers,,ismm2000.txt
+5,2002,session,Organizers,,,,ismm2002.txt
+5,2002,talk,Organizing committee,Hans-Juergen Boehm (organizer); David Detlefs (organizer),Organizers,,ismm2002.txt
+5,2002,session,Papers,,,,ismm2002.txt
+5,2002,paper,Applying priorities to memory allocation,Sven Gestegard Robertz,Papers,,ismm2002.txt
+5,2002,paper,Reducing pause time of conservative collectors,Toshio Endo; Kenjiro Taura,Papers,,ismm2002.txt
+5,2002,paper,Automated discovery of scoped memory regions for real-time Java,Morgan Deters; Ron K. Cytron,Papers,,ismm2002.txt
+5,2002,paper,Understanding the connectivity of heap objects,Martin Hirzel; Johannes Henkel; Amer Diwan; Michael Hind,Papers,,ismm2002.txt
+5,2002,paper,Visualising the train garbage collector,Tony Printezis; Alex Garthwaite,Papers,,ismm2002.txt
+5,2002,paper,Estimating the impact of heap liveness information on space consumption in Java,Ran Shaham; Elliot K. Kolodner; Shmuel Sagiv,Papers,,ismm2002.txt
+5,2002,paper,Thread-local heaps for Java,Tamar Domani; Gal Goldshtein; Elliot K. Kolodner; Ethan Lewis; Erez Petrank; Dafna Sheinwald,Papers,,ismm2002.txt
+5,2002,paper,Heap architectures for concurrent languages using message passing,Erik Johansson; Konstantinos Sagonas; Jesper Wilhelmsson,Papers,,ismm2002.txt
+5,2002,paper,An algorithm for parallel incremental compaction,Ori Ben-Yitzhak; Irit Goft; Elliot K. Kolodner; Kean Kuiper; Victor Leikehman,Papers,,ismm2002.txt
+5,2002,paper,Using passive object garbage collection algorithms for garbage collection of active objects,Abhay Vardhan; Gul Agha,Papers,,ismm2002.txt
+5,2002,paper,Adaptive caching for demand prepaging,Scott F. Kaplan; Lyle A. McGeoch; Megan F. Cole,Papers,,ismm2002.txt
+5,2002,paper,"An adaptive, region-based allocator for java",Feng Qian; Laurie J. Hendren,Papers,,ismm2002.txt
+5,2002,paper,Dynamic memory management for programmable devices,Sanjeev Kumar; Kai Li,Papers,,ismm2002.txt
+5,2002,paper,Accurate garbage collection in an uncooperative environment,Fergus Henderson,Papers,,ismm2002.txt
+5,2002,paper,Software caching vs. prefetching,Aneesh Aggarwal,Papers,,ismm2002.txt
+5,2002,paper,Mostly lock-free malloc,David Dice; Alex Garthwaite,Papers,,ismm2002.txt
+5,2002,paper,In or out?: putting write barriers in their place,Stephen M. Blackburn; Kathryn S. McKinley,Papers,,ismm2002.txt
+6,2004,session,Organizers,,,,ismm2004.txt
+6,2004,talk,Organizing committee,David F. Bacon (organizer); Amer Diwan (organizer),Organizers,,ismm2004.txt
+6,2004,session,Papers,,,,ismm2004.txt
+6,2004,paper,Write barrier elision for concurrent garbage collectors,Martin T. Vechev; David F. Bacon,Papers,,ismm2004.txt
+6,2004,paper,Mostly concurrent compaction for mark-sweep GC,Yoav Ossia; Ori Ben-Yitzhak; Marc Segal,Papers,,ismm2004.txt
+6,2004,paper,Garbage-first garbage collection,David Detlefs; Christine H. Flood; Steve Heller; Tony Printezis,Papers,,ismm2004.txt
+6,2004,paper,Dynamic selection of application-specific garbage collectors,Sunil Soman; Chandra Krintz; David F. Bacon,Papers,,ismm2004.txt
+6,2004,paper,Automatic heap sizing: taking real memory into account,Ting Yang; Matthew Hertz; Emery D. Berger; Scott F. Kaplan; J. Eliot B. Moss,Papers,,ismm2004.txt
+6,2004,paper,Experience with safe manual memory-management in cyclone,Michael W. Hicks; Greg Morrisett; Dan Grossman; Trevor Jim,Papers,,ismm2004.txt
+6,2004,paper,Region analysis and transformation for Java programs,Sigmund Cherem; Radu Rugina,Papers,,ismm2004.txt
+6,2004,paper,Experiments on the effectiveness of an automatic insertion of memory reuses into ML-like programs,Oukseh Lee; Kwangkeun Yi,Papers,,ismm2004.txt
+6,2004,paper,General adaptive replacement policies,Yannis Smaragdakis,Papers,,ismm2004.txt
+6,2004,paper,Memory accounting without partitions,Adam Wick; Matthew Flatt,Papers,,ismm2004.txt
+6,2004,paper,Field level analysis for heap space optimization in embedded java environments,Guangyu Chen; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin,Papers,,ismm2004.txt
+6,2004,paper,Barriers: friend or foe?,Stephen M. Blackburn; Antony L. Hosking,Papers,,ismm2004.txt
+6,2004,paper,Dynamic object sampling for pretenuring,Maria Jump; Stephen M. Blackburn; Kathryn S. McKinley,Papers,,ismm2004.txt
+6,2004,paper,Exploring the barrier to entry: incremental generational garbage collection for Haskell,Andrew M. Cheadle; A. J. Field; Simon Marlow; Simon L. Peyton Jones; Ronald Lyndon While,Papers,,ismm2004.txt
+7,2006,session,Organizers,,,,ismm2006.txt
+7,2006,talk,Organizing committee,Erez Petrank (organizer); J. Eliot B. Moss (organizer),Organizers,,ismm2006.txt
+7,2006,session,Papers,,,,ismm2006.txt
+7,2006,paper,Memory management challenges in the power-aware computing era,Avi Mendelson,Papers,,ismm2006.txt
+7,2006,paper,A true hardware read barrier,Matthias Meyer,Papers,,ismm2006.txt
+7,2006,paper,Reducing generational copy reserve overhead with fallback compaction,Phil McGachey; Antony L. Hosking,Papers,,ismm2006.txt
+7,2006,paper,Mark and split,Konstantinos Sagonas; Jesper Wilhelmsson,Papers,,ismm2006.txt
+7,2006,paper,"Portable, mostly-concurrent, mostly-copying garbage collection for multi-processors",Antony L. Hosking,Papers,,ismm2006.txt
+7,2006,paper,Improving locality with parallel hierarchical copying GC,David Siegwart; Martin Hirzel,Papers,,ismm2006.txt
+7,2006,paper,Task-aware garbage collection in a multi-tasking virtual machine,Sunil Soman; Laurent Daynès; Chandra Krintz,Papers,,ismm2006.txt
+7,2006,paper,McRT-Malloc: a scalable transactional memory allocator,Richard L. Hudson; Bratin Saha; Ali-Reza Adl-Tabatabai; Ben Hertzberg,Papers,,ismm2006.txt
+7,2006,paper,Scalable locality-conscious multithreaded memory allocation,Scott Schneider; Christos D. Antonopoulos; Dimitrios S. Nikolopoulos,Papers,,ismm2006.txt
+7,2006,paper,Decomposing memory performance: data structures and phases,Kartik K. Agaram; Stephen W. Keckler; Calvin Lin; Kathryn S. McKinley,Papers,,ismm2006.txt
+7,2006,paper,Memory-manager/scheduler co-design: optimizing event-driven servers to improve cache behavior,Sapan Bhatia; Charles Consel; Julia Lawall,Papers,,ismm2006.txt
+7,2006,paper,Visualising dynamic memory allocators,Andrew M. Cheadle; A. J. Field; J. W. Ayres; Neil Dunn; Richard A. Hayden; Johan Nyström-Persson,Papers,,ismm2006.txt
+7,2006,paper,Formal semantics of weak references,Kevin Donnelly; J. J. Hallett; Assaf J. Kfoury,Papers,,ismm2006.txt
+7,2006,paper,Compile-time deallocation of individual objects,Sigmund Cherem; Radu Rugina,Papers,,ismm2006.txt
+7,2006,paper,Compiler optimizations for nondeferred reference-counting garbage collection,Pramod G. Joisha,Papers,,ismm2006.txt
+7,2006,paper,Optimistic stack allocation for java-like languages,Erik Corry,Papers,,ismm2006.txt
+7,2006,paper,Program-level adaptive memory management,Chengliang Zhang; Kirk Kelsey; Xipeng Shen; Chen Ding; Matthew Hertz; Mitsunori Ogihara,Papers,,ismm2006.txt
+7,2006,paper,Fast and efficient partial code reordering: taking advantage of dynamic recompilatior,Xianglong Huang; Stephen M. Blackburn; David Grove; Kathryn S. McKinley,Papers,,ismm2006.txt
+8,2007,session,Organizers,,,,ismm2007.txt
+8,2007,talk,Organizing committee,Greg Morrisett (organizer); Shmuel Sagiv (organizer),Organizers,,ismm2007.txt
+8,2007,session,Papers,,,,ismm2007.txt
+8,2007,paper,Separation logic and concurrent resource management,Peter W. O'Hearn,Papers,,ismm2007.txt
+8,2007,paper,Safe manual memory management,David Gay; Robert Ennals; Eric A. Brewer,Papers,,ismm2007.txt
+8,2007,paper,Detecting and eliminating memory leaks using cyclic memory allocation,Huu Hai Nguyen; Martin C. Rinard,Papers,,ismm2007.txt
+8,2007,paper,Path: page access tracking to improve memory management,Reza Azimi; Livio Soares; Michael Stumm; Thomas Walsh; Angela Demke Brown,Papers,,ismm2007.txt
+8,2007,paper,Effective prefetch for mark-sweep garbage collection,Robin Garner; Stephen M. Blackburn; Daniel Frampton,Papers,,ismm2007.txt
+8,2007,paper,Accordion arrays,Craig B. Zilles,Papers,,ismm2007.txt
+8,2007,paper,Decrypting the Java gene pool,Sebastien Marion; Richard E. Jones; Chris Ryder,Papers,,ismm2007.txt
+8,2007,paper,Allocation-phase aware thread scheduling policies to improve garbage collection performance,Feng Xian; Witawas Srisa-an; Hong Jiang,Papers,,ismm2007.txt
+8,2007,paper,Intelligent selection of application-specific garbage collectors,Jeremy Singer; Gavin Brown; Ian Watson; John Cavazos,Papers,,ismm2007.txt
+8,2007,paper,NVIDIA cuda software and gpu parallel computing architecture,David Blair Kirk,Papers,,ismm2007.txt
+8,2007,paper,Heap space analysis for java bytecode,Elvira Albert; Samir Genaim; Miguel Gómez-Zamalloa,Papers,,ismm2007.txt
+8,2007,paper,Uniqueness inference for compile-time object deallocation,Sigmund Cherem; Radu Rugina,Papers,,ismm2007.txt
+8,2007,paper,A correct and useful incremental copying garbage collector,Martin Kero; Johan Nordlander; Per Lindgren,Papers,,ismm2007.txt
+8,2007,paper,Overlooking roots: a framework for making nondeferred reference-counting garbage collection fast,Pramod G. Joisha,Papers,,ismm2007.txt
+8,2007,paper,Stopless: a real-time garbage collector for multiprocessors,Filip Pizlo; Daniel Frampton; Erez Petrank; Bjarne Steensgaard,Papers,,ismm2007.txt
+8,2007,paper,"Mark-sweep or copying?: a ""best of both worlds"" algorithm and a hardware-supported real-time implementation",Sylvain Stanchina; Matthias Meyer,Papers,,ismm2007.txt
+9,2008,session,Organizers,,,,ismm2008.txt
+9,2008,talk,Organizing committee,Richard E. Jones (organizer); Stephen M. Blackburn (organizer),Organizers,,ismm2008.txt
+9,2008,session,Papers,,,,ismm2008.txt
+9,2008,paper,The CLOSER: automating resource management in java,Isil Dillig; Thomas Dillig; Eran Yahav; Satish Chandra,Papers,,ismm2008.txt
+9,2008,paper,Parallel generational-copying garbage collection with a block-structured heap,Simon Marlow; Tim Harris; Roshan P. James; Simon L. Peyton Jones,Papers,,ismm2008.txt
+9,2008,paper,Limits of parallel marking garbage collection,Fridtjof Siebert,Papers,,ismm2008.txt
+9,2008,paper,Efficient dynamic heap allocation of scratch-pad memory,Ross McIlroy; Peter Dickman; Joe Sventek,Papers,,ismm2008.txt
+9,2008,paper,Supporting superpage allocation without additional hardware support,Mel Gorman; Patrick Healy,Papers,,ismm2008.txt
+9,2008,paper,Memory management for self-adjusting computation,Matthew A. Hammer; Umut A. Acar,Papers,,ismm2008.txt
+9,2008,paper,Runtime support for region-based memory management in Mercury,Quan Phan; Zoltan Somogyi; Gerda Janssens,Papers,,ismm2008.txt
+9,2008,paper,A reference-counting garbage collection algorithmfor cyclical functional programming,Baltasar Trancón y Widemann,Papers,,ismm2008.txt
+9,2008,paper,Path specialization: reducing phased execution overheads,Filip Pizlo; Erez Petrank; Bjarne Steensgaard,Papers,,ismm2008.txt
+9,2008,paper,Sampling-based program locality approximation,Yutao Zhong; Wentao Chang,Papers,,ismm2008.txt
+9,2008,paper,MPADS: memory-pooling-assisted data splitting,Stephen Curial; Peng Zhao; José Nelson Amaral; Yaoqing Gao; Shimin Cui; Raúl Silvera; Roch Archambault,Papers,,ismm2008.txt
+9,2008,paper,No bit left behind: the limits of heap data compression,Jennifer B. Sartor; Martin Hirzel; Kathryn S. McKinley,Papers,,ismm2008.txt
+9,2008,paper,A study of java object demographics,Richard E. Jones; Chris Ryder,Papers,,ismm2008.txt
+9,2008,paper,Practical memory leak detector based on parameterized procedural summaries,Yungbum Jung; Kwangkeun Yi,Papers,,ismm2008.txt
+9,2008,paper,Parametric prediction of heap memory requirements,Víctor A. Braberman; Federico Javier Fernández; Diego Garbervetsky; Sergio Yovine,Papers,,ismm2008.txt
+9,2008,paper,Analysing memory resource bounds for low-level programs,Wei-Ngan Chin; Huu Hai Nguyen; Corneliu Popeea; Shengchao Qin,Papers,,ismm2008.txt
+10,2009,session,Organizers,,,,ismm2009.txt
+10,2009,talk,Organizing committee,Hillel Kolodner (organizer); Guy L. Steele Jr. (organizer),Organizers,,ismm2009.txt
+10,2009,session,Papers,,,,ismm2009.txt
+10,2009,paper,"Modeling, analysis and throughput optimization of a generational garbage collector",David Vengerov,Papers,,ismm2009.txt
+10,2009,paper,A new approach to parallelising tracing algorithms,Cosmin E. Oancea; Alan Mycroft; Stephen M. Watt,Papers,,ismm2009.txt
+10,2009,paper,Scalable support for multithreaded applications on dynamic binary instrumentation systems,Kim M. Hazelwood; Greg Lueck; Robert Cohn,Papers,,ismm2009.txt
+10,2009,paper,Garbage collection in the next C++ standard,Hans-Juergen Boehm; Mike Spertus,Papers,,ismm2009.txt
+10,2009,paper,Precise garbage collection for C,Jon Rafkind; Adam Wick; John Regehr; Matthew Flatt,Papers,,ismm2009.txt
+10,2009,paper,Self-recovery in server programs,Vijay Nagarajan; Dennis Jeffrey; Rajiv Gupta,Papers,,ismm2009.txt
+10,2009,paper,Investigating the effects of using different nursery sizing policies on performance,Xiaohua Guan; Witawas Srisa-an; ChengHuan Jia,Papers,,ismm2009.txt
+10,2009,paper,Placement optimization using data context collected during garbage collection,Mauricio J. Serrano; Xiaotong Zhuang,Papers,,ismm2009.txt
+10,2009,paper,Efficient alias set analysis using SSA form,Nomair A. Naeem; Ondrej Lhoták,Papers,,ismm2009.txt
+10,2009,paper,Identification of logically related heap regions,Mark Marron; Deepak Kapur; Manuel V. Hermenegildo,Papers,,ismm2009.txt
+10,2009,paper,A component model of spatial locality,Xiaoming Gu; Ian Christopher; Tongxin Bai; Chengliang Zhang; Chen Ding,Papers,,ismm2009.txt
+10,2009,paper,Two memory allocators that use hints to improve locality,Alin Jula; Lawrence Rauchwerger,Papers,,ismm2009.txt
+10,2009,paper,Dynamic shape analysis via degree metrics,Maria Jump; Kathryn S. McKinley,Papers,,ismm2009.txt
+10,2009,paper,Live heap space analysis for languages with garbage collection,Elvira Albert; Samir Genaim; Miguel Gómez-Zamalloa,Papers,,ismm2009.txt
+10,2009,paper,Parametric heap usage analysis for functional programs,Leena Unnikrishnan; Scott D. Stoller,Papers,,ismm2009.txt
+11,2010,session,Organizers,,,,ismm2010.txt
+11,2010,talk,Organizing committee,Jan Vitek (organizer); Doug Lea (organizer),Organizers,,ismm2010.txt
+11,2010,session,Papers,,,,ismm2010.txt
+11,2010,paper,Tracing garbage collection on highly parallel platforms,Katherine Barabash; Erez Petrank,Papers,,ismm2010.txt
+11,2010,paper,"Concurrent, parallel, real-time garbage-collection",Fridtjof Siebert,Papers,,ismm2010.txt
+11,2010,paper,Optimizations in a private nursery-based garbage collector,Todd A. Anderson,Papers,,ismm2010.txt
+11,2010,paper,CETS: compiler enforced temporal safety for C,Santosh Nagarakatte; Jianzhou Zhao; Milo M. K. Martin; Steve Zdancewic,Papers,,ismm2010.txt
+11,2010,paper,PHALANX: parallel checking of expressive heap assertions,Martin T. Vechev; Eran Yahav; Greta Yorsh,Papers,,ismm2010.txt
+11,2010,paper,"Memory, an elusive abstraction",Peter Sewell,Papers,,ismm2010.txt
+11,2010,paper,Collecting hollywood's garbage: avoiding space-leaks in composite events,Tomas Petricek; Don Syme,Papers,,ismm2010.txt
+11,2010,paper,Speculative parallelization using state separation and multiple value prediction,Chen Tian; Min Feng; Rajiv Gupta,Papers,,ismm2010.txt
+11,2010,paper,Improved replication-based incremental garbage collection for embedded systems,Tomoharu Ugawa; Hideya Iwasaki; Taiichi Yuasa,Papers,,ismm2010.txt
+11,2010,paper,The locality of concurrent write barriers,Laurence Hellyer; Richard E. Jones; Antony L. Hosking,Papers,,ismm2010.txt
+11,2010,paper,Efficient memory shadowing for 64-bit architectures,Qin Zhao; Derek Bruening; Saman P. Amarasinghe,Papers,,ismm2010.txt
+11,2010,paper,The economics of garbage collection,Jeremy Singer; Richard E. Jones; Gavin Brown; Mikel Luján,Papers,,ismm2010.txt
+11,2010,paper,A graph theoretic approach to cache-conscious placement of data for direct mapped caches,Mirza Omer Beg; Peter van Beek,Papers,,ismm2010.txt
+11,2010,paper,Parametric inference of memory requirements for garbage collected languages,Elvira Albert; Samir Genaim; Miguel Gómez-Zamalloa,Papers,,ismm2010.txt
+12,2011,session,Organizers,,,,ismm2011.txt
+12,2011,talk,Organizing committee,Hans-Juergen Boehm (organizer); David F. Bacon (organizer),Organizers,,ismm2011.txt
+12,2011,session,Papers,,,,ismm2011.txt
+12,2011,paper,Iterative data-parallel mark&sweep on a GPU,Ronald Veldema; Michael Philippsen,Papers,,ismm2011.txt
+12,2011,paper,Memory management in NUMA multicore systems: trapped between cache contention and interconnect overhead,Zoltan Majó; Thomas R. Gross,Papers,,ismm2011.txt
+12,2011,paper,Multicore garbage collection with local heaps,Simon Marlow; Simon L. Peyton Jones,Papers,,ismm2011.txt
+12,2011,paper,A comprehensive evaluation of object scanning techniques,Robin Garner; Stephen M. Blackburn; Daniel Frampton,Papers,,ismm2011.txt
+12,2011,paper,On the theory and potential of LRU-MRU collaborative cache management,Xiaoming Gu; Chen Ding,Papers,,ismm2011.txt
+12,2011,paper,Cache index-aware memory allocation,Yehuda Afek; David Dice; Adam Morrison,Papers,,ismm2011.txt
+12,2011,paper,"Waste not, want not: resource-based garbage collection in a shared environment",Matthew Hertz; Stephen Kane; Elizabeth Keudel; Tongxin Bai; Chen Ding; Xiaoming Gu; Jonathan E. Bard,Papers,,ismm2011.txt
+12,2011,paper,"Memory systems in the many-core era: challenges, opportunities, and solution directions",Onur Mutlu,Papers,,ismm2011.txt
+12,2011,paper,C4: the continuously concurrent compacting collector,Gil Tene; Balaji Iyengar; Michael Wolf,Papers,,ismm2011.txt
+12,2011,paper,Handles revisited: optimising performance and memory costs in a real-time collector,Tomas Kalibera; Richard E. Jones,Papers,,ismm2011.txt
+12,2011,paper,Short-term memory for self-collecting mutators,Martin Aigner; Andreas Haas; Christoph M. Kirsch; Michael Lippautz; Ana Sokolova; Stephanie Stroka; Andreas Unterweger,Papers,,ismm2011.txt
+12,2011,paper,Garbage collection auto-tuning for Java mapreduce on multi-cores,Jeremy Singer; George Kovoor; Gavin Brown; Mikel Luján,Papers,,ismm2011.txt
+12,2011,paper,Compartmental memory management in a modern web browser,Gregor Wagner; Andreas Gal; Christian Wimmer; Brendan Eich; Michael Franz,Papers,,ismm2011.txt
+12,2011,paper,"Integrated symbol table, engine and heap memory management in multi-engine prolog",Paul Tarau,Papers,,ismm2011.txt
+13,2012,session,Organizers,,,,ismm2012.txt
+13,2012,talk,Organizing committee,Martin T. Vechev (organizer); Kathryn S. McKinley (organizer),Organizers,,ismm2012.txt
+13,2012,session,Papers,,,,ismm2012.txt
+13,2012,paper,Why is your web browser using so much memory?,Robert O'Callahan,Papers,,ismm2012.txt
+13,2012,paper,Memory management for many-core processors with software configurable locality policies,Jin Zhou; Brian Demsky,Papers,,ismm2012.txt
+13,2012,paper,"The myrmics memory allocator: hierarchical, message-passing allocation for global address spaces",Spyros Lyberis; Polyvios Pratikakis; Dimitrios S. Nikolopoulos; Martin Schulz; Todd Gamblin; Bronis R. de Supinski,Papers,,ismm2012.txt
+13,2012,paper,GPUs as an opportunity for offloading garbage collection,Martin Maas; Philip Reames; Jeffrey Morlan; Krste Asanovic; Anthony D. Joseph; John Kubiatowicz,Papers,,ismm2012.txt
+13,2012,paper,"Barriers reconsidered, friendlier still!",Xi Yang; Stephen M. Blackburn; Daniel Frampton; Antony L. Hosking,Papers,,ismm2012.txt
+13,2012,paper,Eliminating read barriers through procrastination and cleanliness,K. C. Sivaramakrishnan; Lukasz Ziarek; Suresh Jagannathan,Papers,,ismm2012.txt
+13,2012,paper,Scalable concurrent and parallel mark,Balaji Iyengar; Edward F. Gehringer; Michael Wolf; Karthikeyan Manivannan,Papers,,ismm2012.txt
+13,2012,paper,Down for the count? Getting reference counting back in the ring,Rifat Shahriyar; Stephen M. Blackburn; Daniel Frampton,Papers,,ismm2012.txt
+13,2012,paper,The Collie: a wait-free compacting collector,Balaji Iyengar; Gil Tene; Michael Wolf; Edward F. Gehringer,Papers,,ismm2012.txt
+13,2012,paper,new Scala() instance of Java: a comparison of the memory behaviour of Java and Scala programs,Andreas Sewe; Mira Mezini; Aibek Sarimbekov; Danilo Ansaloni; Walter Binder; Nathan P. Ricci; Samuel Z. Guyer,Papers,,ismm2012.txt
+13,2012,paper,A generalized theory of collaborative caching,Xiaoming Gu; Chen Ding,Papers,,ismm2012.txt
+13,2012,paper,Exploiting the structure of the constraint graph for efficient points-to analysis,Rupesh Nasre,Papers,,ismm2012.txt
+13,2012,paper,Identifying the sources of cache misses in Java programs without relying on hardware counters,Hiroshi Inoue; Toshio Nakatani,Papers,,ismm2012.txt
+14,2013,session,Organizers,,,,ismm2013.txt
+14,2013,talk,Organizing committee,Perry Cheng (organizer); Erez Petrank (organizer),Organizers,,ismm2013.txt
+14,2013,session,Papers,,,,ismm2013.txt
+14,2013,paper,Safety-first approach to memory consistency models,Madanlal Musuvathi,Papers,,ismm2013.txt
+14,2013,paper,Towards hinted collection: annotations for decreasing garbage collector pause times,Philip Reames; George C. Necula,Papers,,ismm2013.txt
+14,2013,paper,Adaptive scanning reduces sweep time for the Lisp2 mark-compact garbage collector,Kazuya Morikawa; Tomoharu Ugawa; Hideya Iwasaki,Papers,,ismm2013.txt
+14,2013,paper,Control theory for principled heap sizing,David Robert White; Jeremy Singer; Jonathan M. Aitken; Richard E. Jones,Papers,,ismm2013.txt
+14,2013,paper,Pacman: program-assisted cache management,Jacob Brock; Xiaoming Gu; Bin Bao; Chen Ding,Papers,,ismm2013.txt
+14,2013,paper,Generating sound and effective memory debuggers,Yan Wang; Iulian Neamtiu; Rajiv Gupta,Papers,,ismm2013.txt
+14,2013,paper,Rigorous benchmarking in reasonable time,Tomas Kalibera; Richard E. Jones,Papers,,ismm2013.txt
+14,2013,paper,ACDC: towards a universal mutator for benchmarking heap management systems,Martin Aigner; Christoph M. Kirsch,Papers,,ismm2013.txt
+14,2013,paper,Precise and scalable context-sensitive pointer analysis via value flow graph,Lian Li; Cristina Cifuentes; Nathan Keynes,Papers,,ismm2013.txt
+14,2013,paper,Analyzing memory ownership patterns in C libraries,Tristan Ravitch; Ben Liblit,Papers,,ismm2013.txt
+14,2013,paper,Elephant tracks: portable production of complete and precise gc traces,Nathan P. Ricci; Samuel Z. Guyer; J. Eliot B. Moss,Papers,,ismm2013.txt
+14,2013,paper,A bloat-aware design for big data applications,Yingyi Bu; Vinayak R. Borkar; Guoqing Harry Xu; Michael J. Carey,Papers,,ismm2013.txt
+15,2014,session,Organizers,,,,ismm2014.txt
+15,2014,talk,Organizing committee,David Grove (organizer); Samuel Z. Guyer (organizer),Organizers,,ismm2014.txt
+15,2014,session,Papers,,,,ismm2014.txt
+15,2014,paper,Use of the JVM at twitter: a bird's eye view,Tony Printezis,Papers,,ismm2014.txt
+15,2014,paper,M3: high-performance memory management from off-the-shelf components,David Terei; Alex Aiken; Jan Vitek,Papers,,ismm2014.txt
+15,2014,paper,Allocation folding based on dominance,Daniel Clifford; Hannes Payer; Michael Starzinger; Ben L. Titzer,Papers,,ismm2014.txt
+15,2014,paper,Push-pull constraint graph for efficient points-to analysis,Bollu Ratnakar; Rupesh Nasre,Papers,,ismm2014.txt
+15,2014,paper,"Sticky tries: fast insertions, fast lookups, no deletions for large key universes",Pramod G. Joisha,Papers,,ismm2014.txt
+15,2014,paper,"Concurrent, parallel garbage collection in linear time",Steven R. Brandt; Hari Krishnan; Gokarna Sharma; Costas Busch,Papers,,ismm2014.txt
+15,2014,paper,Reference object processing in on-the-fly garbage collection,Tomoharu Ugawa; Richard E. Jones; Carl G. Ritson,Papers,,ismm2014.txt
+15,2014,paper,Modeling heap data growth using average liveness,Pengcheng Li; Chen Ding; Hao Luo,Papers,,ismm2014.txt
+15,2014,paper,JDMM: a java memory model for non-cache-coherent memory architectures,Foivos S. Zakkak; Polyvios Pratikakis,Papers,,ismm2014.txt
+15,2014,paper,Massive atomics for massive parallelism on GPUs,Ian J. Egielski; Jesse Huang; Eddy Zheng Zhang,Papers,,ismm2014.txt
+15,2014,paper,Exploring garbage collection with haswell hardware transactional memory,Carl G. Ritson; Tomoharu Ugawa; Richard E. Jones,Papers,,ismm2014.txt
+15,2014,paper,Parallel real-time garbage collection of multiple heaps in reconfigurable hardware,David F. Bacon; Perry Cheng; Sunil Shukla,Papers,,ismm2014.txt
+16,2015,session,Organizers,,,,ismm2015.txt
+16,2015,talk,Organizing committee,Antony L. Hosking (organizer); Michael D. Bond (organizer),Organizers,,ismm2015.txt
+16,2015,session,Papers,,,,ismm2015.txt
+16,2015,paper,Controlling physical memory fragmentation in mobile systems,Sang-Hoon Kim; Sejun Kwon; Jin-Soo Kim; Jinkyu Jeong,Papers,,ismm2015.txt
+16,2015,paper,Don't race the memory bus: taming the GC leadfoot,Ahmed Hussein; Antony L. Hosking; Mathias Payer; Christopher A. Vick,Papers,,ismm2015.txt
+16,2015,paper,Data structure aware garbage collector,Nachshon Cohen; Erez Petrank,Papers,,ismm2015.txt
+16,2015,paper,SuperMalloc: a super fast multithreaded malloc for 64-bit machines,Bradley C. Kuszmaul,Papers,,ismm2015.txt
+16,2015,paper,Concurrent compaction using a field pinning protocol,Erik Österlund; Welf Löwe,Papers,,ismm2015.txt
+16,2015,paper,Stop and go: understanding yieldpoint behavior,Yi Lin; Kunshan Wang; Stephen M. Blackburn; Antony L. Hosking; Michael Norrish,Papers,,ismm2015.txt
+16,2015,paper,Safe and efficient hybrid memory management for Java,Liviu Codrut Stancu; Christian Wimmer; Stefan Brunthaler; Per Larsen; Michael Franz,Papers,,ismm2015.txt
+16,2015,paper,A partial read barrier for efficient support of live object-oriented programming,Eliot Miranda; Clément Béra,Papers,,ismm2015.txt
+16,2015,paper,Memento mori: dynamic allocation-site-based optimizations,Daniel Clifford; Hannes Payer; Michael Stanton; Ben L. Titzer,Papers,,ismm2015.txt
+16,2015,paper,Recycling trash in cache,Jonathan A. Shidal; Ari J. Spilo; Paul T. Scheid; Ron K. Cytron; Krishna M. Kavi,Papers,,ismm2015.txt
+16,2015,paper,Reducing pause times with clustered collection,Cody Cutler; Robert Morris,Papers,,ismm2015.txt
+16,2015,paper,The judgment of forseti: economic utility for dynamic heap sizing of multiple runtimes,Callum Cameron; Jeremy Singer; David Vengerov,Papers,,ismm2015.txt
+17,2016,session,Organizers,,,,ismm2016.txt
+17,2016,talk,Organizing committee,Christine H. Flood (organizer); Eddy Zheng Zhang (organizer),Organizers,,ismm2016.txt
+17,2016,session,Papers,,,,ismm2016.txt
+17,2016,paper,Block-free concurrent GC: stack scanning and copying,Erik Österlund; Welf Löwe,Papers,,ismm2016.txt
+17,2016,paper,Characterizing emerging heterogeneous memory,Du Shen; Xu Liu; Felix Xiaozhu Lin,Papers,,ismm2016.txt
+17,2016,paper,Hardware support for protective and collaborative cache sharing,Raj Parihar; Jacob Brock; Chen Ding; Michael C. Huang,Papers,,ismm2016.txt
+17,2016,paper,Fast non-intrusive memory reclamation for highly-concurrent data structures,David Dice; Maurice Herlihy; Alex Kogan,Papers,,ismm2016.txt
+17,2016,paper,Understanding and improving JVM GC work stealing at the data center scale,Wessam Hassanein,Papers,,ismm2016.txt
+17,2016,paper,Persistence programming models for non-volatile memory,Hans-Juergen Boehm; Dhruva R. Chakrabarti,Papers,,ismm2016.txt
+17,2016,paper,"CBufs: efficient, system-wide memory management and sharing",Yuxin Ren; Gabriel Parmer; Teo Georgiev; Gedare Bloom,Papers,,ismm2016.txt
+17,2016,paper,A bounded memory allocator for software-defined global address spaces,François Gindraud; Fabrice Rastello; Albert Cohen; François Broquedis,Papers,,ismm2016.txt
+17,2016,paper,Rust as a language for high performance GC implementation,Yi Lin; Stephen M. Blackburn; Antony L. Hosking; Michael Norrish,Papers,,ismm2016.txt
+17,2016,paper,Prescient memory: exposing weak memory model behavior by looking into the future,Man Cao; Jake Roemer; Aritra Sengupta; Michael D. Bond,Papers,,ismm2016.txt
+17,2016,paper,Rethinking a heap hierarchy as a cache hierarchy: a higher-order theory of memory demand (HOTM),Pengcheng Li; Hao Luo; Chen Ding,Papers,,ismm2016.txt
+17,2016,paper,Liveness-based garbage collection for lazy languages,Prasanna Kumar K.; Amitabha Sanyal; Amey Karkare,Papers,,ismm2016.txt
+18,2017,session,Organizers,,,,ismm2017.txt
+18,2017,talk,Organizing committee,Christoph M. Kirsch (organizer); Ben L. Titzer (organizer),Organizers,,ismm2017.txt
+18,2017,session,Papers,,,,ismm2017.txt
+18,2017,paper,Bridging the gap between memory performance and massive parallelism: the critical role of programming systems innovations (keynote),Xipeng Shen,Papers,,ismm2017.txt
+18,2017,paper,NG2C: pretenuring garbage collection with dynamic generations for HotSpot big data applications,Rodrigo Bruno; Luís Picciochi Oliveira; Paulo Ferreira,Papers,,ismm2017.txt
+18,2017,paper,Type-assisted automatic garbage collection for lock-free data structures,Albert Mingkun Yang; Tobias Wrigstad,Papers,,ismm2017.txt
+18,2017,paper,A marshalled data format for pointers in relocatable data blocks,Nick Vrvilo; Lechen Yu; Vivek Sarkar,Papers,,ismm2017.txt
+18,2017,paper,Flexible and efficient memory object metadata,Zhengyang Liu; John Criswell,Papers,,ismm2017.txt
+18,2017,paper,Shadow state encoding for efficient monitoring of block-level properties,Kostyantyn Vorobyov; Julien Signoles; Nikolai Kosmatov,Papers,,ismm2017.txt
+18,2017,paper,Analyzing memory management methods on integrated CPU-GPU systems,Mohammad Dashti; Alexandra Fedorova,Papers,,ismm2017.txt
+18,2017,paper,Continuous checkpointing of HTM transactions in NVM,Ellis Giles; Kshitij A. Doshi; Peter J. Varman,Papers,,ismm2017.txt
+18,2017,paper,RTHMS: a tool for data placement on hybrid memory system,Ivy Bo Peng; Roberto Gioiosa; Gokcen Kestor; Pietro Cicotti; Erwin Laure; Stefano Markidis,Papers,,ismm2017.txt
+18,2017,paper,What's in a name? going beyond allocation site names in heap analysis,Vini Kanvar; Uday P. Khedker,Papers,,ismm2017.txt
+18,2017,paper,A refinement hierarchy for free list memory allocators,Bin Fang; Mihaela Sighireanu,Papers,,ismm2017.txt
+18,2017,paper,Avoiding consistency exceptions under strong memory models,Minjia Zhang; Swarnendu Biswas; Michael D. Bond,Papers,,ismm2017.txt
+19,2018,session,Organizers,,,,ismm2018.txt
+19,2018,talk,Organizing committee,Hannes Payer (organizer); Jennifer B. Sartor (organizer),Organizers,,ismm2018.txt
+19,2018,session,Papers,,,,ismm2018.txt
+19,2018,paper,Detailed heap profiling,Stuart Byma; James R. Larus,Papers,,ismm2018.txt
+19,2018,paper,FRC: a high-performance concurrent parallel deferred reference counter for C++,Charles Tripp; David Hyde; Benjamin Grossman-Ponemon,Papers,,ismm2018.txt
+19,2018,paper,Distributed garbage collection for general graphs,Steven R. Brandt; Hari Krishnan; Costas Busch; Gokarna Sharma,Papers,,ismm2018.txt
+19,2018,paper,Hardware-software co-optimization of memory management in dynamic languages,Mohamed Ismail; G. Edward Suh,Papers,,ismm2018.txt
+19,2018,paper,Dynamic vertical memory scalability for OpenJDK cloud applications,Rodrigo Bruno; Paulo Ferreira; Ruslan Synytsky; Tetiana Fydorenchyk; Jia Rao; Hang Huang; Song Wu,Papers,,ismm2018.txt
+19,2018,paper,OMR: out-of-core MapReduce for large data sets,Gurneet Kaur; Keval Vora; Sai Charan Koduru; Rajiv Gupta,Papers,,ismm2018.txt
+19,2018,paper,mPart: miss-ratio curve guided partitioning in key-value stores,Daniel Byrne; Nilufer Onder; Zhenlin Wang,Papers,,ismm2018.txt
+19,2018,paper,Prediction and bounds on shared cache demand from memory access interleaving,Jacob Brock; Chen Ding; Rahman Lavaee; Fangzhou Liu; Liang Yuan,Papers,,ismm2018.txt
+19,2018,paper,Balanced double queues for GC work-stealing on weak memory models,Michihiro Horie; Hiroshi Horii; Kazunori Ogata; Tamiya Onodera,Papers,,ismm2018.txt
+20,2019,session,Organizers,,,,ismm2019.txt
+20,2019,talk,Organizing committee,Jeremy Singer (organizer); Guoqing Harry Xu (organizer),Organizers,,ismm2019.txt
+20,2019,session,Papers,,,,ismm2019.txt
+20,2019,paper,Automatic GPU memory management for large neural models in TensorFlow,Tung D. Le; Haruki Imai; Yasushi Negishi; Kiyokuni Kawachiya,Papers,,ismm2019.txt
+20,2019,paper,Massively parallel GPU memory compaction,Matthias Springer; Hidehiko Masuhara,Papers,,ismm2019.txt
+20,2019,paper,Scaling up parallel GC work-stealing in many-core environments,Michihiro Horie; Kazunori Ogata; Mikio Takeuchi; Hiroshi Horii,Papers,,ismm2019.txt
+20,2019,paper,Exploration of memory hybridization for RDD caching in Spark,Md. Muhib Khan; Muhammad Ahad Ul Alam; Amit Kumar Nath; Weikuan Yu,Papers,,ismm2019.txt
+20,2019,paper,Learning when to garbage collect with random forests,Nicholas Jacek; J. Eliot B. Moss,Papers,,ismm2019.txt
+20,2019,paper,Timescale functions for parallel memory allocation,Pengcheng Li; Hao Luo; Chen Ding,Papers,,ismm2019.txt
+20,2019,paper,A lock-free coalescing-capable mechanism for memory management,Ricardo Leite; Ricardo Rocha,Papers,,ismm2019.txt
+20,2019,paper,Concurrent marking of shape-changing objects,Ulan Degenbaev; Michael Lippautz; Hannes Payer,Papers,,ismm2019.txt
+20,2019,paper,Design and analysis of field-logging write barriers,Stephen M. Blackburn,Papers,,ismm2019.txt
+20,2019,paper,Gradual write-barrier insertion into a Ruby interpreter,Koichi Sasada,Papers,,ismm2019.txt
+20,2019,paper,snmalloc: a message passing allocator,Paul Liétar; Theodore Butler; Sylvan Clebsch; Sophia Drossopoulou; Juliana Franco; Matthew J. Parkinson; Alex Shamis; Christoph M. Wintersteiger; David Chisnall,Papers,,ismm2019.txt
+21,2020,session,Organizers,,,,ismm2020.txt
+21,2020,talk,Organizing committee,Chen Ding (organizer); Martin Maas (organizer),Organizers,,ismm2020.txt
+21,2020,session,Papers,,,,ismm2020.txt
+21,2020,paper,Garbage collection using a finite liveness domain,Aman Bansal; Saksham Goel; Preey Shah; Amitabha Sanyal; Prasanna Kumar,Papers,,ismm2020.txt
+21,2020,paper,Prefetching in functional languages,Sam Ainsworth; Timothy M. Jones,Papers,,ismm2020.txt
+21,2020,paper,Improving phase change memory performance with data content aware access,Shihao Song; Anup Das; Onur Mutlu; Nagarajan Kandasamy,Papers,,ismm2020.txt
+21,2020,paper,Verified sequential Malloc/Free,Andrew W. Appel; David A. Naumann,Papers,,ismm2020.txt
+21,2020,paper,Understanding and optimizing persistent memory allocation,Wentao Cai; Haosen Wen; H. Alan Beadle; Chris Kjellqvist; Mohammad Hedayati; Michael L. Scott,Papers,,ismm2020.txt
+21,2020,paper,ThinGC: complete isolation with marginal overhead,Albert Mingkun Yang; Erik Österlund; Jesper Wilhelmsson; Hanna Nyblom; Tobias Wrigstad,Papers,,ismm2020.txt
+21,2020,paper,Alligator collector: a latency-optimized garbage collector for functional programming languages,Ben Gamari; Laura Dietz,Papers,,ismm2020.txt
+21,2020,paper,Exploiting inter- and intra-memory asymmetries for data mapping in hybrid tiered-memories,Shihao Song; Anup Das; Nagarajan Kandasamy,Papers,,ismm2020.txt
+22,2021,session,Organizers,,,,ismm2021.txt
+22,2021,talk,Organizing committee,Zhenlin Wang (organizer); Tobias Wrigstad (organizer),Organizers,,ismm2021.txt
+22,2021,session,Papers,,,,ismm2021.txt
+22,2021,paper,Understanding and utilizing hardware transactional memory capacity,Zixian Cai; Stephen M. Blackburn; Michael D. Bond,Papers,,ismm2021.txt
+22,2021,paper,Uniform lease vs. LRU cache: analysis and evaluation,Dong Chen; Chen Ding; Fangzhou Liu; Benjamin Reber; Wesley Smith; Pengcheng Li,Papers,,ismm2021.txt
+22,2021,paper,Adaptive huge-page subrelease for non-moving memory allocators in warehouse-scale computers,Martin Maas; Chris Kennelly; Khanh Nguyen; Darryl Gove; Kathryn S. McKinley; Paul Turner,Papers,,ismm2021.txt
+22,2021,paper,automemcpy: a framework for automatic generation of fundamental memory operations,Guillaume Châtelet; Chris Kennelly; Sam (Likun) Xi; Ondrej Sýkora; Clement Courbet; Xinliang David Li; Bruno De Backer,Papers,,ismm2021.txt
+22,2021,paper,Compendia: reducing virtual-memory costs via selective densification,Sam Ainsworth; Timothy M. Jones,Papers,,ismm2021.txt
+22,2021,paper,Radiant: efficient page table management for tiered memory systems,Sandeep Kumar; Aravinda Prasad; Smruti R. Sarangi; Sreenivas Subramoney,Papers,,ismm2021.txt
+22,2021,paper,Exploiting Intel optane persistent memory for full text search,Shoaib Akram,Papers,,ismm2021.txt
+22,2021,paper,Fusuma: double-ended threaded compaction,Hiro Onozawa; Tomoharu Ugawa; Hideya Iwasaki,Papers,,ismm2021.txt
+23,2022,session,Organizers,,,,ismm2022.txt
+23,2022,talk,Organizing committee,Michael Lippautz (organizer); David Chisnall (organizer),Organizers,,ismm2022.txt
+23,2022,session,Papers,,,,ismm2022.txt
+23,2022,paper,Reconsidering OS memory optimizations in the presence of disaggregated memory,Shai Bergman; Priyank Faldu; Boris Grot; Lluís Vilanova; Mark Silberstein,Papers,,ismm2022.txt
+23,2022,paper,MemSweeper: virtualizing cluster memory management for high memory utilization and isolation,AmirHossein Seyri; Abhisek Pan; Balajee Vamanan,Papers,,ismm2022.txt
+23,2022,paper,Concurrent and parallel garbage collection for lightweight threads on multicore processors,Katsuhiro Ueno; Atsushi Ohori,Papers,,ismm2022.txt
+23,2022,paper,Replication-based object persistence by reachability,Kotaro Matsumoto; Tomoharu Ugawa; Hideya Iwasaki,Papers,,ismm2022.txt
+24,2023,session,Organizers,,,,ismm2023.txt
+24,2023,talk,Organizing committee,Stephen M. Blackburn (organizer); Erez Petrank (organizer),Organizers,,ismm2023.txt
+24,2023,session,Papers,,,,ismm2023.txt
+24,2023,paper,Scaling Up Performance of Managed Applications on NUMA Systems,Orion Papadakis; Andreas Andronikakis; Nikos Foutris; Michail Papadimitriou; Athanasios Stratikopoulos; Foivos S. Zakkak; Polychronis Xekalakis; Christos Kotselidis,Papers,,ismm2023.txt
+24,2023,paper,Analyzing and Improving the Scalability of In-Memory Indices for Managed Search Engines,Aditya Chilukuri; Shoaib Akram,Papers,,ismm2023.txt
+24,2023,paper,Memory Consistency Models for Program Transformations: An Intellectual Abstract,Akshay Gopalakrishnan; Clark Verbrugge; Mark Batty,Papers,,ismm2023.txt
+24,2023,paper,Predicting Dynamic Properties of Heap Allocations using Neural Networks Trained on Static Code: An Intellectual Abstract,Christian Navasca; Martin Maas; Petros Maniatis; Hyeontaek Lim; Guoqing Harry Xu,Papers,,ismm2023.txt
+24,2023,paper,The Unexpected Efficiency of Bin Packing Algorithms for Dynamic Storage Allocation in the Wild: An Intellectual Abstract,Christos Panagiotis Lamprakos; Sotirios Xydis; Francky Catthoor; Dimitrios Soudris,Papers,,ismm2023.txt
+24,2023,paper,Concurrent GCs and Modern Java Workloads: A Cache Perspective,Maria Carpen-Amarie; Georgios Vavouliotis; Konstantinos Tovletoglou; Boris Grot; René Müller,Papers,,ismm2023.txt
+24,2023,paper,Wait-Free Weak Reference Counting,Matthew J. Parkinson; Sylvan Clebsch; Ben Simner,Papers,,ismm2023.txt
+24,2023,paper,NUMAlloc: A Faster NUMA Memory Allocator,Hanmei Yang; Xin Zhao; Jin Zhou; Wei Wang; Sandip Kundu; Bo Wu; Hui Guan; Tongping Liu,Papers,,ismm2023.txt
+24,2023,paper,Picking a CHERI Allocator: Security and Performance Considerations,Jacob Bramley; Dejice Jacob; Andrei Lascu; Jeremy Singer; Laurence Tratt,Papers,,ismm2023.txt
+24,2023,paper,Blast from the Past: Least Expected Use (LEU) Cache Replacement with Statistical History,Sayak Chakraborti; Zhizhou Zhang; Noah Bertram; Chen Ding; Sandhya Dwarkadas,Papers,,ismm2023.txt
+24,2023,paper,OMRGx: Programmable and Transparent Out-of-Core Graph Partitioning and Processing,Gurneet Kaur; Rajiv Gupta,Papers,,ismm2023.txt
+24,2023,paper,ZipKV: In-Memory Key-Value Store with Built-In Data Compression,Linsen Ma; Rui Xie; Tong Zhang,Papers,,ismm2023.txt
+24,2023,paper,Flexible and Effective Object Tiering for Heterogeneous Memory Systems,Brandon Kammerdiener; J. Zach McMichael; Michael R. Jantz; Kshitij A. Doshi; Terry R. Jones,Papers,,ismm2023.txt
+25,2024,session,Organizers,,,,ismm2024.txt
+25,2024,talk,Organizing committee,Michael D. Bond (organizer); Jae W. Lee (organizer); Hannes Payer (organizer),Organizers,,ismm2024.txt
+25,2024,session,Papers,,,,ismm2024.txt
+25,2024,paper,Garbage Collection for Mostly Serialized Heaps,Chaitanya S. Koparkar; Vidush Singhal; Aditya Gupta; Mike Rainey; Michael Vollmer; Artem Pelenitsyn; Sam Tobin-Hochstadt; Milind Kulkarni; Ryan R. Newton,Papers,,ismm2024.txt
+25,2024,paper,Memory Management on Mobile Devices,Kunal Sareen; Stephen M. Blackburn; Sara S. Hamouda; Lokesh Gidra,Papers,,ismm2024.txt
+25,2024,paper,Evaluating Finalization-Based Object Lifetime Profiling,Sebastian Jordan-Montaño; Guillermo Polito; Stéphane Ducasse; Pablo Tesone,Papers,,ismm2024.txt
+25,2024,paper,Supporting Trusted Virtual Machines with Hardware-Based Secure Remote Memory,Taekyung Heo; Seunghyo Kang; Sanghyeon Lee; Soojin Hwang; Joongun Park; Jaehyuk Huh,Papers,,ismm2024.txt
+25,2024,paper,A Managed Memory System for Micro Controllers with NOR Flash Memory,Akira Inoue; Tomoharu Ugawa; Shigeru Chiba,Papers,,ismm2024.txt
+25,2024,paper,SSRD: Shapes and Summaries for Race Detection in Concurrent Data Structures,Xiaofan Sun; Rajiv Gupta,Papers,,ismm2024.txt
+25,2024,paper,A Heuristic for Periodic Memory Allocation with Little Fragmentation to Train Neural Networks,Akifumi Imanishi; Zijian Xu,Papers,,ismm2024.txt
+25,2024,paper,ESPN: Memory-Efficient Multi-vector Information Retrieval,Susav Shrestha; A. L. Narasimha Reddy; Zongwang Li,Papers,,ismm2024.txt
+25,2024,paper,The One Pass (OP) Compactor: An Intellectual Abstract,Tomer Cory; Erez Petrank,Papers,,ismm2024.txt
+25,2024,paper,BatchIt: Optimizing Message-Passing Allocators for Producer-Consumer Workloads: An Intellectual Abstract,Nathaniel Wesley Filardo; Matthew J. Parkinson,Papers,,ismm2024.txt
+25,2024,paper,Reference Counting Deeply Immutable Data Structures with Cycles: An Intellectual Abstract,Matthew J. Parkinson; Sylvan Clebsch; Tobias Wrigstad,Papers,,ismm2024.txt
+26,2025,session,Organizers,,,,ismm2025.txt
+26,2025,talk,Organizing committee,Martin Maas (organizer); Tim Harris (organizer); Onur Mutlu (organizer),Organizers,,ismm2025.txt
+26,2025,session,Papers,,,,ismm2025.txt
+26,2025,paper,EMD: Fair and Efficient Dynamic Memory De-bloating of Transparent Huge Pages,Parth Gangar; Ashish Panwar; K. Gopinath,Papers,,ismm2025.txt
+26,2025,paper,Arborescent Garbage Collection: A Dynamic Graph Approach to Immediate Cycle Collection,Frédéric Lahaie-Bertrand; Léonard Oest O'Leary; Olivier Melançon; Marc Feeley; Stefan Monnier,Papers,,ismm2025.txt
+26,2025,paper,SecureMind: A Framework for Benchmarking Large Language Models in Memory Bug Detection and Repair,Huanting Wang; Dejice Jacob; David Kelly; Yehia Elkhatib; Jeremy Singer; Zheng Wang,Papers,,ismm2025.txt
+26,2025,paper,Compiler-Assisted Crash Consistency for PMEM,Yun Joon Soh; Sihang Liu; Steven Swanson; Jishen Zhao,Papers,,ismm2025.txt
+26,2025,paper,TierTrain: Proactive Memory Tiering for CPU-Based DNN Training,Sathvik Swaminathan; Sandeep Kumar; Aravinda Prasad; Sreenivas Subramoney,Papers,,ismm2025.txt
+26,2025,paper,Reconsidering Garbage Collection in Julia: A Practitioner Report,Luís Eduardo de Souza Amorim; Yi Lin; Stephen M. Blackburn; Diogo Netto; Gabriel Baraldi; Nathan Daly; Antony L. Hosking; Kiran Pamnany; Oscar Smith,Papers,,ismm2025.txt
+26,2025,paper,Lifetime Dispersion and Generational GC: An Intellectual Abstract,Stephen Dolan,Papers,,ismm2025.txt
+26,2025,paper,Fully Randomized Pointers,Sai Dhawal Phaye; Gregory J. Duck; Roland H. C. Yap; Trevor E. Carlson,Papers,,ismm2025.txt
+26,2025,paper,Reworking Memory Management in CRuby: A Practitioner Report,Kunshan Wang; Stephen M. Blackburn; Peter Zhu; Matthew Valentine-House,Papers,,ismm2025.txt
+26,2025,paper,Gray-in-Young: A Generational Garbage Collection for Processing-in-Memory,Ryu Morimoto; Kazuki Ichinose; Tomoharu Ugawa,Papers,,ismm2025.txt
+27,2026,session,Organizers,,,,ismm2026.txt
+27,2026,talk,Organizing committee,Matthew J. Parkinson (organizer); Jung Ho Ahn (organizer); Tomoharu Ugawa (organizer),Organizers,,ismm2026.txt
+27,2026,session,Papers,,,,ismm2026.txt
+27,2026,paper,Going Where No GC Has Gone Before: A No-Tradeoff Memory System for Bosque,Anthony Arnold; Mark Marron,Papers,,ismm2026.txt
+27,2026,paper,"Reconsidering ""Reconsidering Custom Memory Allocation""",Nicolas van Kempen; Emery D. Berger,Papers,,ismm2026.txt
+27,2026,paper,Interpreter Memory Safety via Differential Fuzzing with a CHERI on Top,Kai Feng; Huanting Wang; Jeremy Singer; Zheng Wang,Papers,,ismm2026.txt
+27,2026,paper,Much Ado about Offset Vectors,Hayley Patton; Stephen M. Blackburn,Papers,,ismm2026.txt
+27,2026,paper,Stride-Aware Page Prefetching for GPU Unified Memory via Markov Pattern Prediction,Yunqi Shen; Dimitrios Nikolopoulos,Papers,,ismm2026.txt
+27,2026,paper,Consistency and Coherence of the NVIDIA Grace-Hopper Superchip,Soham Bagchi; Sanya Srivastava; Reese Levine; Tyler Sorensen; Ryan Stutsman; Vijay Nagarajan,Papers,,ismm2026.txt
+27,2026,paper,Enabling Huge Pages for Real-World Executables,Nadav Amit,Papers,,ismm2026.txt
+27,2026,paper,Stretch: A Fault-Driven DSM Runtime for Distributed Multithreaded Applications,Edoardo D'Alessio; Mohamed Husain Noor Mohamed; Xiaoguang Wang; Binoy Ravindran,Papers,,ismm2026.txt
+27,2026,paper,"Bandwidth Speaks, We Listen: Dynamic Memory Interleaving for Tiering",Bijan Tabatabai; Eishan Mirakhur; Ravi Shankar Jonnalagadda; Vinicius Petrucci; Rohit Sehgal; Jus Singh; Michael M. Swift,Papers,,ismm2026.txt

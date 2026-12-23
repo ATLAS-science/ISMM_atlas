@@ -1,0 +1,24 @@
+# ISMM 2006 (5th ISMM), held with PLDI 2006
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Erez Petrank {Erez Petrank Dblpcjxdcih} [organizer]; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss} [organizer]
+@session Papers | 
+Memory management challenges in the power-aware computing era | Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+A true hardware read barrier | Matthias Meyer {Matthias Meyer Dblpgixcid}
+Reducing generational copy reserve overhead with fallback compaction | Phil McGachey {Phil McGachey Dblpacxfigi}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}
+Mark and split | Konstantinos Sagonas {Konstantinos Sagonas Dblpsxkonstantinosfsagonas}; Jesper Wilhelmsson {Jesper Wilhelmsson Dblpfdxgjbc}
+Portable, mostly-concurrent, mostly-copying garbage collection for multi-processors | Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}
+Improving locality with parallel hierarchical copying GC | David Siegwart {David Siegwart Dblpfcxfiih}; Martin Hirzel {Martin Hirzel Dblpdexgedb}
+Task-aware garbage collection in a multi-tasking virtual machine | Sunil Soman {Sunil Soman Dblpahxfhaj}; Laurent Daynès {Laurent Daynès Dblpdxlaurentdaynes}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}
+McRT-Malloc: a scalable transactional memory allocator | Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Ben Hertzberg {Ben Hertzberg Dblphxbenhertzberg}
+Scalable locality-conscious multithreaded memory allocation | Scott Schneider {Scott Schneider Dblpefxeage}; Christos D. Antonopoulos {Christos D. Antonopoulos Dblpjbxbiaa}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Decomposing memory performance: data structures and phases | Kartik K. Agaram {Kartik K. Agaram Dblpaexbgcb}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}; Calvin Lin {Calvin Lin Dblpgfxbacg}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Memory-manager/scheduler co-design: optimizing event-driven servers to improve cache behavior | Sapan Bhatia {Sapan Bhatia Dblpjgxchbi}; Charles Consel {Charles Consel Dblpcxcconsel}; Julia Lawall {Julia Lawall Dblplxjuliallawall}
+Visualising dynamic memory allocators | Andrew M. Cheadle {Andrew M. Cheadle Dblphdxcbbe}; A. J. Field {A. J. Field Dblpfxajfield}; J. W. Ayres {J. W. Ayres Dblphcxgdfj}; Neil Dunn {Neil Dunn Dblphjxedci}; Richard A. Hayden {Richard A. Hayden Dblpdcxbdbi}; Johan Nyström-Persson {Johan Nyström-Persson Dblpddxhcjc}
+Formal semantics of weak references | Kevin Donnelly {Kevin Donnelly Dblpibxchfa}; J. J. Hallett {J. J. Hallett Dblpacxcffg}; Assaf J. Kfoury {Assaf J. Kfoury Dblpkxassafjkfoury}
+Compile-time deallocation of individual objects | Sigmund Cherem {Sigmund Cherem Dblpafxbcjc}; Radu Rugina {Radu Rugina Dblprxradurugina}
+Compiler optimizations for nondeferred reference-counting garbage collection | Pramod G. Joisha {Pramod G. Joisha Dblpdhxcecg}
+Optimistic stack allocation for java-like languages | Erik Corry {Erik Corry Dblpagxgbcj}
+Program-level adaptive memory management | Chengliang Zhang {Chengliang Zhang Dblpgfxbffg}; Kirk Kelsey {Kirk Kelsey Dblphaxebja}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Chen Ding {Chen Ding Dblpidxciccyb}; Matthew Hertz {Matthew Hertz Dblpacxgajf}; Mitsunori Ogihara {Mitsunori Ogihara Dblpoxmitsunoriogihara}
+Fast and efficient partial code reordering: taking advantage of dynamic recompilatior | Xianglong Huang {Xianglong Huang Dblphaxcbfg}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; David Grove {David Grove Dblpgfxcieg}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}

@@ -1,0 +1,18 @@
+# ISMM 2016, held with PLDI 2016
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Christine H. Flood {Christine H. Flood Dblpdixdgee} [organizer]; Eddy Zheng Zhang {Eddy Z. Zhang Dblpjdxbaea} [organizer]
+@session Papers | 
+Block-free concurrent GC: stack scanning and copying | Erik Österlund {Erik Österlund Dblpbcaxaicd}; Welf Löwe {Welf Löwe Dblplxwelflowe}
+Characterizing emerging heterogeneous memory | Du Shen {Du Shen Dblpbgfxjgfa}; Xu Liu {Xu Liu Dblpjdxdbghyb}; Felix Xiaozhu Lin {Felix Xiaozhu Lin Dblpacxjbha}
+Hardware support for protective and collaborative cache sharing | Raj Parihar {Raj Parihar Dblpcexbahac}; Jacob Brock {Jacob Brock Dblpbdaxhiaf}; Chen Ding {Chen Ding Dblpidxciccyb}; Michael C. Huang {Michael C. Huang Dblpeaxbife}
+Fast non-intrusive memory reclamation for highly-concurrent data structures | Dave Dice {David Dice Dblphdxdacd}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}; Alex Kogan {Alex Kogan Dblpbaxgjia}
+Understanding and improving JVM GC work stealing at the data center scale | Wessam Hassanein {Wessam Hassanein Dblpdfxbffe}
+Persistence programming models for non-volatile memory | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Dhruva R. Chakrabarti {Dhruva R. Chakrabarti Dblpfcxjad}
+CBufs: efficient, system-wide memory management and sharing | Yuxin Ren {Yuxin Ren Dblpbgcxhhhjyb}; Gabriel Parmer {Gabriel Parmer Dblpigxejda}; Teo Georgiev {Teo Georgiev Dblpbibxabbd}; Gedare Bloom {Gedare Bloom Dblphgxhfgb}
+A bounded memory allocator for software-defined global address spaces | François Gindraud {François Gindraud Dblpbhfxggcb}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}; Albert Cohen {Albert Cohen Dblpibxifiyb}; François Broquedis {François Broquedis Dblpbfxbbac}
+Rust as a language for high performance GC implementation | Yi Lin {Yi Lin Dblpecxfbca}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}; Michael Norrish {Michael Norrish Dblpbaxdefh}
+Prescient memory: exposing weak memory model behavior by looking into the future | Man Cao {Man Cao Dblpcixidhi}; Jake Roemer {Jake Roemer Dblpbfjxbbfe}; Aritra Sengupta {Aritra Sengupta Dblpbdgxajgb}; Michael D. Bond {Michael D. Bond Dblpdgxcefd}
+Rethinking a heap hierarchy as a cache hierarchy: a higher-order theory of memory demand (HOTM) | Pengcheng Li {Pengcheng Li Dblphgxhfjayb}; Hao Luo {Hao Luo Dblpbexdhchyh}; Chen Ding {Chen Ding Dblpidxciccyb}
+Liveness-based garbage collection for lazy languages | Prasanna Kumar K. {Prasanna Kumar K. Dblpbhjxcfdj}; Amitabha Sanyal {Amitabha Sanyal Dblpfgxegfi}; Amey Karkare {Amey Karkare Dblpjdxfbb}

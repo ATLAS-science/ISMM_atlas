@@ -1,0 +1,19 @@
+# ISMM 2012, held with PLDI 2012
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij} [organizer]; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley} [organizer]
+@session Papers | 
+Why is your web browser using so much memory? | Robert O'Callahan {Robert O'Callahan Dblpfbxgcd}
+Memory management for many-core processors with software configurable locality policies | Jin Zhou {Jin Zhou Dblpjixcgjb}; Brian Demsky {Brian Demsky Dblpehxddib}
+The myrmics memory allocator: hierarchical, message-passing allocation for global address spaces | Spyros Lyberis {Spyros Lyberis Dblpdgxbbadg}; Polyvios Pratikakis {Polyvios Pratikakis Dblpidxdadb}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Martin Schulz {Martin Schulz Dblpahxgffj}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
+GPUs as an opportunity for offloading garbage collection | Martin Maas {Martin Maas Dblpagxgbehyb}; Philip Reames {Philip Reames Dblpbbfxfjda}; Jeffrey Morlan {Jeffrey Morlan Dblpfdxbajfh}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}; Anthony D. Joseph {Anthony D. Joseph Dblpdaxcdbh}; John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}
+Barriers reconsidered, friendlier still! | Xi Yang {Xi Yang Dblpbdxbfcaycb}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}
+Eliminating read barriers through procrastination and cleanliness | K. C. Sivaramakrishnan {K. C. Sivaramakrishnan Dblpgexhdhc}; Lukasz Ziarek {Lukasz Ziarek Dblpfexgef}; Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+Scalable concurrent and parallel mark | Balaji Iyengar {Balaji Iyengar Dblphdxjgjh}; Edward F. Gehringer {Edward F. Gehringer Dblpbjxeeeh}; Michael Wolf {Michael Wolf Dblpgjxbabf}; Karthikeyan Manivannan {Karthikeyan Manivannan Dblphhxccaf}
+Down for the count? Getting reference counting back in the ring | Rifat Shahriyar {Rifat Shahriyar Dblpfexghgc}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}
+The Collie: a wait-free compacting collector | Balaji Iyengar {Balaji Iyengar Dblphdxjgjh}; Gil Tene {Gil Tene Dblpfixcdb}; Michael Wolf {Michael Wolf Dblpgjxbabf}; Edward F. Gehringer {Edward F. Gehringer Dblpbjxeeeh}
+new Scala() instance of Java: a comparison of the memory behaviour of Java and Scala programs | Andreas Sewe {Andreas Sewe Dblpeaxbchf}; Mira Mezini {Mira Mezini Dblpmxmiramezini}; Aibek Sarimbekov {Aibek Sarimbekov Dblpgjxbadcc}; Danilo Ansaloni {Danilo Ansaloni Dblpbgxjjd}; Walter Binder {Walter Binder Dblpafxdgjf}; Nathan P. Ricci {Nathan P. Ricci Dblpdhxihdf}; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}
+A generalized theory of collaborative caching | Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}; Chen Ding {Chen Ding Dblpidxciccyb}
+Exploiting the structure of the constraint graph for efficient points-to analysis | Rupesh Nasre {Rupesh Nasre Dblpdbxfgjj}
+Identifying the sources of cache misses in Java programs without relying on hardware counters | Hiroshi Inoue {Hiroshi Inoue Dblpdjxeijb}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}

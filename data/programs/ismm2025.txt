@@ -1,0 +1,16 @@
+# ISMM 2025, held with PLDI 2025
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin Maas {Martin Maas Dblpagxgbehyb} [organizer]; Tim Harris {Tim Harris Dblpgbxdide} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Papers | 
+EMD: Fair and Efficient Dynamic Memory De-bloating of Transparent Huge Pages | Parth Gangar {Parth Gangar Dblpeahxeceg}; Ashish Panwar {Ashish Panwar Dblpbhfxfhfa}; K. Gopinath {K. Gopinath Dblpeixchdf}
+Arborescent Garbage Collection: A Dynamic Graph Approach to Immediate Cycle Collection | Frédéric Lahaie-Bertrand {Frédéric Lahaie-Bertrand Dblpeahxefbh}; Léonard Oest O'Leary {Léonard Oest O'Leary Dblpcefxegfa}; Olivier Melançon {Olivier Melançon Dblpdcfxeijd}; Marc Feeley {Marc Feeley Dblpfxmarcfeeley}; Stefan Monnier {Stefan Monnier Dblpddxbgjh}
+SecureMind: A Framework for Benchmarking Large Language Models in Memory Bug Detection and Repair | Huanting Wang {Huanting Wang Dblpcfexjjia}; Dejice Jacob {Dejice Jacob Dblpbigxfegj}; David Kelly {David Kelly Dblpbfxdahb}; Yehia Elkhatib {Yehia Elkhatib Dblpccxbabh}; Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+Compiler-Assisted Crash Consistency for PMEM | Yun Joon Soh {Yun Joon Soh Dblpcdhxjiaj}; Sihang Liu {Sihang Liu Dblpbjbxhhijyb}; Steven Swanson {Steven Swanson Dblpjhxdiig}; Jishen Zhao {Jishen Zhao Dblpggxidbe}
+TierTrain: Proactive Memory Tiering for CPU-Based DNN Training | Sathvik Swaminathan {Sathvik Swaminathan Dblpeahxdfdf}; Sandeep Kumar {Sandeep Kumar Dblpagxfeeb}; Aravinda Prasad {Aravinda Prasad Dblpbhhxigba}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}
+Reconsidering Garbage Collection in Julia: A Practitioner Report | Luís Eduardo de Souza Amorim {Luís Eduardo de Souza Amorim Dblpbbjxcccg}; Yi Lin {Yi Lin Dblpecxfbca}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Diogo Netto {Diogo Netto Dblpeahxddha}; Gabriel Baraldi {Gabriel Baraldi Dblpdjjxbicc}; Nathan Daly {Nathan Daly Dblpchaxedah}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}; Kiran Pamnany {Kiran Pamnany Dblpbaxbfgf}; Oscar Smith {Oscar Smith Dblpdjfxfbhe}
+Lifetime Dispersion and Generational GC: An Intellectual Abstract | Stephen Dolan {Stephen Dolan Dblpbcfxhffe}
+Fully Randomized Pointers | Sai Dhawal Phaye {Sai Dhawal Phaye Dblpdhixbbje}; Gregory J. Duck {Gregory J. Duck Dblphexdbcd}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}
+Reworking Memory Management in CRuby: A Practitioner Report | Kunshan Wang {Kunshan Wang Dblpbgcxafih}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Peter Zhu {Peter Zhu Dblpdcixifbc}; Matthew Valentine-House {Matthew Valentine-House Dblpeahxefie}
+Gray-in-Young: A Generational Garbage Collection for Processing-in-Memory | Ryu Morimoto {Ryu Morimoto Dblpeahxdhhc}; Kazuki Ichinose {Kazuki Ichinose Dblpeahxeeec}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}

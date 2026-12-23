@@ -1,0 +1,29 @@
+# One row per edition of ISMM (IWMM). Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1992	0		September 17-19, 1992	St. Malo, France	https://dblp.org/db/conf/iwmm/
+2	1995	0		September 27-29, 1995	Kinross, UK	https://dblp.org/db/conf/iwmm/
+3	1998	1	oopsla	October 17-19, 1998	Vancouver, Canada	https://dblp.org/db/conf/iwmm/
+4	2000	2	oopsla	October 15-16, 2000	Minneapolis, MN, USA	https://dblp.org/db/conf/iwmm/
+5	2002	3	pldi	June 20-21, 2002	Berlin, Germany	https://dblp.org/db/conf/iwmm/
+6	2004	4	oopsla	October 24-25, 2004	Vancouver, Canada	https://dblp.org/db/conf/iwmm/
+7	2006	5	pldi	June 10-11, 2006	Ottawa, Canada	https://dblp.org/db/conf/iwmm/
+8	2007	6	oopsla	October 21-22, 2007	Montreal, Canada	https://dblp.org/db/conf/iwmm/
+9	2008	7	pldi	June 7-8, 2008	Tucson, AZ, USA	https://dblp.org/db/conf/iwmm/
+10	2009	8	pldi	June 19-20, 2009	Dublin, Ireland	https://dblp.org/db/conf/iwmm/
+11	2010	9	pldi	June 5-6, 2010	Toronto, Canada	https://dblp.org/db/conf/iwmm/
+12	2011	10	pldi	June 4-5, 2011	San Jose, CA, USA	https://dblp.org/db/conf/iwmm/
+13	2012	0	pldi	June 15-16, 2012	Beijing, China	https://dblp.org/db/conf/iwmm/
+14	2013	0	pldi	June 20, 2013	Seattle, WA, USA	https://dblp.org/db/conf/iwmm/
+15	2014	0	pldi	June 12, 2014	Edinburgh, UK	https://dblp.org/db/conf/iwmm/
+16	2015	0	pldi	June 13-14, 2015	Portland, OR, USA	https://dblp.org/db/conf/iwmm/
+17	2016	0	pldi	June 14, 2016	Santa Barbara, CA, USA	https://dblp.org/db/conf/iwmm/
+18	2017	0	pldi	June 18, 2017	Barcelona, Spain	https://dblp.org/db/conf/iwmm/
+19	2018	0	pldi	June 18, 2018	Philadelphia, PA, USA	https://dblp.org/db/conf/iwmm/
+20	2019	0	pldi	June 23, 2019	Phoenix, AZ, USA	https://dblp.org/db/conf/iwmm/
+21	2020	0	pldi	June 16, 2020	London, UK (held online)	https://dblp.org/db/conf/iwmm/
+22	2021	0	pldi	June 22, 2021	Montreal, Canada (held online)	https://dblp.org/db/conf/iwmm/
+23	2022	0	pldi	June 14, 2022	San Diego, CA, USA	https://dblp.org/db/conf/iwmm/
+24	2023	0	pldi	June 18, 2023	Orlando, FL, USA	https://dblp.org/db/conf/iwmm/
+25	2024	0	pldi	June 25, 2024	Copenhagen, Denmark	https://dblp.org/db/conf/iwmm/
+26	2025	0	pldi	June 17, 2025	Seoul, South Korea	https://dblp.org/db/conf/iwmm/
+27	2026	0	pldi	June 16, 2026	Boulder, CO, USA	https://dblp.org/db/conf/iwmm/

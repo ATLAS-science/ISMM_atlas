@@ -1,0 +1,15 @@
+# ISMM 2018, held with PLDI 2018
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hannes Payer {Hannes Payer Dblpeexfijb} [organizer]; Jennifer B. Sartor {Jennifer B. Sartor Dblpfdxbih} [organizer]
+@session Papers | 
+Detailed heap profiling | Stuart Byma {Stuart Byma Dblpbdgxdife}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+FRC: a high-performance concurrent parallel deferred reference counter for C++ | Charles Tripp {Charles Tripp Dblpdcfxeiia}; David Hyde {David Hyde Dblpbegxadbfyb}; Benjamin Grossman-Ponemon {Benjamin Grossman-Ponemon Dblpccaxhggd}
+Distributed garbage collection for general graphs | Steven R. Brandt {Steven R. Brandt Dblpibxifhg}; Hari Krishnan {Hari Krishnan Dblpgjxfebj}; Costas Busch {Costas Busch Dblpdixbcgi}; Gokarna Sharma {Gokarna Sharma Dblpgaxhigf}
+Hardware-software co-optimization of memory management in dynamic languages | Mohamed Ismail {Mohamed Ismail Dblpjaxcccc}; G. Edward Suh {G. Edward Suh Dblpajxfgfh}
+Dynamic vertical memory scalability for OpenJDK cloud applications | Rodrigo Bruno {Rodrigo Bruno Dblpbgbxjaac}; Paulo Ferreira {Paulo Ferreira Dblpfxpaulojpferreira}; Ruslan Synytsky {Ruslan Synytsky Dblpccaxhfif}; Tetiana Fydorenchyk {Tetiana Fydorenchyk Dblpccaxhefj}; Jia Rao {Jia Rao Dblpdixgbi}; Hang Huang {Hang Huang Dblpafxbcf}; Song Wu {Song Wu Dblpcdxbajcyb}
+OMR: out-of-core MapReduce for large data sets | Gurneet Kaur {Gurneet Kaur Dblpccaxhgci}; Keval Vora {Keval Vora Dblpbehxccgf}; Sai Charan Koduru {Sai Charan Koduru Dblpajxbhdc}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+mPart: miss-ratio curve guided partitioning in key-value stores | Daniel Byrne {Daniel Byrne Dblpcbixfeaa}; Nilufer Onder {Nilufer Onder Dblpeaxghde}; Zhenlin Wang {Zhenlin Wang Dblpiixfcjeyd}
+Prediction and bounds on shared cache demand from memory access interleaving | Jacob Brock {Jacob Brock Dblpbdaxhiaf}; Chen Ding {Chen Ding Dblpidxciccyb}; Rahman Lavaee {Rahman Lavaee Dblpbcaxhhab}; Fangzhou Liu {Fangzhou Liu Dblpfhxhiceye}; Liang Yuan {Liang Yuan Dblpbixebfh}
+Balanced double queues for GC work-stealing on weak memory models | Michihiro Horie {Michihiro Horie Dblpagxbghi}; Hiroshi Horii {Hiroshi Horii Dblpaixfaai}; Kazunori Ogata {Kazunori Ogata Dblpefxcghd}; Tamiya Onodera {Tamiya Onodera Dblphaxbhfj}

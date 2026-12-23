@@ -1,0 +1,22 @@
+# Settings of the ISMM (IWMM) atlas. Read by tools/build_atlas.py.
+id: ismm
+short: "ISMM (IWMM)"
+name: "ACM SIGPLAN International Symposium on Memory Management"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ISMM_atlas
+site: https://atlas-science.github.io/ISMM_atlas/
+intro: >-
+  Every circle is a person who took part in ISMM (IWMM), the ACM SIGPLAN International Symposium on Memory Management:
+  a meeting on memory management: how a program gets memory, and how the memory that nobody needs any more is given back.
+  It began as the International Workshop on Memory Management (IWMM), which met alone in 1992 and 1995. It then met with OOPSLA, a conference on object-oriented programming, or with PLDI; since 2008 it always meets with PLDI.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/iwmm/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the keynotes of most years.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

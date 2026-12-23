@@ -1,0 +1,35 @@
+# ISMM 1992
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yves Bekkers {Yves Bekkers Dblpafxejib} [organizer]; Jacques Cohen {Jacques Cohen Dblpcxjacquescohen} [organizer]
+@session Papers | 
+Uniprocessor Garbage Collection Techniques | Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}
+Collection Schemes for Distributed Garbage | Saleh E. Abdullahi {Saleh E. Abdullahi Dblpibxbbij}; Eliot E. Miranda {Eliot E. Miranda Dblpeixdhfi}; Graem A. Ringwood {Graem A. Ringwood Dblpchxgdad}
+Dynamic Memory Management for Sequential Logic Programming Languages | Yves Bekkers {Yves Bekkers Dblpafxejib}; Olivier Ridoux {Olivier Ridoux Dblprxoridoux}; Lucien Ungaro {Lucien Ungaro Dblpchxbcic}
+Comprehensive and Robust Garbage Collection in a Distributed System | Niels Christian Juul {Niels Christian Juul Dblpjhxejg}; Eric Jul {Eric Jul Dblpjfxbeec}
+Experience with a Fault-Tolerant Garbage Collector in a Distributed List System | David Plainfossé {David Plainfossé Dblpigxgaa}; Marc Shapiro {Marc Shapiro Dblpsxmarcshapiro}
+Scalable Distributed Garbage Collection for Systems of Active Objects | Nalini Venkatasubramanian {Nalini Venkatasubramanian Dblpggxbihf}; Gul Agha {Gul Agha Dblpaxgulaagha}; Carolyn L. Talcott {Carolyn L. Talcott Dblptxcarolynltalcott}
+Distributed Garbage Collection of Active Objects with No Global Synchronisation | Isabelle Puaut {Isabelle Puaut Dblpefxcjf}
+Memory Management for Parallel Tasks in Shared Memory | Koen Langendoen {Koen Langendoen Dblplxkoenlangendoen}; Henk L. Muller {Henk L. Muller Dblpmxhenklmuller}; Willem G. Vree {Willem G. Vree Dblpcjxcdea}
+Incremental Multi-threaded Garbage Collection on Virtual Shared Memory Architectures | Thierry Le Sergent {Thierry Le Sergent Dblpgbxbjjf}; Bernard Berthomieu {Bernard Berthomieu Dblphbxdacf}
+Generational Garbage Collection for Lazy Graph Reduction | Julian Seward {Julian Seward Dblpajxfbbb}
+A Conservative Garbage Collector with Ambiguous Roots for Static Typechecking Languages | Emmanuel Chailloux {Emmanuel Chailloux Dblpeexbjea}
+An Efficient Implementation for Coroutines | Luis Mateu {Luis Mateu Dblpbhxgdea}
+An Implementation of an Applicative File System | Brian C. Heck {Brian C. Heck Dblpdgxhabj}; David S. Wise {David S. Wise Dblpfgxefef}
+A Compile-Time Memory-Reuse Scheme for Concurrent Logic Programs | S. Duvvuru {S. Duvvuru Dblpdhxbheg}; R. Sundararajan {R. Sundararajan Dblpgixbhcb}; Evan Tick {Evan Tick Dblpgfxbjfb}; A. V. S. Sastry {A. V. S. Sastry Dblpdgxbjfd}; L. Hansen {L. Hansen Dblphcxbcfi}; Xiaoxiong Zhong {Xiaoxiong Zhong Dblpghxfgge}
+Finalization in the Collector Interface | Barry Hayes {Barry Hayes Dblpicxbgge}
+Precompiling C++ for Garbage Collection | Daniel R. Edelson {Daniel R. Edelson Dblpjaxbebe}
+GC-cooperative C++ | A. Dain Samples {A. Dain Samples Dblpbexgfba}
+Dynamic Revision of Choice Points during Garbage Collection in Prolog [II/III] | Jean François Pique {Jean François Pique Dblpdhxgbcb}
+Ecological Memory Management in a Continuation Passing Prolog Engine | Paul Tarau {Paul Tarau Dblptxpaultarau}
+Replication-Based Incremental Copying Collection | Scott Nettles {Scott Nettles Dblphbxdacj}; James W. O'Toole Jr. {James W. O'Toole Jr. Dblpiixghad}; David Pierce {David Pierce Dblpibxgaed}
+Atomic Garbage Collection | Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
+Incremental Collection of Mature Objects | Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Object Type Directed Garbage Collection To Improve Locality | Michael S. Lam {Michael S. Lam Dblphdxddd}; Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}; Thomas G. Moher {Thomas G. Moher Dblpcaxdcbe}
+Allocation Regions & Implementation Contracts | V. Delacour {V. Delacour Dblpbhxegcc}
+A Concurrent Generational Garbage Collector for a Parallel Graph Reducer | Niklas Röjemo {Niklas Röjemo Dblpchxbdba}
+Garbage Collection in Aurora: An Overview | Patrick Weemeeuw {Patrick Weemeeuw Dblpacxdcjb}; Bart Demoen {Bart Demoen Dblpdxbartdemoen}
+Collections and Garbage Collection | Simon C. Merrall {Simon C. Merrall Dblpgdxbbbi}; Julian A. Padget {Julian A. Padget Dblpafxgijg}
+Memory Management and Garbage Collection of an Extended Common Lisp System for Massively Parallel SIMD Architecture | Taiichi Yuasa {Taiichi Yuasa Dblpdaxddji}
+NREVERSAL of Fortune - The Thermodynamics of Garbage Collection | Henry G. Baker {Henry G. Baker Dblpbcxcfec}
