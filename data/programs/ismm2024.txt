@@ -1,0 +1,17 @@
+# ISMM 2024, held with PLDI 2024
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael D. Bond {Michael D. Bond Dblpdgxcefd} [organizer]; Jae W. Lee {Jae W. Lee Dblpcbxegif} [organizer]; Hannes Payer {Hannes Payer Dblpeexfijb} [organizer]
+@session Papers | 
+Garbage Collection for Mostly Serialized Heaps | Chaitanya S. Koparkar {Chaitanya S. Koparkar Dblpcabxiade}; Vidush Singhal {Vidush Singhal Dblpcjaxhidf}; Aditya Gupta {Aditya Gupta Dblpggxiebyg}; Mike Rainey {Mike Rainey Dblpicxgihi}; Michael Vollmer {Michael Vollmer Dblpijxfdcdyd}; Artem Pelenitsyn {Artem Pelenitsyn Dblpbgfxhjgc}; Sam Tobin-Hochstadt {Sam Tobin-Hochstadt Dblpfgxdcih}; Milind Kulkarni {Milind Kulkarni Dblpehxbaad}; Ryan R. Newton {Ryan R. Newton Dblpdexdjic}
+Memory Management on Mobile Devices | Kunal Sareen {Kunal Sareen Dblpcijxhgbc}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Sara S. Hamouda {Sara S. Hamouda Dblpbgjxbaij}; Lokesh Gidra {Lokesh Gidra Dblpdgxbaigj}
+Evaluating Finalization-Based Object Lifetime Profiling | Sebastian Jordan-Montaño {Sebastian Jordan-Montaño Dblpdgdxehgd}; Guillermo Polito {Guillermo Polito Dblpbcdxefee}; Stéphane Ducasse {Stéphane Ducasse Dblpdxsducasse}; Pablo Tesone {Pablo Tesone Dblpcccxdfde}
+Supporting Trusted Virtual Machines with Hardware-Based Secure Remote Memory | Taekyung Heo {Taekyung Heo Dblpbiexicge}; Seunghyo Kang {Seunghyo Kang Dblpdaaxeaci}; Sanghyeon Lee {Sanghyeon Lee Dblpdhxbabhf}; Soojin Hwang {Soojin Hwang Dblpcgdxciei}; Joongun Park {Joongun Park Dblpcchxahif}; Jaehyuk Huh {Jaehyuk Huh Dblpidxfcea}
+A Managed Memory System for Micro Controllers with NOR Flash Memory | Akira Inoue {Akira Inoue Dblpihxfjfg}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Shigeru Chiba {Shigeru Chiba Dblpcxshigeruchiba}
+SSRD: Shapes and Summaries for Race Detection in Concurrent Data Structures | Xiaofan Sun {Xiaofan Sun Dblphfxihdb}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+A Heuristic for Periodic Memory Allocation with Little Fragmentation to Train Neural Networks | Akifumi Imanishi {Akifumi Imanishi Dblpbijxbaib}; Zijian Xu {Zijian Xu Dblpefxdgcjye}
+ESPN: Memory-Efficient Multi-vector Information Retrieval | Susav Shrestha {Susav Shrestha Dblpdgexafdj}; A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}; Zongwang Li {Zongwang Li Dblpbgxcfdd}
+The One Pass (OP) Compactor: An Intellectual Abstract | Tomer Cory {Tomer Cory Dblpdhixdiab}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+BatchIt: Optimizing Message-Passing Allocators for Producer-Consumer Workloads: An Intellectual Abstract | Nathaniel Wesley Filardo {Nathaniel Wesley Filardo Dblpbixbadaj}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}
+Reference Counting Deeply Immutable Data Structures with Cycles: An Intellectual Abstract | Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}; Sylvan Clebsch {Sylvan Clebsch Dblpbdgxajba}; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb}

@@ -1,0 +1,14 @@
+# ISMM 2021, held with PLDI 2021
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Zhenlin Wang {Zhenlin Wang Dblpiixfcje} [organizer]; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb} [organizer]
+@session Papers | 
+Understanding and utilizing hardware transactional memory capacity | Zixian Cai {Zixian Cai Dblpchcxigih}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Michael D. Bond {Michael D. Bond Dblpdgxcefd}
+Uniform lease vs. LRU cache: analysis and evaluation | Dong Chen {Dong Chen Dblpeexddhbybf}; Chen Ding {Chen Ding Dblpidxciccyb}; Fangzhou Liu {Fangzhou Liu Dblpfhxhiceye}; Benjamin Reber {Benjamin Reber Dblpcijxejbh}; Wesley Smith {Wesley Smith Dblpghxiadd}; Pengcheng Li {Pengcheng Li Dblphgxhfjayb}
+Adaptive huge-page subrelease for non-moving memory allocators in warehouse-scale computers | Martin Maas {Martin Maas Dblpagxgbehyb}; Chris Kennelly {Chris Kennelly Dblpcjjxddcb}; Khanh Nguyen {Khanh Nguyen Dblpfdxghjbyb}; Darryl Gove {Darryl Gove Dblpdjxhjhc}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Paul Turner {Paul Turner Dblpjbxeibb}
+automemcpy: a framework for automatic generation of fundamental memory operations | Guillaume Châtelet {Guillaume Châtelet Dblpacxeic}; Chris Kennelly {Chris Kennelly Dblpcjjxddcb}; Sam (Likun) Xi {Sam (Likun) Xi Dblpdbaxabic}; Ondrej Sýkora {Ondrej Sýkora Dblphhxhacf}; Clement Courbet {Clement Courbet Dblpcixhcjg}; Xinliang David Li {Xinliang David Li Dblphdxbbcbjyb}; Bruno De Backer {Bruno De Backer Dblpdjxfgcj}
+Compendia: reducing virtual-memory costs via selective densification | Sam Ainsworth {Sam Ainsworth Dblpbibxafej}; Timothy M. Jones {Timothy M. Jones Dblpgcxbbdb}
+Radiant: efficient page table management for tiered memory systems | Sandeep Kumar {Sandeep Kumar Dblpagxfeeb}; Aravinda Prasad {Aravinda Prasad Dblpbhhxigba}; Smruti R. Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}
+Exploiting Intel optane persistent memory for full text search | Shoaib Akram {Shoaib Akram Dblpdcxggfg}
+Fusuma: double-ended threaded compaction | Hiro Onozawa {Hiro Onozawa Dblpdajxjigg}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Hideya Iwasaki {Hideya Iwasaki Dblpfixechg}

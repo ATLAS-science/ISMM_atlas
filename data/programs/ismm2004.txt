@@ -1,0 +1,20 @@
+# ISMM 2004 (4th ISMM), held with OOPSLA 2004
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David F. Bacon {David F. Bacon Dblpbxdavidfbacon} [organizer]; Amer Diwan {Amer Diwan Dblpdxamerdiwan} [organizer]
+@session Papers | 
+Write barrier elision for concurrent garbage collectors | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}
+Mostly concurrent compaction for mark-sweep GC | Yoav Ossia {Yoav Ossia Dblpbfxbhf}; Ori Ben-Yitzhak {Ori Ben-Yitzhak Dblpebxfbfj}; Marc Segal {Marc Segal Dblpadxfgf}
+Garbage-first garbage collection | David Detlefs {David Detlefs Dblpgbxhce}; Christine H. Flood {Christine H. Flood Dblpdixdgee}; Steve Heller {Steve Heller Dblpigxefie}; Tony Printezis {Tony Printezis Dblppxtprintezis}
+Dynamic selection of application-specific garbage collectors | Sunil Soman {Sunil Soman Dblpahxfhaj}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}
+Automatic heap sizing: taking real memory into account | Ting Yang {Ting Yang Dblpiixdjjj}; Matthew Hertz {Matthew Hertz Dblpacxgajf}; Emery D. Berger {Emery D. Berger Dblpjixeeih}; Scott F. Kaplan {Scott F. Kaplan Dblphhxfcbe}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Experience with safe manual memory-management in cyclone | Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; J. Gregory Morrisett {J. Gregory Morrisett Dblpmxjgmorrisett}; Dan Grossman {Dan Grossman Dblpgxdangrossman}; Trevor Jim {Trevor Jim Dblpcbxcgch}
+Region analysis and transformation for Java programs | Sigmund Cherem {Sigmund Cherem Dblpafxbcjc}; Radu Rugina {Radu Rugina Dblprxradurugina}
+Experiments on the effectiveness of an automatic insertion of memory reuses into ML-like programs | Oukseh Lee {Oukseh Lee Dblphaxebjg}; Kwangkeun Yi {Kwangkeun Yi Dblpyxkwangkeunyi}
+General adaptive replacement policies | Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+Memory accounting without partitions | Adam Wick {Adam Wick Dblpfjxggfj}; Matthew Flatt {Matthew Flatt Dblpfxmatthewflatt}
+Field level analysis for heap space optimization in embedded java environments | Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Barriers: friend or foe? | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}
+Dynamic object sampling for pretenuring | Maria Jump {Maria Jump Dblpehxbebg}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Exploring the barrier to entry: incremental generational garbage collection for Haskell | Andrew M. Cheadle {Andrew M. Cheadle Dblphdxcbbe}; A. J. Field {A. J. Field Dblpfxajfield}; Simon Marlow {Simon Marlow Dblpfcxdhih}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}; Ronald Lyndon While {Ronald Lyndon While Dblpwxrlyndonwhile}

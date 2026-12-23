@@ -1,0 +1,24 @@
+# ISMM 1995
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Henry G. Baker {Henry G. Baker Dblpbcxcfec} [organizer]
+@session Papers | 
+Dynamic Storage Allocation: A Survey and Critical Review | Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}; Mark S. Johnstone {Mark S. Johnstone Dblpjxmarksjohnstone}; Michael Neely {Michael Neely Dblpjfxbjdi}; David Boles {David Boles Dblpaixeiea}
+Static Analysis Refuses to Stay Still: Prospects of Static Analysis for Dynamic Allocation (Abstract) | Philip Wadler {Philip Wadler Dblpwxphilipwadler}
+Compile-Time Garbage Collection for Lazy Functional Languages | Geoff W. Hamilton {Geoff W. Hamilton Dblphxgeoffwhamilton}
+Generational Garbage Collection without Temporary Space Leaks for Lazy Functional Languages | Niklas Röjemo {Niklas Röjemo Dblpchxbdba}
+Complementary Garbage Collector | Shogo Matsui {Shogo Matsui Dblpfcxfhgf}; Yoshio Tanaka {Yoshio Tanaka Dblpbhxhadd}; Atsushi Maeda {Atsushi Maeda Dblpbixgada}; Masakazu Nakanishi {Masakazu Nakanishi Dblpddxfifg}
+Performance Tuning in a Customizable Collector | Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}; Tito Flagella {Tito Flagella Dblpbhxfdhi}; Pietro Iglio {Pietro Iglio Dblpfaxfejd}
+MOA - A Fast Sliding Compaction Scheme for a Large Storage Space | Mitsugu Suzuki {Mitsugu Suzuki Dblpeaxcjih}; Hiroshi Koide {Hiroshi Koide Dblpjgxbbf}; Motoaki Terashima {Motoaki Terashima Dblpefxccie}
+A Survey of Distributed Garbage Collection Techniques | David Plainfossé {David Plainfossé Dblpigxgaa}; Marc Shapiro {Marc Shapiro Dblpsxmarcshapiro}
+Garbage Collection on an Open Network | Matthew Fuchs {Matthew Fuchs Dblpbhxbah}
+Indirect Mark and Sweep: A Distributed GC | José M. Piquer {José M. Piquer Dblpfbxcach}
+On-the-fly Global Garbage Collection Based on Partly Mark-Sweep | Munenori Maeda {Munenori Maeda Dblpiixgcad}; Hiroki Konaka {Hiroki Konaka Dblpcbxhdg}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}; Takashi Tomokiyo {Takashi Tomokiyo Dblpcixdgbh}; Atsushi Hori {Atsushi Hori Dblpibxhabh}; Jörg Nolte {Jörg Nolte Dblpifxbijc}
+LEMMA: A Distributed Shared Memory with Global and Local Garbage Collection | David C. J. Matthews {David C. J. Matthews Dblpibxbfeb}; Thierry Le Sergent {Thierry Le Sergent Dblpgbxbjjf}
+One Pass Real-Time Generational Mark-Sweep Garbage Collection | Joe L. Armstrong {Joe L. Armstrong Dblpdgxijf}; Robert Virding {Robert Virding Dblpgbxgagc}
+Garbage Collection for Control Systems | Boris Magnusson {Boris Magnusson Dblpmxborismagnusson}; Roger Henriksson {Roger Henriksson Dblpffxccje}
+A Garbage Collector for the Concurrent Real-Time Language Erlang | Robert Virding {Robert Virding Dblpgbxgagc}
+Progress in Hardware-Assisted Real-Time Garbage Collection | Kelvin D. Nilsen {Kelvin D. Nilsen Dblpdgxddfb}
+A Miss History-based Architecture for Cache Prefetching | Vidyadhar Phalke {Vidyadhar Phalke Dblpbexfigf}; B. Gopinath {B. Gopinath Dblpbexdhjd}
+Memory Management in Flash-Memory Disks with Data Compression | Morten Kjelsø {Morten Kjelsø Dblpjbxggbb}; Simon Jones {Simon Jones Dblpdixbbdbb}

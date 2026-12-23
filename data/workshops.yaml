@@ -1,0 +1,41 @@
+# All ISMM workshops. host = the bigger conference it was held together with: pldi = PLDI (ACM SIGPLAN Conference on Programming Language Design and Implementation), oopsla = OOPSLA (ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 1992, dates: "September 17-19, 1992", place: "St. Malo, France", web: "https://dblp.org/db/conf/iwmm/", program: "ismm1992.txt", checked: true}   # own number not known: ISMM
+- {n: 2, year: 1995, dates: "September 27-29, 1995", place: "Kinross, UK", web: "https://dblp.org/db/conf/iwmm/", program: "ismm1995.txt", checked: true}   # own number not known: ISMM
+- {n: 3, year: 1998, dates: "October 17-19, 1998", place: "Vancouver, Canada", web: "https://dblp.org/db/conf/iwmm/", program: "ismm1998.txt", checked: true, host: oopsla}   # 1st ISMM
+- {n: 4, year: 2000, dates: "October 15-16, 2000", place: "Minneapolis, MN, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2000.txt", checked: true, host: oopsla}   # 2nd ISMM
+- {n: 5, year: 2002, dates: "June 20-21, 2002", place: "Berlin, Germany", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2002.txt", checked: true, host: pldi}   # 3rd ISMM
+- {n: 6, year: 2004, dates: "October 24-25, 2004", place: "Vancouver, Canada", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2004.txt", checked: true, host: oopsla}   # 4th ISMM
+- {n: 7, year: 2006, dates: "June 10-11, 2006", place: "Ottawa, Canada", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2006.txt", checked: true, host: pldi}   # 5th ISMM
+- {n: 8, year: 2007, dates: "October 21-22, 2007", place: "Montreal, Canada", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2007.txt", checked: true, host: oopsla}   # 6th ISMM
+- {n: 9, year: 2008, dates: "June 7-8, 2008", place: "Tucson, AZ, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2008.txt", checked: true, host: pldi}   # 7th ISMM
+- {n: 10, year: 2009, dates: "June 19-20, 2009", place: "Dublin, Ireland", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2009.txt", checked: true, host: pldi}   # 8th ISMM
+- {n: 11, year: 2010, dates: "June 5-6, 2010", place: "Toronto, Canada", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2010.txt", checked: true, host: pldi}   # 9th ISMM
+- {n: 12, year: 2011, dates: "June 4-5, 2011", place: "San Jose, CA, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2011.txt", checked: true, host: pldi}   # 10th ISMM
+- {n: 13, year: 2012, dates: "June 15-16, 2012", place: "Beijing, China", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2012.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 14, year: 2013, dates: "June 20, 2013", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2013.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 15, year: 2014, dates: "June 12, 2014", place: "Edinburgh, UK", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2014.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 16, year: 2015, dates: "June 13-14, 2015", place: "Portland, OR, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2015.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 17, year: 2016, dates: "June 14, 2016", place: "Santa Barbara, CA, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2016.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 18, year: 2017, dates: "June 18, 2017", place: "Barcelona, Spain", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2017.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 19, year: 2018, dates: "June 18, 2018", place: "Philadelphia, PA, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2018.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 20, year: 2019, dates: "June 23, 2019", place: "Phoenix, AZ, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2019.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 21, year: 2020, dates: "June 16, 2020", place: "London, UK (held online)", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2020.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 22, year: 2021, dates: "June 22, 2021", place: "Montreal, Canada (held online)", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2021.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 23, year: 2022, dates: "June 14, 2022", place: "San Diego, CA, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2022.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 24, year: 2023, dates: "June 18, 2023", place: "Orlando, FL, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2023.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 25, year: 2024, dates: "June 25, 2024", place: "Copenhagen, Denmark", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2024.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 26, year: 2025, dates: "June 17, 2025", place: "Seoul, South Korea", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2025.txt", checked: true, host: pldi}   # own number not known: ISMM
+- {n: 27, year: 2026, dates: "June 16, 2026", place: "Boulder, CO, USA", web: "https://dblp.org/db/conf/iwmm/", program: "ismm2026.txt", checked: true, host: pldi}   # own number not known: ISMM

@@ -1,0 +1,18 @@
+# ISMM 2014, held with PLDI 2014
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Grove {David Grove Dblpgfxcieg} [organizer]; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci} [organizer]
+@session Papers | 
+Use of the JVM at twitter: a bird's eye view | Tony Printezis {Tony Printezis Dblppxtprintezis}
+M3: high-performance memory management from off-the-shelf components | David Terei {David Terei Dblpbbjxhbgb}; Alex Aiken {Alex Aiken Dblpaxaaiken}; Jan Vitek {Jan Vitek Dblpvxjanvitek}
+Allocation folding based on dominance | Daniel Clifford {Daniel Clifford Dblpbegxefhb}; Hannes Payer {Hannes Payer Dblpeexfijb}; Michael Starzinger {Michael Starzinger Dblpbegxefha}; Ben L. Titzer {Ben L. Titzer Dblptxbentitzer}
+Push-pull constraint graph for efficient points-to analysis | Bollu Ratnakar {Bollu Ratnakar Dblpbegxefgc}; Rupesh Nasre {Rupesh Nasre Dblpdbxfgjj}
+Sticky tries: fast insertions, fast lookups, no deletions for large key universes | Pramod G. Joisha {Pramod G. Joisha Dblpdhxcecg}
+Concurrent, parallel garbage collection in linear time | Steven R. Brandt {Steven R. Brandt Dblpibxifhg}; Hari Krishnan {Hari Krishnan Dblpgjxfebj}; Gokarna Sharma {Gokarna Sharma Dblpgaxhigf}; Costas Busch {Costas Busch Dblpdixbcgi}
+Reference object processing in on-the-fly garbage collection | Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Carl G. Ritson {Carl G. Ritson Dblpebxbdgd}
+Modeling heap data growth using average liveness | Pengcheng Li {Pengcheng Li Dblphgxhfjayb}; Chen Ding {Chen Ding Dblpidxciccyb}; Hao Luo {Hao Luo Dblpbexdhchyh}
+JDMM: a java memory model for non-cache-coherent memory architectures | Foivos S. Zakkak {Foivos S. Zakkak Dblpbbixijgj}; Polyvios Pratikakis {Polyvios Pratikakis Dblpidxdadb}
+Massive atomics for massive parallelism on GPUs | Ian J. Egielski {Ian J. Egielski Dblpbegxefgj}; Jesse Huang {Jesse Huang Dblpbegxefhh}; Eddy Z. Zhang {Eddy Z. Zhang Dblpjdxbaea}
+Exploring garbage collection with haswell hardware transactional memory | Carl G. Ritson {Carl G. Ritson Dblpebxbdgd}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}
+Parallel real-time garbage collection of multiple heaps in reconfigurable hardware | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Perry Cheng {Perry Cheng Dblphixdfd}; Sunil Shukla {Sunil Shukla Dblpbcxgcdd}

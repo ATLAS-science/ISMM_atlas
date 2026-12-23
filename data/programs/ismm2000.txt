@@ -1,0 +1,25 @@
+# ISMM 2000 (2nd ISMM), held with OOPSLA 2000
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Craig Chambers {Craig Chambers Dblpcxcraigchambers} [organizer]; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking} [organizer]
+@session Papers | 
+On the Type Accuracy of Garbage Collection | Martin Hirzel {Martin Hirzel Dblpdexgedb}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}
+On the Effectiveness of GC in Java | Ran Shaham {Ran Shaham Dblpibxggbh}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Shmuel Sagiv {Shmuel Sagiv Dblpsxssagiv}
+Thread-Specific Heaps for Multi-Threaded Programs | Bjarne Steensgaard {Bjarne Steensgaard Dblpsxbjarnesteensgaard}
+A Region-Based Memory Manager for Prolog | Henning Makholm {Henning Makholm Dblpfdxgccb}
+Designing a Trace Format for Heap Allocation Events | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Compact Garbage Collection Tables | David Tarditi {David Tarditi Dblpjbxgdgf}
+Reducing Garbage Collector Cache Misses | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Memory Allocation with Lazy Fits | Yoo C. Chung {Yoo C. Chung Dblpjfxgbg}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}
+Conservative Garbage Collection for General Memory Allocators | Gustavo Rodriguez-Rivera {Gustavo Rodriguez-Rivera Dblpicxgjhe}; Michael Spertus {Michael Spertus Dblpgexgfje}; Charles Fiterman {Charles Fiterman Dblpifxbijd}
+Concurrent Garbage Collection UsingHardware-Assisted Profiling | Timothy H. Heil {Timothy H. Heil Dblpeixjci}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Concurrent Garbage Collection Using Program Slices on Multithreaded Processors | Manoj Plakal {Manoj Plakal Dblpfbxejcf}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+Cycles to Recycle: Garbage Collection on the IA-64 | Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}; Weldon Washburn {Weldon Washburn Dblpebxfbif}
+The Case for Profile-Directed Selection of Garbage Collectors | Robert P. Fitzgerald {Robert P. Fitzgerald Dblpedxbcga}; David Tarditi {David Tarditi Dblpjbxgdgf}
+Efficient Object Sampling via Weak References | Ole Agesen {Ole Agesen Dblphdxghch}; Alex Garthwaite {Alex Garthwaite Dblpgxalexgarthwaite}
+Dynamic Adaptive Pre-Tenuring | Timothy L. Harris {Tim Harris Dblpgbxdide}
+On Models for Object Lifetimes | Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+A Generational Mostly-Concurrent Garbage Collector | Tony Printezis {Tony Printezis Dblppxtprintezis}; David Detlefs {David Detlefs Dblpgbxhce}
+Implementing an On-the-Fly Garbage Collector for Java | Tamar Domani {Tamar Domani Dblpaixcifd}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Ethan Lewis {Ethan Lewis Dblpabxcaeb}; Eliot E. Salant {Eliot E. Salant Dblpcexefah}; Katherine Barabash {Katherine Barabash Dblpjgxgdbe}; Itai Lahan {Itai Lahan Dblpcixege}; Yossi Levanoni {Yossi Levanoni Dblpcbxbfii}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Igor Yanover {Igor Yanover Dblpibxfagd}
+Diffusion Tree Restructuring for Indirect Reference Counting | Peter Dickman {Peter Dickman Dblpdxpeterdickman}

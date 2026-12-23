@@ -1,0 +1,23 @@
+# ISMM 2002 (3rd ISMM), held with PLDI 2002
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj} [organizer]; David Detlefs {David Detlefs Dblpgbxhce} [organizer]
+@session Papers | 
+Applying priorities to memory allocation | Sven Gestegard Robertz {Sven Gestegard Robertz Dblpicxfdbf}
+Reducing pause time of conservative collectors | Toshio Endo {Toshio Endo Dblpfgxbbca}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+Automated discovery of scoped memory regions for real-time Java | Morgan Deters {Morgan Deters Dblpbgxbbjb}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+Understanding the connectivity of heap objects | Martin Hirzel {Martin Hirzel Dblpdexgedb}; Johannes Henkel {Johannes Henkel Dblphxjohanneshenkel}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}; Michael Hind {Michael Hind Dblpeaxggfc}
+Visualising the train garbage collector | Tony Printezis {Tony Printezis Dblppxtprintezis}; Alex Garthwaite {Alex Garthwaite Dblpgxalexgarthwaite}
+Estimating the impact of heap liveness information on space consumption in Java | Ran Shaham {Ran Shaham Dblpibxggbh}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Shmuel Sagiv {Shmuel Sagiv Dblpsxssagiv}
+Thread-local heaps for Java | Tamar Domani {Tamar Domani Dblpaixcifd}; Gal Goldshtein {Gal Goldshtein Dblpcfxefjc}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Ethan Lewis {Ethan Lewis Dblpabxcaeb}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Dafna Sheinwald {Dafna Sheinwald Dblpjixghcd}
+Heap architectures for concurrent languages using message passing | Erik Johansson {Erik Johansson Dblpihxdigi}; Konstantinos Sagonas {Konstantinos Sagonas Dblpsxkonstantinosfsagonas}; Jesper Wilhelmsson {Jesper Wilhelmsson Dblpfdxgjbc}
+An algorithm for parallel incremental compaction | Ori Ben-Yitzhak {Ori Ben-Yitzhak Dblpebxfbfj}; Irit Goft {Irit Goft Dblpffxgafh}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Kean Kuiper {Kean Kuiper Dblpgdxbjic}; Victor Leikehman {Victor Leikehman Dblpbfxcgeg}
+Using passive object garbage collection algorithms for garbage collection of active objects | Abhay Vardhan {Abhay Vardhan Dblpfixbaeh}; Gul Agha {Gul Agha Dblpaxgulaagha}
+Adaptive caching for demand prepaging | Scott F. Kaplan {Scott F. Kaplan Dblphhxfcbe}; Lyle A. McGeoch {Lyle A. McGeoch Dblpmxlyleamcgeoch}; Megan F. Cole {Megan F. Cole Dblpfgxdfb}
+An adaptive, region-based allocator for java | Feng Qian {Feng Qian Dblpfexehg}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Dynamic memory management for programmable devices | Sanjeev Kumar {Sanjeev Kumar Dblpchxded}; Kai Li {Kai Li Dblplxkailib}
+Accurate garbage collection in an uncooperative environment | Fergus Henderson {Fergus Henderson Dblphxfergushenderson}
+Software caching vs. prefetching | Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}
+Mostly lock-free malloc | David Dice {David Dice Dblphdxdacd}; Alex Garthwaite {Alex Garthwaite Dblpgxalexgarthwaite}
+In or out?: putting write barriers in their place | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}

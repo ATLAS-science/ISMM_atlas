@@ -1,0 +1,18 @@
+# ISMM 2015, held with PLDI 2015
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking} [organizer]; Michael D. Bond {Michael D. Bond Dblpdgxcefd} [organizer]
+@session Papers | 
+Controlling physical memory fragmentation in mobile systems | Sang-Hoon Kim {Sang-Hoon Kim Dblpbbxddca}; Sejun Kwon {Sejun Kwon Dblpbfjxeigh}; Jin-Soo Kim {Jin-Soo Kim Dblpefxbdbfyb}; Jinkyu Jeong {Jinkyu Jeong Dblpfhxbgbd}
+Don't race the memory bus: taming the GC leadfoot | Ahmed Hussein {Ahmed Hussein Dblpgaxgdfeyc}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}; Mathias Payer {Mathias Payer Dblpdbxbchd}; Christopher A. Vick {Christopher A. Vick Dblphhxggb}
+Data structure aware garbage collector | Nachshon Cohen {Nachshon Cohen Dblphbxjijd}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+SuperMalloc: a super fast multithreaded malloc for 64-bit machines | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+Concurrent compaction using a field pinning protocol | Erik Österlund {Erik Österlund Dblpbcaxaicd}; Welf Löwe {Welf Löwe Dblplxwelflowe}
+Stop and go: understanding yieldpoint behavior | Yi Lin {Yi Lin Dblpecxfbca}; Kunshan Wang {Kunshan Wang Dblpbgcxafih}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}; Michael Norrish {Michael Norrish Dblpbaxdefh}
+Safe and efficient hybrid memory management for Java | Liviu Codrut Stancu {Liviu Codrut Stancu Dblpbcjxfghj}; Christian Wimmer {Christian Wimmer Dblpfjxfdjf}; Stefan Brunthaler {Stefan Brunthaler Dblpbaxhfidyb}; Per Larsen {Per Larsen Dblpbcxecdi}; Michael Franz {Michael Franz Dblpfxmichaelfranz}
+A partial read barrier for efficient support of live object-oriented programming | Eliot Miranda {Eliot Miranda Dblpfaxfbih}; Clément Béra {Clément Béra Dblpbgdxfjai}
+Memento mori: dynamic allocation-site-based optimizations | Daniel Clifford {Daniel Clifford Dblpbegxefhb}; Hannes Payer {Hannes Payer Dblpeexfijb}; Michael Stanton {Michael Stanton Dblpffxcgig}; Ben L. Titzer {Ben L. Titzer Dblptxbentitzer}
+Recycling trash in cache | Jonathan A. Shidal {Jonathan A. Shidal Dblpbbfxijgd}; Ari J. Spilo {Ari J. Spilo Dblpbfcxdfcf}; Paul T. Scheid {Paul T. Scheid Dblpbfcxdfbe}; Ron K. Cytron {Ron Cytron Dblpcxrcytron}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}
+Reducing pause times with clustered collection | Cody Cutler {Cody Cutler Dblpbdhxaiic}; Robert Morris {Robert Morris Dblpicxbbbjb}
+The judgment of forseti: economic utility for dynamic heap sizing of multiple runtimes | Callum Cameron {Callum Cameron Dblpbedxccfc}; Jeremy Singer {Jeremy Singer Dblpicxcbhg}; David Vengerov {David Vengerov Dblpbhxbjig}

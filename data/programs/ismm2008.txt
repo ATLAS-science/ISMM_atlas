@@ -1,0 +1,22 @@
+# ISMM 2008 (7th ISMM), held with PLDI 2008
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Richard E. Jones {Richard E. Jones Dblpjxrichardjones} [organizer]; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn} [organizer]
+@session Papers | 
+The CLOSER: automating resource management in java | Isil Dillig {Isil Dillig Dblpifxdgii}; Thomas Dillig {Thomas Dillig Dblpcgxgggb}; Eran Yahav {Eran Yahav Dblpfexfbdd}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+Parallel generational-copying garbage collection with a block-structured heap | Simon Marlow {Simon Marlow Dblpfcxdhih}; Tim Harris {Tim Harris Dblpgbxdide}; Roshan P. James {Roshan P. James Dblpijxgjh}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+Limits of parallel marking garbage collection | Fridtjof Siebert {Fridtjof Siebert Dblpjbxbbde}
+Efficient dynamic heap allocation of scratch-pad memory | Ross McIlroy {Ross McIlroy Dblpdixgjhb}; Peter Dickman {Peter Dickman Dblpdxpeterdickman}; Joe Sventek {Joe Sventek Dblpsxjssventek}
+Supporting superpage allocation without additional hardware support | Mel Gorman {Mel Gorman Dblpfexcjad}; Patrick Healy {Patrick Healy Dblpgfxffii}
+Memory management for self-adjusting computation | Matthew A. Hammer {Matthew A. Hammer Dblphdxbadcc}; Umut A. Acar {Umut A. Acar Dblpeexdecb}
+Runtime support for region-based memory management in Mercury | Quan Phan {Quan Phan Dblpjixbeef}; Zoltan Somogyi {Zoltan Somogyi Dblpsxzoltansomogyi}; Gerda Janssens {Gerda Janssens Dblpgaxfjhg}
+A reference-counting garbage collection algorithmfor cyclical functional programming | Baltasar Trancón y Widemann {Baltasar Trancón y Widemann Dblpchxbddf}
+Path specialization: reducing phased execution overheads | Filip Pizlo {Filip Pizlo Dblphixgcib}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Bjarne Steensgaard {Bjarne Steensgaard Dblpsxbjarnesteensgaard}
+Sampling-based program locality approximation | Yutao Zhong {Yutao Zhong Dblpfbxdbhi}; Wentao Chang {Wentao Chang Dblpccxdiff}
+MPADS: memory-pooling-assisted data splitting | Stephen Curial {Stephen Curial Dblpjjxghgi}; Peng Zhao {Peng Zhao Dblpjdxedce}; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral}; Yaoqing Gao {Yaoqing Gao Dblpihxhee}; Shimin Cui {Shimin Cui Dblpjgxedhe}; Raúl Silvera {Raúl Silvera Dblpjdxebfb}; Roch Archambault {Roch Archambault Dblpejxbhaj}
+No bit left behind: the limits of heap data compression | Jennifer B. Sartor {Jennifer B. Sartor Dblpfdxbih}; Martin Hirzel {Martin Hirzel Dblpdexgedb}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+A study of java object demographics | Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Chris Ryder {Chris Ryder Dblpidxgjhj}
+Practical memory leak detector based on parameterized procedural summaries | Yungbum Jung {Yungbum Jung Dblpejxgeae}; Kwangkeun Yi {Kwangkeun Yi Dblpyxkwangkeunyi}
+Parametric prediction of heap memory requirements | Víctor A. Braberman {Víctor A. Braberman Dblpbxvictorabraberman}; Federico Javier Fernández {Federico Javier Fernández Dblpecxihae}; Diego Garbervetsky {Diego Garbervetsky Dblpgxdiegogarbervetsky}; Sergio Yovine {Sergio Yovine Dblpyxsergioyovine}
+Analysing memory resource bounds for low-level programs | Wei-Ngan Chin {Wei-Ngan Chin Dblpcxweinganchin}; Huu Hai Nguyen {Huu Hai Nguyen Dblpfixhj}; Corneliu Popeea {Corneliu Popeea Dblphixddgg}; Shengchao Qin {Shengchao Qin Dblpqxshengchaoqin}

@@ -1,0 +1,15 @@
+# ISMM 2026, held with PLDI 2026
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed} [organizer]; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn} [organizer]; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb} [organizer]
+@session Papers | 
+Going Where No GC Has Gone Before: A No-Tradeoff Memory System for Bosque | Anthony Arnold {Anthony Arnold Dblpebhxhbeg}; Mark Marron {Mark Marron Dblpiixbdja}
+Reconsidering "Reconsidering Custom Memory Allocation" | Nicolas van Kempen {Nicolas van Kempen Dblpdhcxfggc}; Emery D. Berger {Emery D. Berger Dblpjixeeih}
+Interpreter Memory Safety via Differential Fuzzing with a CHERI on Top | Kai Feng {Kai Feng Dblpcjxihbg}; Huanting Wang {Huanting Wang Dblpcfexjjia}; Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+Much Ado about Offset Vectors | Hayley Patton {Hayley Patton Dblpdeixdbga}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Stride-Aware Page Prefetching for GPU Unified Memory via Markov Pattern Prediction | Yunqi Shen {Yunqi Shen Dblpdiixhabf}; Dimitrios Nikolopoulos {Dimitrios Nikolopoulos Dblpcjbxaagj}
+Consistency and Coherence of the NVIDIA Grace-Hopper Superchip | Soham Bagchi {Soham Bagchi Dblpedhxjcjd}; Sanya Srivastava {Sanya Srivastava Dblpcggxjbic}; Reese Levine {Reese Levine Dblpddjxaije}; Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}; Ryan Stutsman {Ryan Stutsman Dblpacxbgfa}; Vijay Nagarajan {Vijay Nagarajan Dblpcexbjhc}
+Enabling Huge Pages for Real-World Executables | Nadav Amit {Nadav Amit Dblpfcxbajej}
+Stretch: A Fault-Driven DSM Runtime for Distributed Multithreaded Applications | Edoardo D'Alessio {Edoardo D'Alessio Dblpedhxidcg}; Mohamed Husain Noor Mohamed {Mohamed Husain Noor Mohamed Dblpdfdxciea}; Xiaoguang Wang {Xiaoguang Wang Dblpdixcecjyd}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}
+Bandwidth Speaks, We Listen: Dynamic Memory Interleaving for Tiering | Bijan Tabatabai {Bijan Tabatabai Dblpddaxhgfc}; Eishan Mirakhur {Eishan Mirakhur Dblpeacxifji}; Ravi Shankar Jonnalagadda {Ravi Shankar Jonnalagadda Dblpedhxjfbb}; Vinicius Petrucci {Vinicius Petrucci Dblpiaxcaga}; Rohit Sehgal {Rohit Sehgal Dblpdjfxcdbf}; Jus Singh {Jus Singh Dblpedhxjhjf}; Michael M. Swift {Michael M. Swift Dblpsxmichaelmswift}

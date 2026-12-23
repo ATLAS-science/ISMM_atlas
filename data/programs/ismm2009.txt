@@ -1,0 +1,21 @@
+# ISMM 2009 (8th ISMM), held with PLDI 2009
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hillel Kolodner {Hillel Kolodner Dblpffxhbbi} [organizer]; Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr} [organizer]
+@session Papers | 
+Modeling, analysis and throughput optimization of a generational garbage collector | David Vengerov {David Vengerov Dblpbhxbjig}
+A new approach to parallelising tracing algorithms | Cosmin E. Oancea {Cosmin E. Oancea Dblpgjxcajc}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}; Stephen M. Watt {Stephen M. Watt Dblpwxstephenmwatt}
+Scalable support for multithreaded applications on dynamic binary instrumentation systems | Kim M. Hazelwood {Kim M. Hazelwood Dblphhxbbbh}; Greg Lueck {Greg Lueck Dblpfdxhbbe}; Robert Cohn {Robert Cohn Dblpcxrobertscohn}
+Garbage collection in the next C++ standard | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Mike Spertus {Mike Spertus Dblpebxhbbf}
+Precise garbage collection for C | Jon Rafkind {Jon Rafkind Dblpghxhbbe}; Adam Wick {Adam Wick Dblpfjxggfj}; John Regehr {John Regehr Dblprxjohnregehr}; Matthew Flatt {Matthew Flatt Dblpfxmatthewflatt}
+Self-recovery in server programs | Vijay Nagarajan {Vijay Nagarajan Dblpcexbjhc}; Dennis Jeffrey {Dennis Jeffrey Dblpijxbgcd}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Investigating the effects of using different nursery sizing policies on performance | Xiaohua Guan {Xiaohua Guan Dblpjjxhbbg}; Witawas Srisa-an {Witawas Srisa-an Dblphcxebha}; ChengHuan Jia {ChengHuan Jia Dblpfgxgjhj}
+Placement optimization using data context collected during garbage collection | Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}; Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}
+Efficient alias set analysis using SSA form | Nomair A. Naeem {Nomair A. Naeem Dblpfexefc}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}
+Identification of logically related heap regions | Mark Marron {Mark Marron Dblpiixbdja}; Deepak Kapur {Deepak Kapur Dblpkxdeepakkapur}; Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}
+A component model of spatial locality | Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}; Ian Christopher {Ian Christopher Dblpjixceif}; Tongxin Bai {Tongxin Bai Dblpajxegbc}; Chengliang Zhang {Chengliang Zhang Dblpgfxbffg}; Chen Ding {Chen Ding Dblpidxciccyb}
+Two memory allocators that use hints to improve locality | Alin Jula {Alin Jula Dblpedxddia}; Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}
+Dynamic shape analysis via degree metrics | Maria Jump {Maria Jump Dblpehxbebg}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Live heap space analysis for languages with garbage collection | Elvira Albert {Elvira Albert Dblpaxelviraalbert}; Samir Genaim {Samir Genaim Dblpcexcigf}; Miguel Gómez-Zamalloa {Miguel Gómez-Zamalloa Dblpcgxggj}
+Parametric heap usage analysis for functional programs | Leena Unnikrishnan {Leena Unnikrishnan Dblphcxefif}; Scott D. Stoller {Scott D. Stoller Dblpajxghih}

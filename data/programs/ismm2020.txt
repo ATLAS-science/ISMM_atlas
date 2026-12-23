@@ -1,0 +1,14 @@
+# ISMM 2020, held with PLDI 2020
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Chen Ding {Chen Ding Dblpidxcicc} [organizer]; Martin Maas {Martin Maas Dblpagxgbehyb} [organizer]
+@session Papers | 
+Garbage collection using a finite liveness domain | Aman Bansal {Aman Bansal Dblpcajxijeb}; Saksham Goel {Saksham Goel Dblpcfixeaff}; Preey Shah {Preey Shah Dblpcdgxfcbb}; Amitabha Sanyal {Amitabha Sanyal Dblpfgxegfi}; Prasanna Kumar {Prasanna Kumar Dblpbefxcaga}
+Prefetching in functional languages | Sam Ainsworth {Sam Ainsworth Dblpbibxafej}; Timothy M. Jones {Timothy M. Jones Dblpgcxbbdb}
+Improving phase change memory performance with data content aware access | Shihao Song {Shihao Song Dblpcehxfjhj}; Anup Das {Anup Das Dblpjfxjgdj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}
+Verified sequential Malloc/Free | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; David A. Naumann {David A. Naumann Dblpdjxcdbj}
+Understanding and optimizing persistent memory allocation | Wentao Cai {Wentao Cai Dblpbaxcdffyc}; Haosen Wen {Haosen Wen Dblpcbexhbbf}; H. Alan Beadle {H. Alan Beadle Dblpcbexhafi}; Chris Kjellqvist {Chris Kjellqvist Dblpcgaxgdeh}; Mohammad Hedayati {Mohammad Hedayati Dblpbfhxgeja}; Michael L. Scott {Michael L. Scott Dblpsxmichaellscott}
+ThinGC: complete isolation with marginal overhead | Albert Mingkun Yang {Albert Mingkun Yang Dblpbggxaafb}; Erik Österlund {Erik Österlund Dblpbcaxaicd}; Jesper Wilhelmsson {Jesper Wilhelmsson Dblpfdxgjbc}; Hanna Nyblom {Hanna Nyblom Dblpcgixiafb}; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb}
+Alligator collector: a latency-optimized garbage collector for functional programming languages | Ben Gamari {Ben Gamari Dblpjfxjicj}; Laura Dietz {Laura Dietz Dblpifxfhfe}
+Exploiting inter- and intra-memory asymmetries for data mapping in hybrid tiered-memories | Shihao Song {Shihao Song Dblpcehxfjhj}; Anup Das {Anup Das Dblpjfxjgdj}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}

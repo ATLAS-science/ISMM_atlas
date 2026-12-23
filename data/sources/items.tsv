@@ -1,0 +1,449 @@
+# One row per programme item of ISMM (IWMM). Read by tools/import_items.py.
+year	kind	title	people	source
+1992	session	Organizers		https://dblp.org/db/conf/iwmm/
+1992	talk	Organizing committee	Yves Bekkers [organizer]#05/4981;Jacques Cohen [organizer]#c/JacquesCohen	https://dblp.org/db/conf/iwmm/
+1992	session	Papers		https://dblp.org/db/conf/iwmm/
+1992	paper	Uniprocessor Garbage Collection Techniques	Paul R. Wilson#43/1901-1	https://dblp.org/db/conf/iwmm/
+1992	paper	Collection Schemes for Distributed Garbage	Saleh E. Abdullahi#81/1189;Eliot E. Miranda#48/3758;Graem A. Ringwood#27/6303	https://dblp.org/db/conf/iwmm/
+1992	paper	Dynamic Memory Management for Sequential Logic Programming Languages	Yves Bekkers#05/4981;Olivier Ridoux#r/ORidoux;Lucien Ungaro#27/1282	https://dblp.org/db/conf/iwmm/
+1992	paper	Comprehensive and Robust Garbage Collection in a Distributed System	Niels Christian Juul#97/496;Eric Jul#95/1442	https://dblp.org/db/conf/iwmm/
+1992	paper	Experience with a Fault-Tolerant Garbage Collector in a Distributed List System	David Plainfossé#86/600;Marc Shapiro#s/MarcShapiro	https://dblp.org/db/conf/iwmm/
+1992	paper	Scalable Distributed Garbage Collection for Systems of Active Objects	Nalini Venkatasubramanian#66/1875;Gul Agha#a/GulAAgha;Carolyn L. Talcott#t/CarolynLTalcott	https://dblp.org/db/conf/iwmm/
+1992	paper	Distributed Garbage Collection of Active Objects with No Global Synchronisation	Isabelle Puaut#45/295	https://dblp.org/db/conf/iwmm/
+1992	paper	Memory Management for Parallel Tasks in Shared Memory	Koen Langendoen#l/KoenLangendoen;Henk L. Muller#m/HenkLMuller;Willem G. Vree#29/2340	https://dblp.org/db/conf/iwmm/
+1992	paper	Incremental Multi-threaded Garbage Collection on Virtual Shared Memory Architectures	Thierry Le Sergent#61/1995;Bernard Berthomieu#71/3025	https://dblp.org/db/conf/iwmm/
+1992	paper	Generational Garbage Collection for Lazy Graph Reduction	Julian Seward#09/5111	https://dblp.org/db/conf/iwmm/
+1992	paper	A Conservative Garbage Collector with Ambiguous Roots for Static Typechecking Languages	Emmanuel Chailloux#44/1940	https://dblp.org/db/conf/iwmm/
+1992	paper	An Efficient Implementation for Coroutines	Luis Mateu#17/6340	https://dblp.org/db/conf/iwmm/
+1992	paper	An Implementation of an Applicative File System	Brian C. Heck#36/7019;David S. Wise#56/4545	https://dblp.org/db/conf/iwmm/
+1992	paper	A Compile-Time Memory-Reuse Scheme for Concurrent Logic Programs	S. Duvvuru#37/1746;R. Sundararajan#68/1721;Evan Tick#65/1951;A. V. S. Sastry#36/1953;L. Hansen#72/1258;Xiaoxiong Zhong#67/5664	https://dblp.org/db/conf/iwmm/
+1992	paper	Finalization in the Collector Interface	Barry Hayes#82/1664	https://dblp.org/db/conf/iwmm/
+1992	paper	Precompiling C++ for Garbage Collection	Daniel R. Edelson#90/1414	https://dblp.org/db/conf/iwmm/
+1992	paper	GC-cooperative C++	A. Dain Samples#14/6510	https://dblp.org/db/conf/iwmm/
+1992	paper	Dynamic Revision of Choice Points during Garbage Collection in Prolog [II/III]	Jean François Pique#37/6121	https://dblp.org/db/conf/iwmm/
+1992	paper	Ecological Memory Management in a Continuation Passing Prolog Engine	Paul Tarau#t/PaulTarau	https://dblp.org/db/conf/iwmm/
+1992	paper	Replication-Based Incremental Copying Collection	Scott Nettles#71/3029;James W. O'Toole Jr.#88/6703;David Pierce#81/6043	https://dblp.org/db/conf/iwmm/
+1992	paper	Atomic Garbage Collection	Elliot K. Kolodner#58/1545;William E. Weihl#16/6237	https://dblp.org/db/conf/iwmm/
+1992	paper	Incremental Collection of Mature Objects	Richard L. Hudson#40/6797;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+1992	paper	Object Type Directed Garbage Collection To Improve Locality	Michael S. Lam#73/333;Paul R. Wilson#43/1901-1;Thomas G. Moher#20/3214	https://dblp.org/db/conf/iwmm/
+1992	paper	Allocation Regions & Implementation Contracts	V. Delacour#17/4622	https://dblp.org/db/conf/iwmm/
+1992	paper	A Concurrent Generational Garbage Collector for a Parallel Graph Reducer	Niklas Röjemo#27/1310	https://dblp.org/db/conf/iwmm/
+1992	paper	Garbage Collection in Aurora: An Overview	Patrick Weemeeuw#02/3291;Bart Demoen#d/BartDemoen	https://dblp.org/db/conf/iwmm/
+1992	paper	Collections and Garbage Collection	Simon C. Merrall#63/1118;Julian A. Padget#05/6896	https://dblp.org/db/conf/iwmm/
+1992	paper	Memory Management and Garbage Collection of an Extended Common Lisp System for Massively Parallel SIMD Architecture	Taiichi Yuasa#30/3398	https://dblp.org/db/conf/iwmm/
+1992	paper	NREVERSAL of Fortune - The Thermodynamics of Garbage Collection	Henry G. Baker#12/2542	https://dblp.org/db/conf/iwmm/
+1995	session	Organizers		https://dblp.org/db/conf/iwmm/
+1995	talk	Organizing committee	Henry G. Baker [organizer]#12/2542	https://dblp.org/db/conf/iwmm/
+1995	session	Papers		https://dblp.org/db/conf/iwmm/
+1995	paper	Dynamic Storage Allocation: A Survey and Critical Review	Paul R. Wilson#43/1901-1;Mark S. Johnstone#j/MarkSJohnstone;Michael Neely#95/1938;David Boles#08/4840	https://dblp.org/db/conf/iwmm/
+1995	paper	Static Analysis Refuses to Stay Still: Prospects of Static Analysis for Dynamic Allocation (Abstract)	Philip Wadler#w/PhilipWadler	https://dblp.org/db/conf/iwmm/
+1995	paper	Compile-Time Garbage Collection for Lazy Functional Languages	Geoff W. Hamilton#h/GeoffWHamilton	https://dblp.org/db/conf/iwmm/
+1995	paper	Generational Garbage Collection without Temporary Space Leaks for Lazy Functional Languages	Niklas Röjemo#27/1310	https://dblp.org/db/conf/iwmm/
+1995	paper	Complementary Garbage Collector	Shogo Matsui#52/5765;Yoshio Tanaka#17/7033;Atsushi Maeda#18/6030;Masakazu Nakanishi#33/5856	https://dblp.org/db/conf/iwmm/
+1995	paper	Performance Tuning in a Customizable Collector	Giuseppe Attardi#a/GAttardi;Tito Flagella#17/5378;Pietro Iglio#50/5493	https://dblp.org/db/conf/iwmm/
+1995	paper	MOA - A Fast Sliding Compaction Scheme for a Large Storage Space	Mitsugu Suzuki#40/2987;Hiroshi Koide#96/115;Motoaki Terashima#45/2284	https://dblp.org/db/conf/iwmm/
+1995	paper	A Survey of Distributed Garbage Collection Techniques	David Plainfossé#86/600;Marc Shapiro#s/MarcShapiro	https://dblp.org/db/conf/iwmm/
+1995	paper	Garbage Collection on an Open Network	Matthew Fuchs#17/107	https://dblp.org/db/conf/iwmm/
+1995	paper	Indirect Mark and Sweep: A Distributed GC	José M. Piquer#51/2027	https://dblp.org/db/conf/iwmm/
+1995	paper	On-the-fly Global Garbage Collection Based on Partly Mark-Sweep	Munenori Maeda#88/6203;Hiroki Konaka#21/736;Yutaka Ishikawa#97/6217;Takashi Tomokiyo#28/3617;Atsushi Hori#81/7017;Jörg Nolte#85/1892	https://dblp.org/db/conf/iwmm/
+1995	paper	LEMMA: A Distributed Shared Memory with Global and Local Garbage Collection	David C. J. Matthews#81/1541;Thierry Le Sergent#61/1995	https://dblp.org/db/conf/iwmm/
+1995	paper	One Pass Real-Time Generational Mark-Sweep Garbage Collection	Joe L. Armstrong#36/895;Robert Virding#61/6062	https://dblp.org/db/conf/iwmm/
+1995	paper	Garbage Collection for Control Systems	Boris Magnusson#m/BorisMagnusson;Roger Henriksson#55/2294	https://dblp.org/db/conf/iwmm/
+1995	paper	A Garbage Collector for the Concurrent Real-Time Language Erlang	Robert Virding#61/6062	https://dblp.org/db/conf/iwmm/
+1995	paper	Progress in Hardware-Assisted Real-Time Garbage Collection	Kelvin D. Nilsen#36/3351	https://dblp.org/db/conf/iwmm/
+1995	paper	A Miss History-based Architecture for Cache Prefetching	Vidyadhar Phalke#14/5865;B. Gopinath#14/3793	https://dblp.org/db/conf/iwmm/
+1995	paper	Memory Management in Flash-Memory Disks with Data Compression	Morten Kjelsø#91/6611;Simon Jones#38/11311	https://dblp.org/db/conf/iwmm/
+1998	session	Organizers		https://dblp.org/db/conf/iwmm/
+1998	talk	Organizing committee	Simon L. Peyton Jones [organizer]#j/SimonLPeytonJones;Richard E. Jones [organizer]#j/RichardJones	https://dblp.org/db/conf/iwmm/
+1998	session	Papers		https://dblp.org/db/conf/iwmm/
+1998	paper	A Compacting Incremental Collector and its Performance in a Production Quality Compiler	Martin Larose#42/997;Marc Feeley#f/MarcFeeley	https://dblp.org/db/conf/iwmm/
+1998	paper	Combining Card Marking with Remembered Sets: How to Save Scanning Time	Alain Azagury#46/6290;Elliot K. Kolodner#58/1545;Erez Petrank#29/3287;Zvi Yehudai#27/5071	https://dblp.org/db/conf/iwmm/
+1998	paper	Barrier Techniques for Incremental Tracing	Pekka P. Pirinen#77/5390	https://dblp.org/db/conf/iwmm/
+1998	paper	The Memory Fragmentation Problem: Solved?	Mark S. Johnstone#j/MarkSJohnstone;Paul R. Wilson#43/1901-1	https://dblp.org/db/conf/iwmm/
+1998	paper	Using Generational Garbage Collection To Implement Cache-Conscious Data Placement	Trishul M. Chilimbi#99/2941;James R. Larus#l/JamesRLarus	https://dblp.org/db/conf/iwmm/
+1998	paper	One-Bit Counts between Unique and Sticky	David J. Roth#04/3336;David S. Wise#56/4545	https://dblp.org/db/conf/iwmm/
+1998	paper	Hierarchical Distributed Reference Counting	Luc Moreau#31/5619	https://dblp.org/db/conf/iwmm/
+1998	paper	Comparing Mostly-Copying and Mark-Sweep Conservative Collection	Frederick Smith#43/6267;J. Gregory Morrisett#m/JGMorrisett	https://dblp.org/db/conf/iwmm/
+1998	paper	A Non-Fragmenting NonMmoving, Garbage Collector	Gustavo Rodriguez-Rivera#82/6974;Michael Spertus#64/6594;Charles Fiterman#85/1893	https://dblp.org/db/conf/iwmm/
+1998	paper	Garbage Collection in Generic Libraries	Gor V. Nishanov#36/487;Sibylle Schupp#26/5038	https://dblp.org/db/conf/iwmm/
+1998	paper	Memory Management for Prolog with Tabling	Bart Demoen#d/BartDemoen;Konstantinos Sagonas#s/KonstantinosFSagonas	https://dblp.org/db/conf/iwmm/
+1998	paper	The Bits Between The Lambdas: Binary Data in a Lazy Functional Language	Malcolm Wallace#00/4756;Colin Runciman#r/CRunciman	https://dblp.org/db/conf/iwmm/
+1998	paper	A Memory-Efficient Real-Time Non-Copying Garbage Collector	Tian F. Lim#84/3086;Przemyslaw Pardyak#79/5347;Brian N. Bershad#b/BNBershad	https://dblp.org/db/conf/iwmm/
+1998	paper	Guaranteeing Non-Disruptiveness and Real-Time Deadlines in an Incremental Garbage Collector	Fridtjof Siebert#91/1134	https://dblp.org/db/conf/iwmm/
+1998	paper	A Study of Large Object Spaces	Michael W. Hicks#h/MichaelWHicks;Luke Hornof#26/5455;Jonathan T. Moore#73/21;Scott Nettles#71/3029	https://dblp.org/db/conf/iwmm/
+1998	paper	Portable Run-Time Type Description for Conventional Compilers	Sheetal V. Kakkad#61/2458;Mark S. Johnstone#j/MarkSJohnstone;Paul R. Wilson#43/1901-1	https://dblp.org/db/conf/iwmm/
+1998	paper	Compiler Support to Customize the Mark and Sweep Algorithm	Dominique Colnet#c/DominiqueColnet;Philippe Coucaud#41/1387;Olivier Zendra#98/6939	https://dblp.org/db/conf/iwmm/
+1998	paper	Very Concurrent Mark-&-Sweep Garbage Collection without Fine-Grain Synchronization	Lorenz Huelsbergen#18/1956;Phil Winterbottom#20/959	https://dblp.org/db/conf/iwmm/
+1998	paper	Memory Allocation for Long-Running Server Applications	Per-Åke Larson#l/PALarson;Murali Krishnan#65/746	https://dblp.org/db/conf/iwmm/
+1998	paper	A Brief Introduction to Regions	Mads Tofte#91/6552	https://dblp.org/db/conf/iwmm/
+2000	session	Organizers		https://dblp.org/db/conf/iwmm/
+2000	talk	Organizing committee	Craig Chambers [organizer]#c/CraigChambers;Antony L. Hosking [organizer]#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2000	session	Papers		https://dblp.org/db/conf/iwmm/
+2000	paper	On the Type Accuracy of Garbage Collection	Martin Hirzel#34/6431;Amer Diwan#d/AmerDiwan	https://dblp.org/db/conf/iwmm/
+2000	paper	On the Effectiveness of GC in Java	Ran Shaham#81/6617;Elliot K. Kolodner#58/1545;Shmuel Sagiv#s/SSagiv	https://dblp.org/db/conf/iwmm/
+2000	paper	Thread-Specific Heaps for Multi-Threaded Programs	Bjarne Steensgaard#s/BjarneSteensgaard	https://dblp.org/db/conf/iwmm/
+2000	paper	A Region-Based Memory Manager for Prolog	Henning Makholm#53/6221	https://dblp.org/db/conf/iwmm/
+2000	paper	Designing a Trace Format for Heap Allocation Events	Trishul M. Chilimbi#99/2941;Richard E. Jones#j/RichardJones;Benjamin G. Zorn#z/BGZorn	https://dblp.org/db/conf/iwmm/
+2000	paper	Compact Garbage Collection Tables	David Tarditi#91/6365	https://dblp.org/db/conf/iwmm/
+2000	paper	Reducing Garbage Collector Cache Misses	Hans-Juergen Boehm#43/2339	https://dblp.org/db/conf/iwmm/
+2000	paper	Memory Allocation with Lazy Fits	Yoo C. Chung#95/616;Soo-Mook Moon#37/4764	https://dblp.org/db/conf/iwmm/
+2000	paper	Conservative Garbage Collection for General Memory Allocators	Gustavo Rodriguez-Rivera#82/6974;Michael Spertus#64/6594;Charles Fiterman#85/1893	https://dblp.org/db/conf/iwmm/
+2000	paper	Concurrent Garbage Collection UsingHardware-Assisted Profiling	Timothy H. Heil#48/928;James E. Smith#17/1987-1	https://dblp.org/db/conf/iwmm/
+2000	paper	Concurrent Garbage Collection Using Program Slices on Multithreaded Processors	Manoj Plakal#51/4925;Charles N. Fischer#f/CNFischer	https://dblp.org/db/conf/iwmm/
+2000	paper	Cycles to Recycle: Garbage Collection on the IA-64	Richard L. Hudson#40/6797;J. Eliot B. Moss#m/JEliotBMoss;Sreenivas Subramoney#36/1380;Weldon Washburn#41/5185	https://dblp.org/db/conf/iwmm/
+2000	paper	The Case for Profile-Directed Selection of Garbage Collectors	Robert P. Fitzgerald#43/1260;David Tarditi#91/6365	https://dblp.org/db/conf/iwmm/
+2000	paper	Efficient Object Sampling via Weak References	Ole Agesen#73/6727;Alex Garthwaite#g/AlexGarthwaite	https://dblp.org/db/conf/iwmm/
+2000	paper	Dynamic Adaptive Pre-Tenuring	Timothy L. Harris#61/3834	https://dblp.org/db/conf/iwmm/
+2000	paper	On Models for Object Lifetimes	Darko Stefanovic#s/DarkoStefanovic;Kathryn S. McKinley#m/KSMcKinley;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2000	paper	A Generational Mostly-Concurrent Garbage Collector	Tony Printezis#p/TPrintezis;David Detlefs#61/724	https://dblp.org/db/conf/iwmm/
+2000	paper	Implementing an On-the-Fly Garbage Collector for Java	Tamar Domani#08/2853;Elliot K. Kolodner#58/1545;Ethan Lewis#01/2041;Eliot E. Salant#24/4507;Katherine Barabash#96/6314;Itai Lahan#28/464;Yossi Levanoni#21/1588;Erez Petrank#29/3287;Igor Yanover#81/5063	https://dblp.org/db/conf/iwmm/
+2000	paper	Diffusion Tree Restructuring for Indirect Reference Counting	Peter Dickman#d/PeterDickman	https://dblp.org/db/conf/iwmm/
+2002	session	Organizers		https://dblp.org/db/conf/iwmm/
+2002	talk	Organizing committee	Hans-Juergen Boehm [organizer]#43/2339;David Detlefs [organizer]#61/724	https://dblp.org/db/conf/iwmm/
+2002	session	Papers		https://dblp.org/db/conf/iwmm/
+2002	paper	Applying priorities to memory allocation	Sven Gestegard Robertz#82/5315	https://dblp.org/db/conf/iwmm/
+2002	paper	Reducing pause time of conservative collectors	Toshio Endo#56/1120;Kenjiro Taura#42/1786	https://dblp.org/db/conf/iwmm/
+2002	paper	Automated discovery of scoped memory regions for real-time Java	Morgan Deters#16/1191;Ron Cytron#c/RCytron	https://dblp.org/db/conf/iwmm/
+2002	paper	Understanding the connectivity of heap objects	Martin Hirzel#34/6431;Johannes Henkel#h/JohannesHenkel;Amer Diwan#d/AmerDiwan;Michael Hind#40/6652	https://dblp.org/db/conf/iwmm/
+2002	paper	Visualising the train garbage collector	Tony Printezis#p/TPrintezis;Alex Garthwaite#g/AlexGarthwaite	https://dblp.org/db/conf/iwmm/
+2002	paper	Estimating the impact of heap liveness information on space consumption in Java	Ran Shaham#81/6617;Elliot K. Kolodner#58/1545;Shmuel Sagiv#s/SSagiv	https://dblp.org/db/conf/iwmm/
+2002	paper	Thread-local heaps for Java	Tamar Domani#08/2853;Gal Goldshtein#25/4592;Elliot K. Kolodner#58/1545;Ethan Lewis#01/2041;Erez Petrank#29/3287;Dafna Sheinwald#98/6723	https://dblp.org/db/conf/iwmm/
+2002	paper	Heap architectures for concurrent languages using message passing	Erik Johansson#87/3868;Konstantinos Sagonas#s/KonstantinosFSagonas;Jesper Wilhelmsson#53/6912	https://dblp.org/db/conf/iwmm/
+2002	paper	An algorithm for parallel incremental compaction	Ori Ben-Yitzhak#41/5159;Irit Goft#55/6057;Elliot K. Kolodner#58/1545;Kean Kuiper#63/1982;Victor Leikehman#15/2646	https://dblp.org/db/conf/iwmm/
+2002	paper	Using passive object garbage collection algorithms for garbage collection of active objects	Abhay Vardhan#58/1047;Gul Agha#a/GulAAgha	https://dblp.org/db/conf/iwmm/
+2002	paper	Adaptive caching for demand prepaging	Scott F. Kaplan#77/5214;Lyle A. McGeoch#m/LyleAMcGeoch;Megan F. Cole#56/351	https://dblp.org/db/conf/iwmm/
+2002	paper	An adaptive, region-based allocator for java	Feng Qian#54/476;Laurie J. Hendren#h/LaurieJHendren	https://dblp.org/db/conf/iwmm/
+2002	paper	Dynamic memory management for programmable devices	Sanjeev Kumar#27/343;Kai Li#l/KaiLi1	https://dblp.org/db/conf/iwmm/
+2002	paper	Accurate garbage collection in an uncooperative environment	Fergus Henderson#h/FergusHenderson	https://dblp.org/db/conf/iwmm/
+2002	paper	Software caching vs. prefetching	Aneesh Aggarwal#72/4182	https://dblp.org/db/conf/iwmm/
+2002	paper	Mostly lock-free malloc	David Dice#73/3023;Alex Garthwaite#g/AlexGarthwaite	https://dblp.org/db/conf/iwmm/
+2002	paper	In or out?: putting write barriers in their place	Stephen M. Blackburn#b/StephenMBlackburn;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2004	session	Organizers		https://dblp.org/db/conf/iwmm/
+2004	talk	Organizing committee	David F. Bacon [organizer]#b/DavidFBacon;Amer Diwan [organizer]#d/AmerDiwan	https://dblp.org/db/conf/iwmm/
+2004	session	Papers		https://dblp.org/db/conf/iwmm/
+2004	paper	Write barrier elision for concurrent garbage collectors	Martin T. Vechev#93/2189;David F. Bacon#b/DavidFBacon	https://dblp.org/db/conf/iwmm/
+2004	paper	Mostly concurrent compaction for mark-sweep GC	Yoav Ossia#15/175;Ori Ben-Yitzhak#41/5159;Marc Segal#03/565	https://dblp.org/db/conf/iwmm/
+2004	paper	Garbage-first garbage collection	David Detlefs#61/724;Christine H. Flood#38/3644;Steve Heller#86/4584;Tony Printezis#p/TPrintezis	https://dblp.org/db/conf/iwmm/
+2004	paper	Dynamic selection of application-specific garbage collectors	Sunil Soman#07/5709;Chandra Krintz#87/1311;David F. Bacon#b/DavidFBacon	https://dblp.org/db/conf/iwmm/
+2004	paper	Automatic heap sizing: taking real memory into account	Ting Yang#88/3999;Matthew Hertz#02/6095;Emery D. Berger#98/4487;Scott F. Kaplan#77/5214;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2004	paper	Experience with safe manual memory-management in cyclone	Michael W. Hicks#h/MichaelWHicks;J. Gregory Morrisett#m/JGMorrisett;Dan Grossman#g/DanGrossman;Trevor Jim#21/2627	https://dblp.org/db/conf/iwmm/
+2004	paper	Region analysis and transformation for Java programs	Sigmund Cherem#05/1292;Radu Rugina#r/RaduRugina	https://dblp.org/db/conf/iwmm/
+2004	paper	Experiments on the effectiveness of an automatic insertion of memory reuses into ML-like programs	Oukseh Lee#70/4196;Kwangkeun Yi#y/KwangkeunYi	https://dblp.org/db/conf/iwmm/
+2004	paper	General adaptive replacement policies	Yannis Smaragdakis#s/YSmaragdakis	https://dblp.org/db/conf/iwmm/
+2004	paper	Memory accounting without partitions	Adam Wick#59/6659;Matthew Flatt#f/MatthewFlatt	https://dblp.org/db/conf/iwmm/
+2004	paper	Field level analysis for heap space optimization in embedded java environments	Guangyu Chen#c/GuangyuChen;Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin	https://dblp.org/db/conf/iwmm/
+2004	paper	Barriers: friend or foe?	Stephen M. Blackburn#b/StephenMBlackburn;Antony L. Hosking#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2004	paper	Dynamic object sampling for pretenuring	Maria Jump#47/1416;Stephen M. Blackburn#b/StephenMBlackburn;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2004	paper	Exploring the barrier to entry: incremental generational garbage collection for Haskell	Andrew M. Cheadle#73/2114;A. J. Field#f/AJField;Simon Marlow#52/3787;Simon L. Peyton Jones#j/SimonLPeytonJones;Ronald Lyndon While#w/RLyndonWhile	https://dblp.org/db/conf/iwmm/
+2006	session	Organizers		https://dblp.org/db/conf/iwmm/
+2006	talk	Organizing committee	Erez Petrank [organizer]#29/3287;J. Eliot B. Moss [organizer]#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2006	session	Papers		https://dblp.org/db/conf/iwmm/
+2006	paper	Memory management challenges in the power-aware computing era	Avi Mendelson#01/1397	https://dblp.org/db/conf/iwmm/
+2006	paper	A true hardware read barrier	Matthias Meyer#68/283	https://dblp.org/db/conf/iwmm/
+2006	paper	Reducing generational copy reserve overhead with fallback compaction	Phil McGachey#02/5868;Antony L. Hosking#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2006	paper	Mark and split	Konstantinos Sagonas#s/KonstantinosFSagonas;Jesper Wilhelmsson#53/6912	https://dblp.org/db/conf/iwmm/
+2006	paper	Portable, mostly-concurrent, mostly-copying garbage collection for multi-processors	Antony L. Hosking#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2006	paper	Improving locality with parallel hierarchical copying GC	David Siegwart#52/5887;Martin Hirzel#34/6431	https://dblp.org/db/conf/iwmm/
+2006	paper	Task-aware garbage collection in a multi-tasking virtual machine	Sunil Soman#07/5709;Laurent Daynès#d/LaurentDaynes;Chandra Krintz#87/1311	https://dblp.org/db/conf/iwmm/
+2006	paper	McRT-Malloc: a scalable transactional memory allocator	Richard L. Hudson#40/6797;Bratin Saha#52/6044;Ali-Reza Adl-Tabatabai#a/ARAdlTabatabai;Ben Hertzberg#h/BenHertzberg	https://dblp.org/db/conf/iwmm/
+2006	paper	Scalable locality-conscious multithreaded memory allocation	Scott Schneider#45/4064;Christos D. Antonopoulos#91/1800;Dimitrios S. Nikolopoulos#50/1235	https://dblp.org/db/conf/iwmm/
+2006	paper	Decomposing memory performance: data structures and phases	Kartik K. Agaram#04/1621;Stephen W. Keckler#k/StephenWKeckler;Calvin Lin#65/1026;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2006	paper	Memory-manager/scheduler co-design: optimizing event-driven servers to improve cache behavior	Sapan Bhatia#96/2718;Charles Consel#c/CConsel;Julia Lawall#l/JuliaLLawall	https://dblp.org/db/conf/iwmm/
+2006	paper	Visualising dynamic memory allocators	Andrew M. Cheadle#73/2114;A. J. Field#f/AJField;J. W. Ayres#72/6359;Neil Dunn#79/4328;Richard A. Hayden#32/1318;Johan Nyström-Persson#33/7292	https://dblp.org/db/conf/iwmm/
+2006	paper	Formal semantics of weak references	Kevin Donnelly#81/2750;J. J. Hallett#02/2556;Assaf J. Kfoury#k/AssafJKfoury	https://dblp.org/db/conf/iwmm/
+2006	paper	Compile-time deallocation of individual objects	Sigmund Cherem#05/1292;Radu Rugina#r/RaduRugina	https://dblp.org/db/conf/iwmm/
+2006	paper	Compiler optimizations for nondeferred reference-counting garbage collection	Pramod G. Joisha#37/2426	https://dblp.org/db/conf/iwmm/
+2006	paper	Optimistic stack allocation for java-like languages	Erik Corry#06/6129	https://dblp.org/db/conf/iwmm/
+2006	paper	Program-level adaptive memory management	Chengliang Zhang#65/1556;Kirk Kelsey#70/4190;Xipeng Shen#36/4172;Chen Ding#83/2822-1;Matthew Hertz#02/6095;Mitsunori Ogihara#o/MitsunoriOgihara	https://dblp.org/db/conf/iwmm/
+2006	paper	Fast and efficient partial code reordering: taking advantage of dynamic recompilatior	Xianglong Huang#70/2156;Stephen M. Blackburn#b/StephenMBlackburn;David Grove#65/2846;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2007	session	Organizers		https://dblp.org/db/conf/iwmm/
+2007	talk	Organizing committee	Greg Morrisett [organizer]#m/JGMorrisett;Mooly Sagiv [organizer]#s/SSagiv	https://dblp.org/db/conf/iwmm/
+2007	session	Papers		https://dblp.org/db/conf/iwmm/
+2007	paper	Separation logic and concurrent resource management	Peter W. O'Hearn#o/PeterWOHearn	https://dblp.org/db/conf/iwmm/
+2007	paper	Safe manual memory management	David Gay#98/3981;Robert Ennals#e/RobertEnnals;Eric A. Brewer#b/EricABrewer	https://dblp.org/db/conf/iwmm/
+2007	paper	Detecting and eliminating memory leaks using cyclic memory allocation	Huu Hai Nguyen#58/79;Martin C. Rinard#r/MartinCRinard	https://dblp.org/db/conf/iwmm/
+2007	paper	Path: page access tracking to improve memory management	Reza Azimi#62/2658;Livio Soares#178/3562;Michael Stumm#82/5150;Thomas Walsh#81/2866-2;Angela Demke Brown#b/AngelaDemkeBrown	https://dblp.org/db/conf/iwmm/
+2007	paper	Effective prefetch for mark-sweep garbage collection	Robin Garner#43/6952;Stephen M. Blackburn#b/StephenMBlackburn;Daniel Frampton#16/5253	https://dblp.org/db/conf/iwmm/
+2007	paper	Accordion arrays	Craig B. Zilles#z/CraigBZilles	https://dblp.org/db/conf/iwmm/
+2007	paper	Decrypting the Java gene pool	Sebastien Marion#09/2645;Richard E. Jones#j/RichardJones;Chris Ryder#83/6979	https://dblp.org/db/conf/iwmm/
+2007	paper	Allocation-phase aware thread scheduling policies to improve garbage collection performance	Feng Xian#43/1279;Witawas Srisa-an#72/4170;Hong Jiang#16/3631-1	https://dblp.org/db/conf/iwmm/
+2007	paper	Intelligent selection of application-specific garbage collectors	Jeremy Singer#82/2176;Gavin Brown#93/2057-1;Ian Watson#25/3454;John Cavazos#71/5538	https://dblp.org/db/conf/iwmm/
+2007	paper	NVIDIA cuda software and gpu parallel computing architecture	David Blair Kirk#46/5249	https://dblp.org/db/conf/iwmm/
+2007	paper	Heap space analysis for java bytecode	Elvira Albert#a/ElviraAlbert;Samir Genaim#24/2865;Miguel Gómez-Zamalloa#26/669	https://dblp.org/db/conf/iwmm/
+2007	paper	Uniqueness inference for compile-time object deallocation	Sigmund Cherem#05/1292;Radu Rugina#r/RaduRugina	https://dblp.org/db/conf/iwmm/
+2007	paper	A correct and useful incremental copying garbage collector	Martin Kero#83/3548;Johan Nordlander#36/2060;Per Lindgren#44/4619	https://dblp.org/db/conf/iwmm/
+2007	paper	Overlooking roots: a framework for making nondeferred reference-counting garbage collection fast	Pramod G. Joisha#37/2426	https://dblp.org/db/conf/iwmm/
+2007	paper	Stopless: a real-time garbage collector for multiprocessors	Filip Pizlo#78/6281;Daniel Frampton#16/5253;Erez Petrank#29/3287;Bjarne Steensgaard#s/BjarneSteensgaard	https://dblp.org/db/conf/iwmm/
+2007	paper	Mark-sweep or copying?: a "best of both worlds" algorithm and a hardware-supported real-time implementation	Sylvain Stanchina#74/4792;Matthias Meyer#68/283	https://dblp.org/db/conf/iwmm/
+2008	session	Organizers		https://dblp.org/db/conf/iwmm/
+2008	talk	Organizing committee	Richard E. Jones [organizer]#j/RichardJones;Stephen M. Blackburn [organizer]#b/StephenMBlackburn	https://dblp.org/db/conf/iwmm/
+2008	session	Papers		https://dblp.org/db/conf/iwmm/
+2008	paper	The CLOSER: automating resource management in java	Isil Dillig#85/3688;Thomas Dillig#26/6661;Eran Yahav#54/5133;Satish Chandra#c/SatishChandra	https://dblp.org/db/conf/iwmm/
+2008	paper	Parallel generational-copying garbage collection with a block-structured heap	Simon Marlow#52/3787;Tim Harris#61/3834;Roshan P. James#89/697;Simon L. Peyton Jones#j/SimonLPeytonJones	https://dblp.org/db/conf/iwmm/
+2008	paper	Limits of parallel marking garbage collection	Fridtjof Siebert#91/1134	https://dblp.org/db/conf/iwmm/
+2008	paper	Efficient dynamic heap allocation of scratch-pad memory	Ross McIlroy#38/6971;Peter Dickman#d/PeterDickman;Joe Sventek#s/JSSventek	https://dblp.org/db/conf/iwmm/
+2008	paper	Supporting superpage allocation without additional hardware support	Mel Gorman#54/2903;Patrick Healy#65/5588	https://dblp.org/db/conf/iwmm/
+2008	paper	Memory management for self-adjusting computation	Matthew A. Hammer#73/10322;Umut A. Acar#44/3421	https://dblp.org/db/conf/iwmm/
+2008	paper	Runtime support for region-based memory management in Mercury	Quan Phan#98/1445;Zoltan Somogyi#s/ZoltanSomogyi;Gerda Janssens#60/5976	https://dblp.org/db/conf/iwmm/
+2008	paper	A reference-counting garbage collection algorithmfor cyclical functional programming	Baltasar Trancón y Widemann#27/1335	https://dblp.org/db/conf/iwmm/
+2008	paper	Path specialization: reducing phased execution overheads	Filip Pizlo#78/6281;Erez Petrank#29/3287;Bjarne Steensgaard#s/BjarneSteensgaard	https://dblp.org/db/conf/iwmm/
+2008	paper	Sampling-based program locality approximation	Yutao Zhong#51/3178;Wentao Chang#22/3855	https://dblp.org/db/conf/iwmm/
+2008	paper	MPADS: memory-pooling-assisted data splitting	Stephen Curial#99/6768;Peng Zhao#93/4324;José Nelson Amaral#a/JoseNelsonAmaral;Yaoqing Gao#87/744;Shimin Cui#96/4374;Raúl Silvera#93/4151;Roch Archambault#49/1709	https://dblp.org/db/conf/iwmm/
+2008	paper	No bit left behind: the limits of heap data compression	Jennifer B. Sartor#53/187;Martin Hirzel#34/6431;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2008	paper	A study of java object demographics	Richard E. Jones#j/RichardJones;Chris Ryder#83/6979	https://dblp.org/db/conf/iwmm/
+2008	paper	Practical memory leak detector based on parameterized procedural summaries	Yungbum Jung#49/6404;Kwangkeun Yi#y/KwangkeunYi	https://dblp.org/db/conf/iwmm/
+2008	paper	Parametric prediction of heap memory requirements	Víctor A. Braberman#b/VictorABraberman;Federico Javier Fernández#42/8704;Diego Garbervetsky#g/DiegoGarbervetsky;Sergio Yovine#y/SergioYovine	https://dblp.org/db/conf/iwmm/
+2008	paper	Analysing memory resource bounds for low-level programs	Wei-Ngan Chin#c/WeiNganChin;Huu Hai Nguyen#58/79;Corneliu Popeea#78/3366;Shengchao Qin#q/ShengchaoQin	https://dblp.org/db/conf/iwmm/
+2009	session	Organizers		https://dblp.org/db/conf/iwmm/
+2009	talk	Organizing committee	Hillel Kolodner [organizer]#55/7118;Guy L. Steele Jr. [organizer]#s/GuyLSteeleJr	https://dblp.org/db/conf/iwmm/
+2009	session	Papers		https://dblp.org/db/conf/iwmm/
+2009	paper	Modeling, analysis and throughput optimization of a generational garbage collector	David Vengerov#17/1986	https://dblp.org/db/conf/iwmm/
+2009	paper	A new approach to parallelising tracing algorithms	Cosmin E. Oancea#69/2092;Alan Mycroft#m/AlanMycroft;Stephen M. Watt#w/StephenMWatt	https://dblp.org/db/conf/iwmm/
+2009	paper	Scalable support for multithreaded applications on dynamic binary instrumentation systems	Kim M. Hazelwood#77/1117;Greg Lueck#53/7114;Robert Cohn#c/RobertSCohn	https://dblp.org/db/conf/iwmm/
+2009	paper	Garbage collection in the next C++ standard	Hans-Juergen Boehm#43/2339;Mike Spertus#41/7115	https://dblp.org/db/conf/iwmm/
+2009	paper	Precise garbage collection for C	Jon Rafkind#67/7114;Adam Wick#59/6659;John Regehr#r/JohnRegehr;Matthew Flatt#f/MatthewFlatt	https://dblp.org/db/conf/iwmm/
+2009	paper	Self-recovery in server programs	Vijay Nagarajan#24/1972;Dennis Jeffrey#89/1623;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2009	paper	Investigating the effects of using different nursery sizing policies on performance	Xiaohua Guan#99/7116;Witawas Srisa-an#72/4170;ChengHuan Jia#56/6979	https://dblp.org/db/conf/iwmm/
+2009	paper	Placement optimization using data context collected during garbage collection	Mauricio J. Serrano#21/1604;Xiaotong Zhuang#71/1318	https://dblp.org/db/conf/iwmm/
+2009	paper	Efficient alias set analysis using SSA form	Nomair A. Naeem#54/452;Ondrej Lhoták#05/469	https://dblp.org/db/conf/iwmm/
+2009	paper	Identification of logically related heap regions	Mark Marron#88/1390;Deepak Kapur#k/DeepakKapur;Manuel V. Hermenegildo#h/ManuelVHermenegildo	https://dblp.org/db/conf/iwmm/
+2009	paper	A component model of spatial locality	Xiaoming Gu#27/2529;Ian Christopher#98/2485;Tongxin Bai#09/4612;Chengliang Zhang#65/1556;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2009	paper	Two memory allocators that use hints to improve locality	Alin Jula#43/3380;Lawrence Rauchwerger#r/LawrenceRauchwerger	https://dblp.org/db/conf/iwmm/
+2009	paper	Dynamic shape analysis via degree metrics	Maria Jump#47/1416;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2009	paper	Live heap space analysis for languages with garbage collection	Elvira Albert#a/ElviraAlbert;Samir Genaim#24/2865;Miguel Gómez-Zamalloa#26/669	https://dblp.org/db/conf/iwmm/
+2009	paper	Parametric heap usage analysis for functional programs	Leena Unnikrishnan#72/4585;Scott D. Stoller#09/6787	https://dblp.org/db/conf/iwmm/
+2010	session	Organizers		https://dblp.org/db/conf/iwmm/
+2010	talk	Organizing committee	Jan Vitek [organizer]#v/JanVitek;Doug Lea [organizer]#l/DougLea	https://dblp.org/db/conf/iwmm/
+2010	session	Papers		https://dblp.org/db/conf/iwmm/
+2010	paper	Tracing garbage collection on highly parallel platforms	Katherine Barabash#96/6314;Erez Petrank#29/3287	https://dblp.org/db/conf/iwmm/
+2010	paper	Concurrent, parallel, real-time garbage-collection	Fridtjof Siebert#91/1134	https://dblp.org/db/conf/iwmm/
+2010	paper	Optimizations in a private nursery-based garbage collector	Todd A. Anderson#90/4916-1	https://dblp.org/db/conf/iwmm/
+2010	paper	CETS: compiler enforced temporal safety for C	Santosh Nagarakatte#57/1735;Jianzhou Zhao#77/1389;Milo M. K. Martin#21/3908;Steve Zdancewic#99/3437	https://dblp.org/db/conf/iwmm/
+2010	paper	PHALANX: parallel checking of expressive heap assertions	Martin T. Vechev#93/2189;Eran Yahav#54/5133;Greta Yorsh#50/6710	https://dblp.org/db/conf/iwmm/
+2010	paper	Memory, an elusive abstraction	Peter Sewell#74/185	https://dblp.org/db/conf/iwmm/
+2010	paper	Collecting hollywood's garbage: avoiding space-leaks in composite events	Tomas Petricek#50/8166;Don Syme#22/2801	https://dblp.org/db/conf/iwmm/
+2010	paper	Speculative parallelization using state separation and multiple value prediction	Chen Tian#94/1247-2;Min Feng#04/3799-1;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2010	paper	Improved replication-based incremental garbage collection for embedded systems	Tomoharu Ugawa#88/2771;Hideya Iwasaki#58/4276;Taiichi Yuasa#30/3398	https://dblp.org/db/conf/iwmm/
+2010	paper	The locality of concurrent write barriers	Laurence Hellyer#04/8166;Richard E. Jones#j/RichardJones;Antony L. Hosking#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2010	paper	Efficient memory shadowing for 64-bit architectures	Qin Zhao#23/3463;Derek Bruening#69/5250;Saman P. Amarasinghe#a/SPAmarasinghe	https://dblp.org/db/conf/iwmm/
+2010	paper	The economics of garbage collection	Jeremy Singer#82/2176;Richard E. Jones#j/RichardJones;Gavin Brown#93/2057-1;Mikel Luján#32/3102	https://dblp.org/db/conf/iwmm/
+2010	paper	A graph theoretic approach to cache-conscious placement of data for direct mapped caches	Mirza Omer Beg#208/0717;Peter van Beek#b/PetervanBeek	https://dblp.org/db/conf/iwmm/
+2010	paper	Parametric inference of memory requirements for garbage collected languages	Elvira Albert#a/ElviraAlbert;Samir Genaim#24/2865;Miguel Gómez-Zamalloa#26/669	https://dblp.org/db/conf/iwmm/
+2011	session	Organizers		https://dblp.org/db/conf/iwmm/
+2011	talk	Organizing committee	Hans-Juergen Boehm [organizer]#43/2339;David F. Bacon [organizer]#b/DavidFBacon	https://dblp.org/db/conf/iwmm/
+2011	session	Papers		https://dblp.org/db/conf/iwmm/
+2011	paper	Iterative data-parallel mark&sweep on a GPU	Ronald Veldema#25/1583;Michael Philippsen#93/1672	https://dblp.org/db/conf/iwmm/
+2011	paper	Memory management in NUMA multicore systems: trapped between cache contention and interconnect overhead	Zoltan Majó#336/4275;Thomas R. Gross#g/ThomasRGross	https://dblp.org/db/conf/iwmm/
+2011	paper	Multicore garbage collection with local heaps	Simon Marlow#52/3787;Simon L. Peyton Jones#j/SimonLPeytonJones	https://dblp.org/db/conf/iwmm/
+2011	paper	A comprehensive evaluation of object scanning techniques	Robin Garner#43/6952;Stephen M. Blackburn#b/StephenMBlackburn;Daniel Frampton#16/5253	https://dblp.org/db/conf/iwmm/
+2011	paper	On the theory and potential of LRU-MRU collaborative cache management	Xiaoming Gu#27/2529;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2011	paper	Cache index-aware memory allocation	Yehuda Afek#a/YAfek;David Dice#73/3023;Adam Morrison#40/944	https://dblp.org/db/conf/iwmm/
+2011	paper	Waste not, want not: resource-based garbage collection in a shared environment	Matthew Hertz#02/6095;Stephen Kane#69/9697;Elizabeth Keudel#74/9697;Tongxin Bai#09/4612;Chen Ding#83/2822-1;Xiaoming Gu#27/2529;Jonathan E. Bard#72/9697	https://dblp.org/db/conf/iwmm/
+2011	paper	Memory systems in the many-core era: challenges, opportunities, and solution directions	Onur Mutlu#m/OnurMutlu	https://dblp.org/db/conf/iwmm/
+2011	paper	C4: the continuously concurrent compacting collector	Gil Tene#58/231;Balaji Iyengar#73/9697;Michael Wolf#69/1015	https://dblp.org/db/conf/iwmm/
+2011	paper	Handles revisited: optimising performance and memory costs in a real-time collector	Tomas Kalibera#45/5559;Richard E. Jones#j/RichardJones	https://dblp.org/db/conf/iwmm/
+2011	paper	Short-term memory for self-collecting mutators	Martin Aigner#a/MartinAigner-3;Andreas Haas#87/474;Christoph M. Kirsch#k/CMKirsch;Michael Lippautz#71/9697;Ana Sokolova#66/6060;Stephanie Stroka#53/7786;Andreas Unterweger#75/9697	https://dblp.org/db/conf/iwmm/
+2011	paper	Garbage collection auto-tuning for Java mapreduce on multi-cores	Jeremy Singer#82/2176;George Kovoor#68/9697;Gavin Brown#93/2057-1;Mikel Luján#32/3102	https://dblp.org/db/conf/iwmm/
+2011	paper	Compartmental memory management in a modern web browser	Gregor Wagner#92/5047;Andreas Gal#44/2121;Christian Wimmer#59/5395;Brendan Eich#80/6754;Michael Franz#f/MichaelFranz	https://dblp.org/db/conf/iwmm/
+2011	paper	Integrated symbol table, engine and heap memory management in multi-engine prolog	Paul Tarau#t/PaulTarau	https://dblp.org/db/conf/iwmm/
+2012	session	Organizers		https://dblp.org/db/conf/iwmm/
+2012	talk	Organizing committee	Martin T. Vechev [organizer]#93/2189;Kathryn S. McKinley [organizer]#m/KSMcKinley	https://dblp.org/db/conf/iwmm/
+2012	session	Papers		https://dblp.org/db/conf/iwmm/
+2012	paper	Why is your web browser using so much memory?	Robert O'Callahan#51/623	https://dblp.org/db/conf/iwmm/
+2012	paper	Memory management for many-core processors with software configurable locality policies	Jin Zhou#98/2691;Brian Demsky#47/3381	https://dblp.org/db/conf/iwmm/
+2012	paper	The myrmics memory allocator: hierarchical, message-passing allocation for global address spaces	Spyros Lyberis#36/11036;Polyvios Pratikakis#83/3031;Dimitrios S. Nikolopoulos#50/1235;Martin Schulz#07/6559;Todd Gamblin#19/6505;Bronis R. de Supinski#85/5840	https://dblp.org/db/conf/iwmm/
+2012	paper	GPUs as an opportunity for offloading garbage collection	Martin Maas#06/6147-1;Philip Reames#115/5930;Jeffrey Morlan#53/10957;Krste Asanovic#a/KrsteAsanovic;Anthony D. Joseph#30/2317;John Kubiatowicz#k/JohnKubiatowicz	https://dblp.org/db/conf/iwmm/
+2012	paper	Barriers reconsidered, friendlier still!	Xi Yang#13/1520-21;Stephen M. Blackburn#b/StephenMBlackburn;Daniel Frampton#16/5253;Antony L. Hosking#h/AntonyLHosking	https://dblp.org/db/conf/iwmm/
+2012	paper	Eliminating read barriers through procrastination and cleanliness	K. C. Sivaramakrishnan#64/7372;Lukasz Ziarek#54/645;Suresh Jagannathan#j/SJagannathan	https://dblp.org/db/conf/iwmm/
+2012	paper	Scalable concurrent and parallel mark	Balaji Iyengar#73/9697;Edward F. Gehringer#19/4447;Michael Wolf#69/1015;Karthikeyan Manivannan#77/2205	https://dblp.org/db/conf/iwmm/
+2012	paper	Down for the count? Getting reference counting back in the ring	Rifat Shahriyar#54/6762;Stephen M. Blackburn#b/StephenMBlackburn;Daniel Frampton#16/5253	https://dblp.org/db/conf/iwmm/
+2012	paper	The Collie: a wait-free compacting collector	Balaji Iyengar#73/9697;Gil Tene#58/231;Michael Wolf#69/1015;Edward F. Gehringer#19/4447	https://dblp.org/db/conf/iwmm/
+2012	paper	new Scala() instance of Java: a comparison of the memory behaviour of Java and Scala programs	Andreas Sewe#40/1275;Mira Mezini#m/MiraMezini;Aibek Sarimbekov#69/10322;Danilo Ansaloni#16/993;Walter Binder#05/3695;Nathan P. Ricci#37/8735;Samuel Z. Guyer#43/228	https://dblp.org/db/conf/iwmm/
+2012	paper	A generalized theory of collaborative caching	Xiaoming Gu#27/2529;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2012	paper	Exploiting the structure of the constraint graph for efficient points-to analysis	Rupesh Nasre#31/5699	https://dblp.org/db/conf/iwmm/
+2012	paper	Identifying the sources of cache misses in Java programs without relying on hardware counters	Hiroshi Inoue#39/4891;Toshio Nakatani#57/6609	https://dblp.org/db/conf/iwmm/
+2013	session	Organizers		https://dblp.org/db/conf/iwmm/
+2013	talk	Organizing committee	Perry Cheng [organizer]#78/353;Erez Petrank [organizer]#29/3287	https://dblp.org/db/conf/iwmm/
+2013	session	Papers		https://dblp.org/db/conf/iwmm/
+2013	paper	Safety-first approach to memory consistency models	Madanlal Musuvathi#95/6578	https://dblp.org/db/conf/iwmm/
+2013	paper	Towards hinted collection: annotations for decreasing garbage collector pause times	Philip Reames#115/5930;George C. Necula#n/GeorgeCNecula	https://dblp.org/db/conf/iwmm/
+2013	paper	Adaptive scanning reduces sweep time for the Lisp2 mark-compact garbage collector	Kazuya Morikawa#87/7229;Tomoharu Ugawa#88/2771;Hideya Iwasaki#58/4276	https://dblp.org/db/conf/iwmm/
+2013	paper	Control theory for principled heap sizing	David Robert White#62/659;Jeremy Singer#82/2176;Jonathan M. Aitken#78/1905;Richard E. Jones#j/RichardJones	https://dblp.org/db/conf/iwmm/
+2013	paper	Pacman: program-assisted cache management	Jacob Brock#130/7805;Xiaoming Gu#27/2529;Bin Bao#19/9117;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2013	paper	Generating sound and effective memory debuggers	Yan Wang#59/2227;Iulian Neamtiu#46/2869;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2013	paper	Rigorous benchmarking in reasonable time	Tomas Kalibera#45/5559;Richard E. Jones#j/RichardJones	https://dblp.org/db/conf/iwmm/
+2013	paper	ACDC: towards a universal mutator for benchmarking heap management systems	Martin Aigner#a/MartinAigner-3;Christoph M. Kirsch#k/CMKirsch	https://dblp.org/db/conf/iwmm/
+2013	paper	Precise and scalable context-sensitive pointer analysis via value flow graph	Lian Li#57/1586;Cristina Cifuentes#94/309;Nathan Keynes#29/6335	https://dblp.org/db/conf/iwmm/
+2013	paper	Analyzing memory ownership patterns in C libraries	Tristan Ravitch#77/7062;Ben Liblit#l/BenLiblit	https://dblp.org/db/conf/iwmm/
+2013	paper	Elephant tracks: portable production of complete and precise gc traces	Nathan P. Ricci#37/8735;Samuel Z. Guyer#43/228;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2013	paper	A bloat-aware design for big data applications	Yingyi Bu#52/1382;Vinayak R. Borkar#43/3643;Guoqing Xu#90/8705;Michael J. Carey#31/3455	https://dblp.org/db/conf/iwmm/
+2014	session	Organizers		https://dblp.org/db/conf/iwmm/
+2014	talk	Organizing committee	David Grove [organizer]#65/2846;Samuel Z. Guyer [organizer]#43/228	https://dblp.org/db/conf/iwmm/
+2014	session	Papers		https://dblp.org/db/conf/iwmm/
+2014	paper	Use of the JVM at twitter: a bird's eye view	Tony Printezis#p/TPrintezis	https://dblp.org/db/conf/iwmm/
+2014	paper	M3: high-performance memory management from off-the-shelf components	David Terei#119/7161;Alex Aiken#a/AAiken;Jan Vitek#v/JanVitek	https://dblp.org/db/conf/iwmm/
+2014	paper	Allocation folding based on dominance	Daniel Clifford#146/4571;Hannes Payer#44/5891;Michael Starzinger#146/4570;Ben L. Titzer#t/BenTitzer	https://dblp.org/db/conf/iwmm/
+2014	paper	Push-pull constraint graph for efficient points-to analysis	Bollu Ratnakar#146/4562;Rupesh Nasre#31/5699	https://dblp.org/db/conf/iwmm/
+2014	paper	Sticky tries: fast insertions, fast lookups, no deletions for large key universes	Pramod G. Joisha#37/2426	https://dblp.org/db/conf/iwmm/
+2014	paper	Concurrent, parallel garbage collection in linear time	Steven R. Brandt#81/8576;Hari Krishnan#69/5419;Gokarna Sharma#60/7865;Costas Busch#38/1268	https://dblp.org/db/conf/iwmm/
+2014	paper	Reference object processing in on-the-fly garbage collection	Tomoharu Ugawa#88/2771;Richard E. Jones#j/RichardJones;Carl G. Ritson#41/1363	https://dblp.org/db/conf/iwmm/
+2014	paper	Modeling heap data growth using average liveness	Pengcheng Li#76/7590-1;Chen Ding#83/2822-1;Hao Luo#14/3727-7	https://dblp.org/db/conf/iwmm/
+2014	paper	JDMM: a java memory model for non-cache-coherent memory architectures	Foivos S. Zakkak#118/8969;Polyvios Pratikakis#83/3031	https://dblp.org/db/conf/iwmm/
+2014	paper	Massive atomics for massive parallelism on GPUs	Ian J. Egielski#146/4569;Jesse Huang#146/4577;Eddy Z. Zhang#93/1040	https://dblp.org/db/conf/iwmm/
+2014	paper	Exploring garbage collection with haswell hardware transactional memory	Carl G. Ritson#41/1363;Tomoharu Ugawa#88/2771;Richard E. Jones#j/RichardJones	https://dblp.org/db/conf/iwmm/
+2014	paper	Parallel real-time garbage collection of multiple heaps in reconfigurable hardware	David F. Bacon#b/DavidFBacon;Perry Cheng#78/353;Sunil Shukla#12/6233	https://dblp.org/db/conf/iwmm/
+2015	session	Organizers		https://dblp.org/db/conf/iwmm/
+2015	talk	Organizing committee	Antony L. Hosking [organizer]#h/AntonyLHosking;Michael D. Bond [organizer]#36/2453	https://dblp.org/db/conf/iwmm/
+2015	session	Papers		https://dblp.org/db/conf/iwmm/
+2015	paper	Controlling physical memory fragmentation in mobile systems	Sang-Hoon Kim#11/3320;Sejun Kwon#159/4867;Jin-Soo Kim#45/1315-1;Jinkyu Jeong#57/1613	https://dblp.org/db/conf/iwmm/
+2015	paper	Don't race the memory bus: taming the GC leadfoot	Ahmed Hussein#60/6354-2;Antony L. Hosking#h/AntonyLHosking;Mathias Payer#31/1273;Christopher A. Vick#77/661	https://dblp.org/db/conf/iwmm/
+2015	paper	Data structure aware garbage collector	Nachshon Cohen#71/9893;Erez Petrank#29/3287	https://dblp.org/db/conf/iwmm/
+2015	paper	SuperMalloc: a super fast multithreaded malloc for 64-bit machines	Bradley C. Kuszmaul#77/1312	https://dblp.org/db/conf/iwmm/
+2015	paper	Concurrent compaction using a field pinning protocol	Erik Österlund#120/0823;Welf Löwe#l/WelfLowe	https://dblp.org/db/conf/iwmm/
+2015	paper	Stop and go: understanding yieldpoint behavior	Yi Lin#42/5120;Kunshan Wang#162/0587;Stephen M. Blackburn#b/StephenMBlackburn;Antony L. Hosking#h/AntonyLHosking;Michael Norrish#10/3457	https://dblp.org/db/conf/iwmm/
+2015	paper	Safe and efficient hybrid memory management for Java	Liviu Codrut Stancu#129/5679;Christian Wimmer#59/5395;Stefan Brunthaler#10/7583-1;Per Larsen#12/4238;Michael Franz#f/MichaelFranz	https://dblp.org/db/conf/iwmm/
+2015	paper	A partial read barrier for efficient support of live object-oriented programming	Eliot Miranda#50/5187;Clément Béra#163/5908	https://dblp.org/db/conf/iwmm/
+2015	paper	Memento mori: dynamic allocation-site-based optimizations	Daniel Clifford#146/4571;Hannes Payer#44/5891;Michael Stanton#55/2686;Ben L. Titzer#t/BenTitzer	https://dblp.org/db/conf/iwmm/
+2015	paper	Recycling trash in cache	Jonathan A. Shidal#115/8963;Ari J. Spilo#152/3525;Paul T. Scheid#152/3514;Ron K. Cytron#c/RCytron;Krishna M. Kavi#k/KrishnaMKavi	https://dblp.org/db/conf/iwmm/
+2015	paper	Reducing pause times with clustered collection	Cody Cutler#137/0882;Robert Morris#82/11191	https://dblp.org/db/conf/iwmm/
+2015	paper	The judgment of forseti: economic utility for dynamic heap sizing of multiple runtimes	Callum Cameron#143/2252;Jeremy Singer#82/2176;David Vengerov#17/1986	https://dblp.org/db/conf/iwmm/
+2016	session	Organizers		https://dblp.org/db/conf/iwmm/
+2016	talk	Organizing committee	Christine H. Flood [organizer]#38/3644;Eddy Zheng Zhang [organizer]#93/1040	https://dblp.org/db/conf/iwmm/
+2016	session	Papers		https://dblp.org/db/conf/iwmm/
+2016	paper	Block-free concurrent GC: stack scanning and copying	Erik Österlund#120/0823;Welf Löwe#l/WelfLowe	https://dblp.org/db/conf/iwmm/
+2016	paper	Characterizing emerging heterogeneous memory	Du Shen#165/9650;Xu Liu#93/3167-1;Felix Xiaozhu Lin#02/9170	https://dblp.org/db/conf/iwmm/
+2016	paper	Hardware support for protective and collaborative cache sharing	Raj Parihar#24/10702;Jacob Brock#130/7805;Chen Ding#83/2822-1;Michael C. Huang#40/1854	https://dblp.org/db/conf/iwmm/
+2016	paper	Fast non-intrusive memory reclamation for highly-concurrent data structures	Dave Dice#73/3023;Maurice Herlihy#h/MauriceHerlihy;Alex Kogan#10/6980	https://dblp.org/db/conf/iwmm/
+2016	paper	Understanding and improving JVM GC work stealing at the data center scale	Wessam Hassanein#35/1554	https://dblp.org/db/conf/iwmm/
+2016	paper	Persistence programming models for non-volatile memory	Hans-Juergen Boehm#43/2339;Dhruva R. Chakrabarti#52/903	https://dblp.org/db/conf/iwmm/
+2016	paper	CBufs: efficient, system-wide memory management and sharing	Yuxin Ren#162/7779-1;Gabriel Parmer#86/4930;Teo Georgiev#181/0113;Gedare Bloom#76/7561	https://dblp.org/db/conf/iwmm/
+2016	paper	A bounded memory allocator for software-defined global address spaces	François Gindraud#175/6621;Fabrice Rastello#76/848;Albert Cohen#81/858-1;François Broquedis#15/1102	https://dblp.org/db/conf/iwmm/
+2016	paper	Rust as a language for high performance GC implementation	Yi Lin#42/5120;Stephen M. Blackburn#b/StephenMBlackburn;Antony L. Hosking#h/AntonyLHosking;Michael Norrish#10/3457	https://dblp.org/db/conf/iwmm/
+2016	paper	Prescient memory: exposing weak memory model behavior by looking into the future	Man Cao#28/8378;Jake Roemer#159/1154;Aritra Sengupta#136/0961;Michael D. Bond#36/2453	https://dblp.org/db/conf/iwmm/
+2016	paper	Rethinking a heap hierarchy as a cache hierarchy: a higher-order theory of memory demand (HOTM)	Pengcheng Li#76/7590-1;Hao Luo#14/3727-7;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2016	paper	Liveness-based garbage collection for lazy languages	Prasanna Kumar K.#179/2539;Amitabha Sanyal#56/4658;Amey Karkare#93/511	https://dblp.org/db/conf/iwmm/
+2017	session	Organizers		https://dblp.org/db/conf/iwmm/
+2017	talk	Organizing committee	Christoph M. Kirsch [organizer]#k/CMKirsch;Ben L. Titzer [organizer]#t/BenTitzer	https://dblp.org/db/conf/iwmm/
+2017	session	Papers		https://dblp.org/db/conf/iwmm/
+2017	paper	Bridging the gap between memory performance and massive parallelism: the critical role of programming systems innovations (keynote)	Xipeng Shen#36/4172	https://dblp.org/db/conf/iwmm/
+2017	paper	NG2C: pretenuring garbage collection with dynamic generations for HotSpot big data applications	Rodrigo Bruno#161/9002;Luís Picciochi Oliveira#201/5801;Paulo Ferreira#f/PauloJPFerreira	https://dblp.org/db/conf/iwmm/
+2017	paper	Type-assisted automatic garbage collection for lock-free data structures	Albert Mingkun Yang#166/0051;Tobias Wrigstad#78/4351	https://dblp.org/db/conf/iwmm/
+2017	paper	A marshalled data format for pointers in relocatable data blocks	Nick Vrvilo#21/10794;Lechen Yu#157/0474;Vivek Sarkar#s/VivekSarkar	https://dblp.org/db/conf/iwmm/
+2017	paper	Flexible and efficient memory object metadata	Zhengyang Liu#96/8612;John Criswell#03/2122	https://dblp.org/db/conf/iwmm/
+2017	paper	Shadow state encoding for efficient monitoring of block-level properties	Kostyantyn Vorobyov#84/11465;Julien Signoles#26/3282;Nikolai Kosmatov#98/3847	https://dblp.org/db/conf/iwmm/
+2017	paper	Analyzing memory management methods on integrated CPU-GPU systems	Mohammad Dashti#01/4316-2;Alexandra Fedorova#71/2521	https://dblp.org/db/conf/iwmm/
+2017	paper	Continuous checkpointing of HTM transactions in NVM	Ellis Giles#129/2850;Kshitij A. Doshi#98/3478;Peter J. Varman#73/1597	https://dblp.org/db/conf/iwmm/
+2017	paper	RTHMS: a tool for data placement on hybrid memory system	Ivy Bo Peng#165/0083;Roberto Gioiosa#39/2283;Gokcen Kestor#91/9691;Pietro Cicotti#69/4111;Erwin Laure#15/4220;Stefano Markidis#25/2060	https://dblp.org/db/conf/iwmm/
+2017	paper	"What's in a name?" going beyond allocation site names in heap analysis	Vini Kanvar#143/7446;Uday P. Khedker#k/UdayPKhedker	https://dblp.org/db/conf/iwmm/
+2017	paper	A refinement hierarchy for free list memory allocators	Bin Fang#94/4033-4;Mihaela Sighireanu#27/1531	https://dblp.org/db/conf/iwmm/
+2017	paper	Avoiding consistency exceptions under strong memory models	Minjia Zhang#58/9033;Swarnendu Biswas#87/7683;Michael D. Bond#36/2453	https://dblp.org/db/conf/iwmm/
+2018	session	Organizers		https://dblp.org/db/conf/iwmm/
+2018	talk	Organizing committee	Hannes Payer [organizer]#44/5891;Jennifer B. Sartor [organizer]#53/187	https://dblp.org/db/conf/iwmm/
+2018	session	Papers		https://dblp.org/db/conf/iwmm/
+2018	paper	Detailed heap profiling	Stuart Byma#136/3854;James R. Larus#l/JamesRLarus	https://dblp.org/db/conf/iwmm/
+2018	paper	FRC: a high-performance concurrent parallel deferred reference counter for C++	Charles Tripp#325/4880;David Hyde#146/0315-1;Benjamin Grossman-Ponemon#220/7663	https://dblp.org/db/conf/iwmm/
+2018	paper	Distributed garbage collection for general graphs	Steven R. Brandt#81/8576;Hari Krishnan#69/5419;Costas Busch#38/1268;Gokarna Sharma#60/7865	https://dblp.org/db/conf/iwmm/
+2018	paper	Hardware-software co-optimization of memory management in dynamic languages	Mohamed Ismail#90/2222;G. Edward Suh#09/5657	https://dblp.org/db/conf/iwmm/
+2018	paper	Dynamic vertical memory scalability for OpenJDK cloud applications	Rodrigo Bruno#161/9002;Paulo Ferreira#f/PauloJPFerreira;Ruslan Synytsky#220/7585;Tetiana Fydorenchyk#220/7459;Jia Rao#38/618;Hang Huang#05/125;Song Wu#23/1092-1	https://dblp.org/db/conf/iwmm/
+2018	paper	OMR: out-of-core MapReduce for large data sets	Gurneet Kaur#220/7628;Keval Vora#147/2265;Sai Charan Koduru#09/1732;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2018	paper	mPart: miss-ratio curve guided partitioning in key-value stores	Daniel Byrne#218/5400;Nilufer Onder#40/6734;Zhenlin Wang#88/5294-3	https://dblp.org/db/conf/iwmm/
+2018	paper	Prediction and bounds on shared cache demand from memory access interleaving	Jacob Brock#130/7805;Chen Ding#83/2822-1;Rahman Lavaee#120/7701;Fangzhou Liu#57/7824-4;Liang Yuan#18/4157	https://dblp.org/db/conf/iwmm/
+2018	paper	Balanced double queues for GC work-stealing on weak memory models	Michihiro Horie#06/1678;Hiroshi Horii#08/5008;Kazunori Ogata#45/2673;Tamiya Onodera#70/1759	https://dblp.org/db/conf/iwmm/
+2019	session	Organizers		https://dblp.org/db/conf/iwmm/
+2019	talk	Organizing committee	Jeremy Singer [organizer]#82/2176;Harry Xu [organizer]#90/8705	https://dblp.org/db/conf/iwmm/
+2019	session	Papers		https://dblp.org/db/conf/iwmm/
+2019	paper	Automatic GPU memory management for large neural models in TensorFlow	Tung D. Le#217/7242;Haruki Imai#190/0192;Yasushi Negishi#75/1072;Kiyokuni Kawachiya#43/3549	https://dblp.org/db/conf/iwmm/
+2019	paper	Massively parallel GPU memory compaction	Matthias Springer#167/6542;Hidehiko Masuhara#89/3070	https://dblp.org/db/conf/iwmm/
+2019	paper	Scaling up parallel GC work-stealing in many-core environments	Michihiro Horie#06/1678;Kazunori Ogata#45/2673;Mikio Takeuchi#74/6968;Hiroshi Horii#08/5008	https://dblp.org/db/conf/iwmm/
+2019	paper	Exploration of memory hybridization for RDD caching in Spark	Md. Muhib Khan#232/0079;Muhammad Ahad Ul Alam#242/4742;Amit Kumar Nath#184/6555;Weikuan Yu#50/1859	https://dblp.org/db/conf/iwmm/
+2019	paper	Learning when to garbage collect with random forests	Nicholas Jacek#133/1846;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2019	paper	Timescale functions for parallel memory allocation	Pengcheng Li#76/7590-1;Hao Luo#14/3727-7;Chen Ding#83/2822-1	https://dblp.org/db/conf/iwmm/
+2019	paper	A lock-free coalescing-capable mechanism for memory management	Ricardo Leite#237/7240;Ricardo Rocha#20/2773-1	https://dblp.org/db/conf/iwmm/
+2019	paper	Concurrent marking of shape-changing objects	Ulan Degenbaev#63/7264;Michael Lippautz#71/9697;Hannes Payer#44/5891	https://dblp.org/db/conf/iwmm/
+2019	paper	Design and analysis of field-logging write barriers	Stephen M. Blackburn#b/StephenMBlackburn	https://dblp.org/db/conf/iwmm/
+2019	paper	Gradual write-barrier insertion into a Ruby interpreter	Koichi Sasada#38/6420	https://dblp.org/db/conf/iwmm/
+2019	paper	snmalloc: a message passing allocator	Paul Liétar#242/4839;Theodore Butler#242/4710;Sylvan Clebsch#136/0910;Sophia Drossopoulou#d/SophiaDrossopoulou;Juliana Franco#142/5718;Matthew J. Parkinson#19/5443;Alex Shamis#168/8978;Christoph M. Wintersteiger#17/3100;David Chisnall#85/1618	https://dblp.org/db/conf/iwmm/
+2020	session	Organizers		https://dblp.org/db/conf/iwmm/
+2020	talk	Organizing committee	Chen Ding [organizer]#83/2822;Martin Maas [organizer]#06/6147-1	https://dblp.org/db/conf/iwmm/
+2020	session	Papers		https://dblp.org/db/conf/iwmm/
+2020	paper	Garbage collection using a finite liveness domain	Aman Bansal#209/8941;Saksham Goel#258/4055;Preey Shah#236/5211;Amitabha Sanyal#56/4658;Prasanna Kumar#145/2060	https://dblp.org/db/conf/iwmm/
+2020	paper	Prefetching in functional languages	Sam Ainsworth#181/0549;Timothy M. Jones#62/1131	https://dblp.org/db/conf/iwmm/
+2020	paper	Improving phase change memory performance with data content aware access	Shihao Song#247/5979;Anup Das#95/9639;Onur Mutlu#m/OnurMutlu;Nagarajan Kandasamy#63/6537	https://dblp.org/db/conf/iwmm/
+2020	paper	Verified sequential Malloc/Free	Andrew W. Appel#a/AWAppel;David A. Naumann#39/2319	https://dblp.org/db/conf/iwmm/
+2020	paper	Understanding and optimizing persistent memory allocation	Wentao Cai#10/2355-2;Haosen Wen#214/7115;H. Alan Beadle#214/7058;Chris Kjellqvist#260/6347;Mohammad Hedayati#157/6490;Michael L. Scott#s/MichaelLScott	https://dblp.org/db/conf/iwmm/
+2020	paper	ThinGC: complete isolation with marginal overhead	Albert Mingkun Yang#166/0051;Erik Österlund#120/0823;Jesper Wilhelmsson#53/6912;Hanna Nyblom#268/8051;Tobias Wrigstad#78/4351	https://dblp.org/db/conf/iwmm/
+2020	paper	Alligator collector: a latency-optimized garbage collector for functional programming languages	Ben Gamari#95/9829;Laura Dietz#85/5754	https://dblp.org/db/conf/iwmm/
+2020	paper	Exploiting inter- and intra-memory asymmetries for data mapping in hybrid tiered-memories	Shihao Song#247/5979;Anup Das#95/9639;Nagarajan Kandasamy#63/6537	https://dblp.org/db/conf/iwmm/
+2021	session	Organizers		https://dblp.org/db/conf/iwmm/
+2021	talk	Organizing committee	Zhenlin Wang [organizer]#88/5294;Tobias Wrigstad [organizer]#78/4351	https://dblp.org/db/conf/iwmm/
+2021	session	Papers		https://dblp.org/db/conf/iwmm/
+2021	paper	Understanding and utilizing hardware transactional memory capacity	Zixian Cai#272/8687;Stephen M. Blackburn#b/StephenMBlackburn;Michael D. Bond#36/2453	https://dblp.org/db/conf/iwmm/
+2021	paper	Uniform lease vs. LRU cache: analysis and evaluation	Dong Chen#44/3371-15;Chen Ding#83/2822-1;Fangzhou Liu#57/7824-4;Benjamin Reber#289/4917;Wesley Smith#67/8033;Pengcheng Li#76/7590-1	https://dblp.org/db/conf/iwmm/
+2021	paper	Adaptive huge-page subrelease for non-moving memory allocators in warehouse-scale computers	Martin Maas#06/6147-1;Chris Kennelly#299/3321;Khanh Nguyen#53/6791-1;Darryl Gove#39/7972;Kathryn S. McKinley#m/KSMcKinley;Paul Turner#91/4811	https://dblp.org/db/conf/iwmm/
+2021	paper	automemcpy: a framework for automatic generation of fundamental memory operations	Guillaume Châtelet#02/482;Chris Kennelly#299/3321;Sam (Likun) Xi#310/0182;Ondrej Sýkora#77/7025;Clement Courbet#28/7296;Xinliang David Li#73/11219-1;Bruno De Backer#39/5629	https://dblp.org/db/conf/iwmm/
+2021	paper	Compendia: reducing virtual-memory costs via selective densification	Sam Ainsworth#181/0549;Timothy M. Jones#62/1131	https://dblp.org/db/conf/iwmm/
+2021	paper	Radiant: efficient page table management for tiered memory systems	Sandeep Kumar#06/5441;Aravinda Prasad#177/8610;Smruti R. Sarangi#s/SmrutiRSarangi;Sreenivas Subramoney#36/1380	https://dblp.org/db/conf/iwmm/
+2021	paper	Exploiting Intel optane persistent memory for full text search	Shoaib Akram#32/6656	https://dblp.org/db/conf/iwmm/
+2021	paper	Fusuma: double-ended threaded compaction	Hiro Onozawa#309/9866;Tomoharu Ugawa#88/2771;Hideya Iwasaki#58/4276	https://dblp.org/db/conf/iwmm/
+2022	session	Organizers		https://dblp.org/db/conf/iwmm/
+2022	talk	Organizing committee	Michael Lippautz [organizer]#71/9697;David Chisnall [organizer]#85/1618	https://dblp.org/db/conf/iwmm/
+2022	session	Papers		https://dblp.org/db/conf/iwmm/
+2022	paper	Reconsidering OS memory optimizations in the presence of disaggregated memory	Shai Bergman#184/8323;Priyank Faldu#208/0336;Boris Grot#78/50;Lluís Vilanova#44/1754;Mark Silberstein#94/2996	https://dblp.org/db/conf/iwmm/
+2022	paper	MemSweeper: virtualizing cluster memory management for high memory utilization and isolation	AmirHossein Seyri#253/9505;Abhisek Pan#15/5427;Balajee Vamanan#18/8397	https://dblp.org/db/conf/iwmm/
+2022	paper	Concurrent and parallel garbage collection for lightweight threads on multicore processors	Katsuhiro Ueno#90/10167;Atsushi Ohori#o/AtsushiOhori	https://dblp.org/db/conf/iwmm/
+2022	paper	Replication-based object persistence by reachability	Kotaro Matsumoto#32/5284;Tomoharu Ugawa#88/2771;Hideya Iwasaki#58/4276	https://dblp.org/db/conf/iwmm/
+2023	session	Organizers		https://dblp.org/db/conf/iwmm/
+2023	talk	Organizing committee	Stephen M. Blackburn [organizer]#b/StephenMBlackburn;Erez Petrank [organizer]#29/3287	https://dblp.org/db/conf/iwmm/
+2023	session	Papers		https://dblp.org/db/conf/iwmm/
+2023	paper	Scaling Up Performance of Managed Applications on NUMA Systems	Orion Papadakis#222/4416;Andreas Andronikakis#222/4918;Nikos Foutris#16/10849;Michail Papadimitriou#200/5287;Athanasios Stratikopoulos#153/0654;Foivos S. Zakkak#118/8969;Polychronis Xekalakis#34/4253;Christos Kotselidis#16/4706	https://dblp.org/db/conf/iwmm/
+2023	paper	Analyzing and Improving the Scalability of In-Memory Indices for Managed Search Engines	Aditya Chilukuri#176/1904;Shoaib Akram#32/6656	https://dblp.org/db/conf/iwmm/
+2023	paper	Memory Consistency Models for Program Transformations: An Intellectual Abstract	Akshay Gopalakrishnan#314/4133;Clark Verbrugge#v/ClarkVerbrugge;Mark Batty#04/9033	https://dblp.org/db/conf/iwmm/
+2023	paper	Predicting Dynamic Properties of Heap Allocations using Neural Networks Trained on Static Code: An Intellectual Abstract	Christian Navasca#217/1287;Martin Maas#06/6147-1;Petros Maniatis#m/PetrosManiatis;Hyeontaek Lim#57/2227;Guoqing Harry Xu#90/8705	https://dblp.org/db/conf/iwmm/
+2023	paper	The Unexpected Efficiency of Bin Packing Algorithms for Dynamic Storage Allocation in the Wild: An Intellectual Abstract	Christos Panagiotis Lamprakos#229/6434;Sotirios Xydis#19/1327;Francky Catthoor#61/3302;Dimitrios Soudris#s/DimitriosSoudris	https://dblp.org/db/conf/iwmm/
+2023	paper	Concurrent GCs and Modern Java Workloads: A Cache Perspective	Maria Carpen-Amarie#151/0252;Georgios Vavouliotis#298/8514;Konstantinos Tovletoglou#200/8449;Boris Grot#78/50;René Müller#m/ReneMuller	https://dblp.org/db/conf/iwmm/
+2023	paper	Wait-Free Weak Reference Counting	Matthew J. Parkinson#19/5443;Sylvan Clebsch#136/0910;Ben Simner#202/8946	https://dblp.org/db/conf/iwmm/
+2023	paper	NUMAlloc: A Faster NUMA Memory Allocator	Hanmei Yang#236/7694;Xin Zhao#68/2766;Jin Zhou#98/2691;Wei Wang#35/7092-54;Sandip Kundu#84/1396;Bo Wu#47/6534-2;Hui Guan#77/6645-1;Tongping Liu#15/4725	https://dblp.org/db/conf/iwmm/
+2023	paper	Picking a CHERI Allocator: Security and Performance Considerations	Jacob Bramley#344/1850;Dejice Jacob#186/5469;Andrei Lascu#163/3117;Jeremy Singer#82/2176;Laurence Tratt#49/4226	https://dblp.org/db/conf/iwmm/
+2023	paper	Blast from the Past: Least Expected Use (LEU) Cache Replacement with Statistical History	Sayak Chakraborti#159/2776;Zhizhou Zhang#15/3424-2;Noah Bertram#279/6212;Chen Ding#83/2822-1;Sandhya Dwarkadas#62/1421	https://dblp.org/db/conf/iwmm/
+2023	paper	OMRGx: Programmable and Transparent Out-of-Core Graph Partitioning and Processing	Gurneet Kaur#220/7628;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2023	paper	ZipKV: In-Memory Key-Value Store with Built-In Data Compression	Linsen Ma#349/0074;Rui Xie#86/2228-6;Tong Zhang#07/4227-2	https://dblp.org/db/conf/iwmm/
+2023	paper	Flexible and Effective Object Tiering for Heterogeneous Memory Systems	Brandon Kammerdiener#252/3145;J. Zach McMichael#349/0108;Michael R. Jantz#48/7986;Kshitij A. Doshi#98/3478;Terry R. Jones#118/5343	https://dblp.org/db/conf/iwmm/
+2024	session	Organizers		https://dblp.org/db/conf/iwmm/
+2024	talk	Organizing committee	Michael D. Bond [organizer]#36/2453;Jae W. Lee [organizer]#21/4685;Hannes Payer [organizer]#44/5891	https://dblp.org/db/conf/iwmm/
+2024	session	Papers		https://dblp.org/db/conf/iwmm/
+2024	paper	Garbage Collection for Mostly Serialized Heaps	Chaitanya S. Koparkar#201/8034;Vidush Singhal#290/7835;Aditya Gupta#66/841-6;Mike Rainey#82/6878;Michael Vollmer#89/5323-3;Artem Pelenitsyn#165/7962;Sam Tobin-Hochstadt#56/3287;Milind Kulkarni#47/1003;Ryan R. Newton#34/3982	https://dblp.org/db/conf/iwmm/
+2024	paper	Memory Management on Mobile Devices	Kunal Sareen#289/7612;Stephen M. Blackburn#b/StephenMBlackburn;Sara S. Hamouda#169/1089;Lokesh Gidra#36/10869	https://dblp.org/db/conf/iwmm/
+2024	paper	Evaluating Finalization-Based Object Lifetime Profiling	Sebastian Jordan-Montaño#363/4763;Guillermo Polito#123/4544;Stéphane Ducasse#d/SDucasse;Pablo Tesone#222/3534	https://dblp.org/db/conf/iwmm/
+2024	paper	Supporting Trusted Virtual Machines with Hardware-Based Secure Remote Memory	Taekyung Heo#184/8264;Seunghyo Kang#300/4028;Sanghyeon Lee#37/10175;Soojin Hwang#263/2848;Joongun Park#227/0785;Jaehyuk Huh#83/5240	https://dblp.org/db/conf/iwmm/
+2024	paper	A Managed Memory System for Micro Controllers with NOR Flash Memory	Akira Inoue#87/5956;Tomoharu Ugawa#88/2771;Shigeru Chiba#c/ShigeruChiba	https://dblp.org/db/conf/iwmm/
+2024	paper	SSRD: Shapes and Summaries for Race Detection in Concurrent Data Structures	Xiaofan Sun#75/8731;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/iwmm/
+2024	paper	A Heuristic for Periodic Memory Allocation with Little Fragmentation to Train Neural Networks	Akifumi Imanishi#189/1081;Zijian Xu#45/3629-4	https://dblp.org/db/conf/iwmm/
+2024	paper	ESPN: Memory-Efficient Multi-vector Information Retrieval	Susav Shrestha#364/0539;A. L. Narasimha Reddy#r/ALNarasimhaReddy;Zongwang Li#16/2533	https://dblp.org/db/conf/iwmm/
+2024	paper	The One Pass (OP) Compactor: An Intellectual Abstract	Tomer Cory#378/3801;Erez Petrank#29/3287	https://dblp.org/db/conf/iwmm/
+2024	paper	BatchIt: Optimizing Message-Passing Allocators for Producer-Consumer Workloads: An Intellectual Abstract	Nathaniel Wesley Filardo#18/10309;Matthew J. Parkinson#19/5443	https://dblp.org/db/conf/iwmm/
+2024	paper	Reference Counting Deeply Immutable Data Structures with Cycles: An Intellectual Abstract	Matthew J. Parkinson#19/5443;Sylvan Clebsch#136/0910;Tobias Wrigstad#78/4351	https://dblp.org/db/conf/iwmm/
+2025	session	Organizers		https://dblp.org/db/conf/iwmm/
+2025	talk	Organizing committee	Martin Maas [organizer]#06/6147-1;Tim Harris [organizer]#61/3834;Onur Mutlu [organizer]#m/OnurMutlu	https://dblp.org/db/conf/iwmm/
+2025	session	Papers		https://dblp.org/db/conf/iwmm/
+2025	paper	EMD: Fair and Efficient Dynamic Memory De-bloating of Transparent Huge Pages	Parth Gangar#407/4246;Ashish Panwar#175/5750;K. Gopinath#48/2735	https://dblp.org/db/conf/iwmm/
+2025	paper	Arborescent Garbage Collection: A Dynamic Graph Approach to Immediate Cycle Collection	Frédéric Lahaie-Bertrand#407/4517;Léonard Oest O'Leary#245/4650;Olivier Melançon#325/4893;Marc Feeley#f/MarcFeeley;Stefan Monnier#33/1697	https://dblp.org/db/conf/iwmm/
+2025	paper	SecureMind: A Framework for Benchmarking Large Language Models in Memory Bug Detection and Repair	Huanting Wang#254/9980;Dejice Jacob#186/5469;David Kelly#15/3071;Yehia Elkhatib#22/1017;Jeremy Singer#82/2176;Zheng Wang#w/ZhengWang1	https://dblp.org/db/conf/iwmm/
+2025	paper	Compiler-Assisted Crash Consistency for PMEM	Yun Joon Soh#237/9809;Sihang Liu#191/7789-1;Steven Swanson#97/3886;Jishen Zhao#66/8314	https://dblp.org/db/conf/iwmm/
+2025	paper	TierTrain: Proactive Memory Tiering for CPU-Based DNN Training	Sathvik Swaminathan#407/3535;Sandeep Kumar#06/5441;Aravinda Prasad#177/8610;Sreenivas Subramoney#36/1380	https://dblp.org/db/conf/iwmm/
+2025	paper	Reconsidering Garbage Collection in Julia: A Practitioner Report	Luís Eduardo de Souza Amorim#119/2226;Yi Lin#42/5120;Stephen M. Blackburn#b/StephenMBlackburn;Diogo Netto#407/3370;Gabriel Baraldi#399/1822;Nathan Daly#270/4307;Antony L. Hosking#h/AntonyLHosking;Kiran Pamnany#10/1565;Oscar Smith#395/5174	https://dblp.org/db/conf/iwmm/
+2025	paper	Lifetime Dispersion and Generational GC: An Intellectual Abstract	Stephen Dolan#125/7554	https://dblp.org/db/conf/iwmm/
+2025	paper	Fully Randomized Pointers	Sai Dhawal Phaye#378/1194;Gregory J. Duck#74/3123;Roland H. C. Yap#y/RolandHCYap;Trevor E. Carlson#37/10441	https://dblp.org/db/conf/iwmm/
+2025	paper	Reworking Memory Management in CRuby: A Practitioner Report	Kunshan Wang#162/0587;Stephen M. Blackburn#b/StephenMBlackburn;Peter Zhu#328/8512;Matthew Valentine-House#407/4584	https://dblp.org/db/conf/iwmm/
+2025	paper	Gray-in-Young: A Generational Garbage Collection for Processing-in-Memory	Ryu Morimoto#407/3772;Kazuki Ichinose#407/4442;Tomoharu Ugawa#88/2771	https://dblp.org/db/conf/iwmm/
+2026	session	Organizers		https://dblp.org/db/conf/iwmm/
+2026	talk	Organizing committee	Matthew J. Parkinson [organizer]#19/5443;Jung Ho Ahn [organizer]#a/JungHoAhn;Tomoharu Ugawa [organizer]#88/2771	https://dblp.org/db/conf/iwmm/
+2026	session	Papers		https://dblp.org/db/conf/iwmm/
+2026	paper	Going Where No GC Has Gone Before: A No-Tradeoff Memory System for Bosque	Anthony Arnold#417/7146;Mark Marron#88/1390	https://dblp.org/db/conf/iwmm/
+2026	paper	Reconsidering "Reconsidering Custom Memory Allocation"	Nicolas van Kempen#372/5662;Emery D. Berger#98/4487	https://dblp.org/db/conf/iwmm/
+2026	paper	Interpreter Memory Safety via Differential Fuzzing with a CHERI on Top	Kai Feng#29/8716;Huanting Wang#254/9980;Jeremy Singer#82/2176;Zheng Wang#w/ZhengWang1	https://dblp.org/db/conf/iwmm/
+2026	paper	Much Ado about Offset Vectors	Hayley Patton#348/3160;Stephen M. Blackburn#b/StephenMBlackburn	https://dblp.org/db/conf/iwmm/
+2026	paper	Stride-Aware Page Prefetching for GPU Unified Memory via Markov Pattern Prediction	Yunqi Shen#388/7015;Dimitrios Nikolopoulos#291/0069	https://dblp.org/db/conf/iwmm/
+2026	paper	Consistency and Coherence of the NVIDIA Grace-Hopper Superchip	Soham Bagchi#437/9293;Sanya Srivastava#266/9182;Reese Levine#339/0894;Tyler Sorensen#44/9607-1;Ryan Stutsman#02/1650;Vijay Nagarajan#24/1972	https://dblp.org/db/conf/iwmm/
+2026	paper	Enabling Huge Pages for Real-World Executables	Nadav Amit#52/10949	https://dblp.org/db/conf/iwmm/
+2026	paper	Stretch: A Fault-Driven DSM Runtime for Distributed Multithreaded Applications	Edoardo D'Alessio#437/8326;Mohamed Husain Noor Mohamed#353/2840;Xiaoguang Wang#38/2429-3;Binoy Ravindran#61/2985	https://dblp.org/db/conf/iwmm/
+2026	paper	Bandwidth Speaks, We Listen: Dynamic Memory Interleaving for Tiering	Bijan Tabatabai#330/7652;Eishan Mirakhur#402/8598;Ravi Shankar Jonnalagadda#437/9511;Vinicius Petrucci#80/2060;Rohit Sehgal#395/2315;Jus Singh#437/9795;Michael M. Swift#s/MichaelMSwift	https://dblp.org/db/conf/iwmm/
